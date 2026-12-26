@@ -1,0 +1,214 @@
+{
+  "type": "object",
+  "properties": {
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "currency": {
+      "enum": [
+        "EUR"
+      ]
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "approve": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "notify": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "never": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "act": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "approve",
+        "notify",
+        "never",
+        "act"
+      ],
+      "additionalProperties": false
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "day",
+          "action"
+        ],
+        "properties": {
+          "day": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "target": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "normal": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "maximum": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "contact_limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "contact_window": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "model_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40
+    },
+    "decisions": {
+      "type": "object",
+      "properties": {
+        "quote": {
+          "type": "boolean"
+        },
+        "pilot": {
+          "type": "boolean"
+        },
+        "discount": {
+          "type": "boolean"
+        },
+        "approval_delay": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "quote",
+        "pilot",
+        "discount",
+        "approval_delay"
+      ],
+      "additionalProperties": false
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tier": {
+            "enum": [
+              "act",
+              "approve",
+              "notify",
+              "never"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "owner",
+          "scope",
+          "tier",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "effects": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "owner",
+    "version",
+    "goal",
+    "currency",
+    "policy",
+    "timeline",
+    "target",
+    "days",
+    "normal",
+    "maximum",
+    "contact_limit",
+    "contact_window",
+    "model_limit",
+    "decisions",
+    "rules",
+    "effects"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

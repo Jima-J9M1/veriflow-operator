@@ -1,0 +1,155 @@
+{
+  "type": "object",
+  "properties": {
+    "lead": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "model": {
+          "enum": [
+            "builder",
+            "examiner",
+            "local"
+          ]
+        },
+        "instructions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "writes": {
+          "enum": [
+            "queue",
+            "proposal"
+          ]
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "interpret_disclosure",
+              "interpret_reply",
+              "assess_fit",
+              "select_template",
+              "review_scope",
+              "route"
+            ]
+          },
+          "minItems": 1
+        },
+        "routes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "version",
+        "model",
+        "instructions",
+        "fields",
+        "bytes",
+        "writes",
+        "tools",
+        "routes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "lead",
+    "discovery",
+    "research",
+    "conversation",
+    "outreach",
+    "delivery"
+  ],
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "version": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "model": {
+        "enum": [
+          "builder",
+          "examiner",
+          "local"
+        ]
+      },
+      "instructions": {
+        "type": "string",
+        "minLength": 1
+      },
+      "fields": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "bytes": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "writes": {
+        "enum": [
+          "queue",
+          "proposal"
+        ]
+      },
+      "tools": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "interpret_disclosure",
+            "interpret_reply",
+            "assess_fit",
+            "select_template",
+            "review_scope",
+            "route"
+          ]
+        },
+        "minItems": 1
+      },
+      "choices": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      }
+    },
+    "required": [
+      "version",
+      "model",
+      "instructions",
+      "fields",
+      "bytes",
+      "writes",
+      "tools",
+      "choices"
+    ],
+    "additionalProperties": false
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

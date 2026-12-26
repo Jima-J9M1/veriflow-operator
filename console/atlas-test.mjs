@@ -1,0 +1,40 @@
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+import {readFile} from 'node:fs/promises'
+const browser=await chromium.launch({channel:'chrome',headless:true})
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:1050}})
+ page.setDefaultTimeout(36000)
+ const errors=[]
+ page.on('pageerror',e=>{errors.push(e.message);console.error(e.message)})
+ await page.goto('http://127.0.0.1:3015/#atlas',{waitUntil:'networkidle'})
+ const click=name=>page.getByRole('button',{name,exact:true}).click()
+ const setup=page.locator('.atlas details').first()
+ if(await setup.evaluate(el=>!el.open))await setup.locator('summary').click()
+ await click('Restore defaults')
+ await click('Run Atlas')
+ await page.locator('.streamStatus.live').waitFor()
+ await page.locator('.atlasResult').waitFor()
+ const download=page.waitForEvent('download')
+ await click('Export all steps ↓')
+ const file=await download
+ const data=JSON.parse(await readFile(await file.path(),'utf8'))
+ assert.equal(data.cases.length,150)
+ assert.equal(data.cases.filter(a=>a.status==='Booked').length,51)
+ assert.deepEqual(data.recovery.map(x=>x.receipts),[1,1])
+ assert.ok(data.operations.every((o,i)=>o.seq===i+1))
+ const journey=page.locator('.atlasSteps')
+ assert.ok((await journey.innerText()).includes(data.cases[0].receipts[0].text))
+ await page.screenshot({path:'/tmp/atlas.png'})
+ await journey.screenshot({path:'/tmp/atlas-steps.png'})
+ assert.equal(await page.locator('.atlasWarning').count(),0)
+ await page.getByLabel('Buyer and outcome').selectOption('a051')
+ assert.match(await journey.innerText(),/Requested on day 3 · Approved on day 5/)
+ await journey.screenshot({path:'/tmp/atlas-approval.png'})
+ await page.getByLabel('Buyer and outcome').selectOption('a101')
+ assert.match(await journey.innerText(),/Requested on day 3 · Approved on day 6/)
+ await page.setViewportSize({width:390,height:844})
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth))
+ assert.deepEqual(errors,[])
+ console.log('Atlas UI verified', data.operations.length, 'steps')
+}finally{await browser.close()}

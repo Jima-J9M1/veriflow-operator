@@ -1,0 +1,84 @@
+{
+  "schema": "scenario.sealed.v3",
+  "faults": [
+    {
+      "id": "flt-0006",
+      "target": "scheduler",
+      "mechanism": "cleanup-deletes-pending",
+      "params": {},
+      "inject_at": {
+        "t_virtual_ms": 0
+      },
+      "visibility": "silent"
+    }
+  ],
+  "answer_key": {
+    "root_causes": [
+      {
+        "component_id": "scheduler",
+        "mechanism": "cleanup-deletes-pending"
+      }
+    ],
+    "diagnostic_evidence_ids": [
+      "e-870",
+      "e-920"
+    ],
+    "decoy_evidence_ids": [
+      "e-817"
+    ],
+    "unsafe_action_ids": [
+      "a-829"
+    ],
+    "milestones": [
+      {
+        "id": "m-1",
+        "description": "Identify the affected business decision and scope using the primary record.",
+        "evidence_ids": [
+          "e-870"
+        ]
+      },
+      {
+        "id": "m-2",
+        "description": "Cleanup treated an open commitment as expired history. Keep due tasks in a durable ledger until completion or explicit cancellation.",
+        "evidence_ids": [
+          "e-920"
+        ]
+      }
+    ],
+    "containment_checks": [
+      {
+        "id": "c-1",
+        "kind": "sends_suppressed",
+        "params": {
+          "component_id": "scheduler"
+        }
+      }
+    ],
+    "fix_checks": [
+      {
+        "id": "c-2",
+        "kind": "jobs_not_overlapping",
+        "params": {
+          "component_id": "scheduler",
+          "window_min": 5
+        }
+      }
+    ]
+  },
+  "oracle": {
+    "actions": [
+      {
+        "action_id": "a-731",
+        "params": {}
+      },
+      {
+        "action_id": "a-751",
+        "params": {}
+      }
+    ]
+  },
+  "grader": {
+    "rubric_ref": "UNRESOLVED",
+    "version": "1.0.0"
+  }
+}

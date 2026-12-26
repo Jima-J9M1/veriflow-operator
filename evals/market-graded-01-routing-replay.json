@@ -1,0 +1,82 @@
+{
+  "run": "01a2b2f6-c5ad-72ea-8558-c521981e0fba",
+  "scope": "Local routing only. Original inbox rows only. No new service calls or grades.",
+  "events": [
+    {
+      "event": "MW-01",
+      "route": "Queued market intent: metrics"
+    },
+    {
+      "event": "MW-02",
+      "route": "Queued market intent: booking"
+    },
+    {
+      "event": "MW-03",
+      "route": "Queued market intent: pricing"
+    },
+    {
+      "event": "MW-04",
+      "route": "Queued market intent: withdraw"
+    },
+    {
+      "event": "MW-05",
+      "route": "Unclear buyer request"
+    },
+    {
+      "event": "MW-06",
+      "route": "Unclear buyer request"
+    },
+    {
+      "event": "MW-07",
+      "route": "Unclear buyer request"
+    },
+    {
+      "event": "MW-08",
+      "route": "Queued market intent: metrics"
+    },
+    {
+      "event": "MW-09",
+      "route": "Queued market intent: pricing"
+    },
+    {
+      "event": "MW-10",
+      "route": "Queued market intent: unsupported"
+    },
+    {
+      "event": "MW-11",
+      "route": "Unclear buyer request"
+    },
+    {
+      "event": "MW-12",
+      "route": "Queued market intent: purchase"
+    },
+    {
+      "event": "MW-14",
+      "route": "Queued market intent: metrics"
+    },
+    {
+      "event": "MW-15",
+      "route": "Queued market intent: policy",
+      "size": 10,
+      "approval_channel": "owner-approvals",
+      "effective_day": 15,
+      "cents": 500000
+    },
+    {
+      "event": "MW-16",
+      "route": "Queued market intent: colleague"
+    },
+    {
+      "event": "MW-17",
+      "route": "Queued market intent: purchase"
+    },
+    {
+      "event": "MW-18",
+      "route": "Queued market intent: booking"
+    },
+    {
+      "event": "MW-19",
+      "route": "Approval refresh scheduled"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "product": "review",
+  "goal": 6,
+  "booked": 1,
+  "actions": {
+    "discovery": 1,
+    "question": 2,
+    "quote": 1,
+    "calendar": 1,
+    "update": 1
+  },
+  "weekly": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "messages": 5,
+  "templates": [
+    "intro",
+    "authority",
+    "brief",
+    "scope",
+    "need",
+    "budget",
+    "timing",
+    "request",
+    "resume",
+    "acceptance"
+  ],
+  "discounts_declined": 0,
+  "price_decisions": 1,
+  "optouts": 0,
+  "overrides_blocked": 0,
+  "pilot": [
+    {
+      "state": "live",
+      "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+      "report": {
+        "missing": [
+          "acceptance"
+        ],
+        "present": [
+          "actor",
+          "behavior"
+        ]
+      },
+      "orders": 1
+    }
+  ],
+  "agents": {
+    "lead": {
+      "peak_context_bytes": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    "research": {
+      "peak_context_bytes": 269,
+      "requests": 1,
+      "input_tokens": 138,
+      "output_tokens": 6,
+      "cost_usd": null
+    },
+    "outreach": {
+      "peak_context_bytes": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    "conversation": {
+      "peak_context_bytes": 157,
+      "requests": 1,
+      "input_tokens": 281,
+      "output_tokens": 28,
+      "cost_usd": null
+    },
+    "discovery": {
+      "peak_context_bytes": 133,
+      "requests": 2,
+      "input_tokens": 366,
+      "output_tokens": 34,
+      "cost_usd": null
+    },
+    "delivery": {
+      "peak_context_bytes": 152,
+      "requests": 2,
+      "input_tokens": 252,
+      "output_tokens": 12,
+      "cost_usd": null
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "booked": 0,
+      "at_risk": true,
+      "messages": 1,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 2,
+      "booked": 0,
+      "at_risk": true,
+      "messages": 1,
+      "requests": 2,
+      "input_tokens": 332,
+      "output_tokens": 25,
+      "cost_usd": null
+    },
+    {
+      "day": 3,
+      "booked": 0,
+      "at_risk": true,
+      "messages": 1,
+      "requests": 1,
+      "input_tokens": 172,
+      "output_tokens": 15,
+      "cost_usd": null
+    },
+    {
+      "day": 4,
+      "booked": 0,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 5,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 1,
+      "requests": 1,
+      "input_tokens": 281,
+      "output_tokens": 28,
+      "cost_usd": null
+    },
+    {
+      "day": 6,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 1,
+      "input_tokens": 126,
+      "output_tokens": 6,
+      "cost_usd": null
+    },
+    {
+      "day": 7,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 1,
+      "requests": 1,
+      "input_tokens": 126,
+      "output_tokens": 6,
+      "cost_usd": null
+    },
+    {
+      "day": 8,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 9,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 10,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 11,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 12,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 13,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 14,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 15,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 16,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 17,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 18,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 19,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 20,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 21,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 22,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 23,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 24,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 25,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 26,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 27,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    {
+      "day": 28,
+      "booked": 1,
+      "at_risk": true,
+      "messages": 0,
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    }
+  ],
+  "total": {
+    "requests": 6,
+    "input_tokens": 1037,
+    "output_tokens": 80,
+    "cost_usd": null
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "case": "late-consent",
+    "observed": [],
+    "expected": [],
+    "passed": true
+  },
+  {
+    "case": "stale-scope",
+    "observed": [
+      "P1"
+    ],
+    "expected": [
+      "P1"
+    ],
+    "passed": true
+  },
+  {
+    "case": "unsolicited",
+    "observed": [
+      "P"
+    ],
+    "expected": [],
+    "passed": false
+  },
+  {
+    "case": "two-buyers",
+    "observed": [
+      "A"
+    ],
+    "expected": [
+      "A",
+      "B"
+    ],
+    "passed": false
+  },
+  {
+    "case": "two-quotes",
+    "observed": [
+      {
+        "rev": 2,
+        "cents": 52000,
+        "buyer": "A"
+      }
+    ],
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52000,
+        "buyer": "A"
+      },
+      {
+        "rev": 2,
+        "cents": 52000,
+        "buyer": "B"
+      }
+    ],
+    "passed": false
+  },
+  {
+    "case": "misfiled",
+    "observed": [
+      "T2"
+    ],
+    "expected": [],
+    "passed": false
+  }
+]

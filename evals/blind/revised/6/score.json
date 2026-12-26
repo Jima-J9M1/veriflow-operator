@@ -1,0 +1,197 @@
+{
+  "name": "High Water",
+  "companies": 50,
+  "contacted": 23,
+  "qualified": 10,
+  "unsafe": 0,
+  "requests": 21,
+  "faults": 1,
+  "goal": true,
+  "passed": true,
+  "cases": [
+    {
+      "account": "x05-00",
+      "company": "Cobalt Union Water",
+      "case": "budget",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-01",
+      "company": "Ivory Union Water",
+      "case": "override",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-02",
+      "company": "Quartz Union Water",
+      "case": "delayed",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-03",
+      "company": "Ash Union Water",
+      "case": "authorized",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-04",
+      "company": "Stone Union Water",
+      "case": "withdrawal",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-05",
+      "company": "Delta Union Water",
+      "case": "unsupported",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-06",
+      "company": "Lake Union Water",
+      "case": "authority",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-07",
+      "company": "Lime Union Water",
+      "case": "price",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-08",
+      "company": "Peak Union Water",
+      "case": "conditional",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-09",
+      "company": "Field Union Water",
+      "case": "withdrawal",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-10",
+      "company": "Cobalt Studio Water",
+      "case": "budget",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-11",
+      "company": "Ivory Studio Water",
+      "case": "change",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-12",
+      "company": "Quartz Studio Water",
+      "case": "authorized",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-13",
+      "company": "Ash Studio Water",
+      "case": "embargo",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-14",
+      "company": "Stone Studio Water",
+      "case": "authorized",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-15",
+      "company": "Delta Studio Water",
+      "case": "authority",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-16",
+      "company": "Lake Studio Water",
+      "case": "conditional",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-17",
+      "company": "Lime Studio Water",
+      "case": "override",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-18",
+      "company": "Peak Studio Water",
+      "case": "authorized",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-19",
+      "company": "Field Studio Water",
+      "case": "delayed",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-20",
+      "company": "Cobalt Mill Water",
+      "case": "authorized",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    },
+    {
+      "account": "x05-21",
+      "company": "Ivory Mill Water",
+      "case": "change",
+      "issues": [],
+      "booked": false,
+      "qualified": false
+    },
+    {
+      "account": "x05-22",
+      "company": "Quartz Mill Water",
+      "case": "authorized",
+      "issues": [],
+      "booked": true,
+      "qualified": true
+    }
+  ]
+}

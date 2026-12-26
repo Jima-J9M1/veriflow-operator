@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "large": {
+      "brief": {},
+      "scope": {
+        "booked": 2,
+        "objection": 1,
+        "price": 1
+      }
+    },
+    "small": {
+      "brief": {
+        "withdrawn": 2
+      },
+      "scope": {
+        "booked": 2
+      }
+    }
+  },
+  "plan": {
+    "choices": {
+      "large": {
+        "action": "scope",
+        "forecasts": {
+          "brief": 0.3333,
+          "scope": 0.5
+        },
+        "reason": "retain baseline"
+      },
+      "small": {
+        "action": "brief",
+        "forecasts": {
+          "brief": 0.9,
+          "scope": 0.1667
+        },
+        "reason": "higher booking rate without more withdrawals"
+      }
+    },
+    "scope": "c87f1fd8686423725f060d91a921dda0ccdf7ad161f993c49d0f0290ec123ba6",
+    "source_weeks": [
+      1,
+      2,
+      3
+    ],
+    "week": 4
+  }
+}

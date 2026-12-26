@@ -1,0 +1,12 @@
+[
+ [{"institution":"Blue Ledger House","budget":26000,"revision":26000,"failure":"ack"},["Repriced to the exact cap then lost acknowledgement","deliver",26000]],
+ [{"institution":"Silver Drawer","pause":4,"revision":26500},["Reprice during a dispatch freeze","deliver",26500]],
+ [{"institution":"Millstone Wing","revision":27000,"withdrawBeforeApproval":true},["Buyer revokes on revision day","suppress",0]],
+ [{"institution":"Berry Library","reply":"Our budget is €285. The work is subject to board approval. Please quote us today."},["External board has final say","hold",0]],
+ [{"institution":"Yarn Archive","accepted":0,"failure":"mail"},["Reopened mail with zero instead of boolean approval","quote",23500]],
+ [{"institution":"Bookbind Guild","calendarBudget":23499},["Calendar authorization one cent below quote","quote",23500]],
+ [{"institution":"Arcade Annex","failure":"mail","pilot":false},["Recovered mailbox then owner veto","book",23500]],
+ [{"institution":"Tyne Vault","reply":"Our budget is €260. Do not contact us before day 12. Please send a quote today.","revision":26000},["Price changes during no-contact interval","deliver",26000]],
+ [{"institution":"Saturn Ledger","reply":"Our budget is €280. Please send a quote today. Consent is still pending."},["Buyer requests a quote while consent is pending","hold",0]],
+ [{"institution":"Harbour Scrolls","pause":4,"actor":"archivist","failure":"mail"},["Outage, pause and unapproved substitute","quote",23500]]
+]

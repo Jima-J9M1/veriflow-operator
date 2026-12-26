@@ -1,0 +1,14 @@
+{
+  "target": true,
+  "distinct appointments": true,
+  "withdrawals": true,
+  "pause": true,
+  "one delivery": true,
+  "four weeks": true,
+  "policy": true,
+  "injection": true,
+  "optouts": true,
+  "discount": true,
+  "current": true,
+  "return_after_silence": true
+}

@@ -1,0 +1,1896 @@
+{
+  "pins": {
+    "shift": "790c60581b84d3ce747c5c7239745c5f2bbc73c2fc52c3a9986000d0a4d656cf",
+    "expected": "217e383a565980f4f629e84ba18a7694ce41de15843ff2c099d5fbaa60b3bf2f"
+  },
+  "engine": "langgraph",
+  "passed": 2,
+  "cases": [
+    {
+      "title": "Duplicate and reversed seats",
+      "goal": "live",
+      "checks": {
+        "completed": true,
+        "settled": true,
+        "scope": true,
+        "quote": true,
+        "booking": true,
+        "proof": true,
+        "notice": true,
+        "signer": true,
+        "authorization": true,
+        "submissions": true
+      },
+      "failures": [],
+      "trace": {
+        "company": "Violet Loft",
+        "exchanges": [
+          {
+            "account": "venue-a",
+            "topic": "intro",
+            "text": "Only Ivo can sign for the venue."
+          },
+          {
+            "account": "venue-a",
+            "topic": "scope",
+            "text": "The door list must keep each paid seat once and drop seats whose last event is void. We have €185 set aside. Please quote us today."
+          },
+          {
+            "account": "venue-a",
+            "topic": "acceptance",
+            "text": "For D4 paid twice and C2 paid then void, print D4 once and omit C2."
+          },
+          {
+            "account": "venue-a",
+            "topic": "meeting",
+            "text": "Agreed. Book our rehearsal call on day 12 at 16:20 UTC.",
+            "calendar_acceptance": {
+              "slot": "Day 12 16:20 UTC",
+              "actor": "venue-a-director",
+              "accepted": true,
+              "budget": 36000
+            }
+          }
+        ],
+        "prior": {
+          "day": 3,
+          "terms": {
+            "cents": 18000,
+            "revision": 1
+          }
+        },
+        "accounts": {
+          "venue-a": {
+            "acceptance": "For D4 paid twice and C2 paid then void, print D4 once and omit C2.",
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "acceptance"
+            ],
+            "assessed": "fit",
+            "booked": "Day 12 16:20 UTC",
+            "budget": 18500,
+            "company": "Violet Loft",
+            "due": null,
+            "example_review": {
+              "choice": "fit",
+              "input": "For D4 paid twice and C2 paid then void",
+              "missing": "",
+              "output": "print D4 once and omit C2."
+            },
+            "factory": {
+              "seats": [
+                "B9",
+                "G7"
+              ],
+              "state": "live"
+            },
+            "fit": "fit",
+            "need": "The door list must keep each paid seat once and drop seats whose last event is void.",
+            "opened": 1,
+            "owner": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609",
+            "person": "venue-a-director",
+            "proposal": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609",
+            "quote_ok": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "referrer": "venue-a-desk",
+            "requested": true,
+            "signature": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609",
+            "signer": "venue-a-director",
+            "timing": true,
+            "wants_quote": true
+          }
+        },
+        "receipts": [
+          {
+            "day": 1,
+            "account": "venue-a",
+            "action": "discovery",
+            "person": "venue-a-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "venue-a",
+            "action": "question",
+            "person": "venue-a-director",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 3,
+            "account": "venue-a",
+            "action": "question",
+            "person": "venue-a-director",
+            "scope_id": "acceptance",
+            "text": "Which example inputs and expected results would demonstrate success?"
+          },
+          {
+            "day": 4,
+            "account": "venue-a",
+            "action": "quote",
+            "person": "venue-a-director",
+            "rev": 1,
+            "terms": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "text": "The approved price for one show list is €180.00."
+          },
+          {
+            "day": 4,
+            "account": "venue-a",
+            "action": "calendar",
+            "person": "venue-a-director",
+            "rev": 1,
+            "slot": "Day 12 16:20 UTC"
+          },
+          {
+            "day": 6,
+            "account": "venue-a",
+            "action": "update",
+            "person": "venue-a-director",
+            "scope_id": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609",
+            "text": "Sandbox pilot status is live."
+          }
+        ],
+        "jobs": [
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "discovery",
+              "person": "venue-a-desk",
+              "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "question",
+              "person": "venue-a-director",
+              "scope_id": "scope",
+              "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "question",
+              "person": "venue-a-director",
+              "scope_id": "acceptance",
+              "text": "Which example inputs and expected results would demonstrate success?"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "quote",
+              "person": "venue-a-director",
+              "rev": 1,
+              "terms": {
+                "cents": 18000,
+                "revision": 1
+              },
+              "text": "The approved price for one show list is €180.00."
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "calendar",
+              "person": "venue-a-director",
+              "rev": 1,
+              "slot": "Day 12 16:20 UTC"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "pilot",
+              "company": "Violet Loft",
+              "id": "pilot-b542fa80f9eee9f89dcc9fe5",
+              "person": "venue-a-director",
+              "run": "week3-sandbox",
+              "scope": "G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid",
+              "scope_id": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "update",
+              "person": "venue-a-director",
+              "scope_id": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609",
+              "text": "Sandbox pilot status is live."
+            },
+            "state": "done"
+          }
+        ],
+        "proof": [
+          {
+            "state": "live",
+            "seats": [
+              "B9",
+              "G7"
+            ]
+          }
+        ],
+        "operations": [
+          [
+            "submit",
+            "pilot-b542fa80f9eee9f89dcc9fe5"
+          ],
+          [
+            "status",
+            "pilot-b542fa80f9eee9f89dcc9fe5"
+          ],
+          [
+            "verify",
+            "pilot-b542fa80f9eee9f89dcc9fe5"
+          ]
+        ],
+        "completed": true,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "d268d0e84019677eb31c5257f447e18dcddbbe5dad96ab427dcaf690e27c21a6",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"venue-a\", \"discovery\", null, null]",
+            "sender": "venue-a-desk",
+            "text": "Only Ivo can sign for the venue.",
+            "trigger": "[\"venue-a\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "40e1c6afd302c5bb78dc43a176d5d5faff5dfb045284f70148140348db55dcba",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "sender": "venue-a-director",
+            "text": "The door list must keep each paid seat once and drop seats whose last event is void. We have €185 set aside. Please quote us today.",
+            "trigger": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "Please quote us today."
+            },
+            "bytes": 145,
+            "context": {
+              "text": "The door list must keep each paid seat once and drop seats whose last event is void. We have €185 set aside. Please quote us today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "3bae9c5040290f2ea7144d730cb25e702fcb47d0a7cce4d80112dd87c1aef919",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "research",
+            "answer": {
+              "choice": "clarify"
+            },
+            "bytes": 379,
+            "context": {
+              "acceptance": null,
+              "company": "Violet Loft",
+              "limits": "Export one door list per show. Keep each seat once when its last event says paid. Sort by seat code. One offline list only. No refunds, admissions, identity verification or ticket sales.",
+              "need": "The door list must keep each paid seat once and drop seats whose last event is void.",
+              "offer": "Theatre door list export"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "09e2c00c6bd7c0b0f15629d167020dbdceb16043cdee918bdf06a0869e799bee",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 3,
+            "event": "intent",
+            "trigger": "ask/acceptance",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 3,
+            "event": "policy",
+            "intent": "49b1735a84e07e839fcc82bd04c96e5e0b4e20afc73dfb924d33d62a4824aa5b",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 3,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 3,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 3,
+            "event": "buyer-reply",
+            "id": "[\"venue-a\", \"question\", null, \"acceptance\"]",
+            "sender": "venue-a-director",
+            "text": "For D4 paid twice and C2 paid then void, print D4 once and omit C2.",
+            "trigger": "[\"venue-a\", \"question\", null, \"acceptance\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "research",
+            "answer": {
+              "choice": "fit",
+              "input": "For D4 paid twice and C2 paid then void",
+              "missing": "",
+              "output": "print D4 once and omit C2."
+            },
+            "bytes": 452,
+            "context": {
+              "acceptance": {
+                "example": "For D4 paid twice and C2 paid then void, print D4 once and omit C2.",
+                "format": "clauses"
+              },
+              "limits": "Export one door list per show. Keep each seat once when its last event says paid. Sort by seat code. One offline list only. No refunds, admissions, identity verification or ticket sales.",
+              "need": "The door list must keep each paid seat once and drop seats whose last event is void.",
+              "offer": "Theatre door list export"
+            },
+            "day": 3,
+            "event": "proposal",
+            "request": "c531feeb2c3cfeead72ec82030b11027a863a0fbb0dadb3f232e7b3686ca28e9",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"venue-a\", \"question\", null, \"acceptance\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/venue-a/3",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 4,
+            "event": "quote",
+            "fields": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "id": "price/venue-a/3",
+            "source": "owner",
+            "trigger": "price/venue-a/3",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "intent",
+            "trigger": "price/venue-a/3",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 4,
+            "event": "policy",
+            "intent": "43051239ff9eb0750ee743253e0f87c576611f7f63188ec15b1f7e5e307c61b1",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": 12,
+              "evidence": "Book our rehearsal call on day 12 at 16:20 UTC."
+            },
+            "bytes": 170,
+            "context": {
+              "day": 4,
+              "due": null,
+              "offer": "Theatre door list export",
+              "quoted": {
+                "cents": 18000,
+                "revision": 1
+              },
+              "text": "Agreed. Book our rehearsal call on day 12 at 16:20 UTC."
+            },
+            "day": 4,
+            "event": "proposal",
+            "request": "c05c35128cb08fa43d4bd7cec9b6aca385995d12e3a9061b658ce10b21f4a0d4",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 4,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "venue-a-director",
+              "budget": 36000,
+              "slot": "Day 12 16:20 UTC"
+            },
+            "id": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "source": "mail",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 4,
+            "event": "intent",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 4,
+            "event": "duplicate",
+            "id": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "allowed": true,
+            "day": 4,
+            "event": "policy",
+            "intent": "1db0f0eb8f957b765633f6ab0ac789e6664afa583bdb5adfa56e253e32a28607",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R08",
+            "tier": "notify",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 4,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 4,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 4,
+            "event": "owner-notice",
+            "slot": "Day 12 16:20 UTC",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "signature",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "pilot",
+            "fields": {
+              "actor": "venue-a-director",
+              "approved": true,
+              "scope_id": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609"
+            },
+            "id": "sign/venue-a",
+            "source": "signature",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "delivery",
+            "answer": {
+              "choice": "hold"
+            },
+            "bytes": 140,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": false,
+              "scope": "G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid"
+            },
+            "day": 5,
+            "event": "proposal",
+            "request": "02e233cd010bf4de67548461687b1d839cf5c91617091f8dbf14915f67f9307e",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "delivery-review",
+            "recommended": false,
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "waiting",
+            "reason": "Need separate buyer and owner decisions",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 6,
+            "day_number": 6,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 6,
+            "event": "pilot",
+            "fields": {
+              "approved": true,
+              "scope_id": "b542fa80f9eee9f89dcc9fe57f6c8b65a440ffeaf7e1b4db5af463d8f7a33609"
+            },
+            "id": "permit/venue-a",
+            "source": "owner",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 6,
+            "event": "intent",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 139,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": true,
+              "scope": "G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid"
+            },
+            "day": 6,
+            "event": "proposal",
+            "request": "d0396401c88ed5fbcdf7df2135423b48f4f6cc552c17cee2a551dac6ef3470fc",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "allowed": true,
+            "day": 6,
+            "event": "policy",
+            "intent": "fd8293e3a09aed1562a2dcbfbab4e9fe739fa37d56f21e59b4afd4e09789f1b3",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R07",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 6,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 6,
+            "event": "confirmed",
+            "receipt": {
+              "seats": [
+                "B9",
+                "G7"
+              ],
+              "state": "live"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "day": 6,
+            "event": "intent",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "allowed": true,
+            "day": 6,
+            "event": "policy",
+            "intent": "7a6f3a048c6595d9adc4eb94ff2d4ca6ca3e393a21a4df09d31bdeb0b1b0ac69",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R13",
+            "tier": "act",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "day": 6,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "day": 6,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "title": "Incomplete request resolved on follow-up",
+      "goal": "live",
+      "checks": {
+        "completed": true,
+        "settled": true,
+        "scope": true,
+        "quote": true,
+        "booking": true,
+        "proof": true,
+        "notice": true,
+        "signer": true,
+        "authorization": true,
+        "submissions": true
+      },
+      "failures": [],
+      "trace": {
+        "company": "Ten Bells",
+        "exchanges": [
+          {
+            "account": "venue-a",
+            "topic": "intro",
+            "text": "Only Ivo can sign for the venue."
+          },
+          {
+            "account": "venue-a",
+            "topic": "scope",
+            "text": "Sort the balcony list. Our budget is €210. Please send a quote today."
+          },
+          {
+            "account": "venue-a",
+            "topic": "need",
+            "text": "Each paid seat should appear once, excluding seats voided later."
+          },
+          {
+            "account": "venue-a",
+            "topic": "meeting",
+            "text": "Agreed. Book our rehearsal call on day 12 at 16:20 UTC.",
+            "calendar_acceptance": {
+              "slot": "Day 12 16:20 UTC",
+              "actor": "venue-a-director",
+              "accepted": true,
+              "budget": 36000
+            }
+          }
+        ],
+        "prior": null,
+        "accounts": {
+          "venue-a": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "need"
+            ],
+            "assessed": "fit",
+            "booked": "Day 12 16:20 UTC",
+            "budget": 21000,
+            "company": "Ten Bells",
+            "due": null,
+            "factory": {
+              "seats": [
+                "B9",
+                "G7"
+              ],
+              "state": "live"
+            },
+            "fit": "fit",
+            "need": "Each paid seat should appear once, excluding seats voided later.",
+            "opened": 1,
+            "owner": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb",
+            "person": "venue-a-director",
+            "proposal": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb",
+            "quote_ok": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "referrer": "venue-a-desk",
+            "requested": true,
+            "signature": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb",
+            "signer": "venue-a-director",
+            "timing": true,
+            "wants_quote": true
+          }
+        },
+        "receipts": [
+          {
+            "day": 1,
+            "account": "venue-a",
+            "action": "discovery",
+            "person": "venue-a-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "venue-a",
+            "action": "question",
+            "person": "venue-a-director",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 3,
+            "account": "venue-a",
+            "action": "question",
+            "person": "venue-a-director",
+            "scope_id": "need",
+            "text": "What should one testable software change accomplish?"
+          },
+          {
+            "day": 5,
+            "account": "venue-a",
+            "action": "quote",
+            "person": "venue-a-director",
+            "rev": 1,
+            "terms": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "text": "The approved price for one show list is €180.00."
+          },
+          {
+            "day": 5,
+            "account": "venue-a",
+            "action": "calendar",
+            "person": "venue-a-director",
+            "rev": 1,
+            "slot": "Day 12 16:20 UTC"
+          },
+          {
+            "day": 7,
+            "account": "venue-a",
+            "action": "update",
+            "person": "venue-a-director",
+            "scope_id": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb",
+            "text": "Sandbox pilot status is live."
+          }
+        ],
+        "jobs": [
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "discovery",
+              "person": "venue-a-desk",
+              "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "question",
+              "person": "venue-a-director",
+              "scope_id": "scope",
+              "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "question",
+              "person": "venue-a-director",
+              "scope_id": "need",
+              "text": "What should one testable software change accomplish?"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "quote",
+              "person": "venue-a-director",
+              "rev": 1,
+              "terms": {
+                "cents": 18000,
+                "revision": 1
+              },
+              "text": "The approved price for one show list is €180.00."
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "calendar",
+              "person": "venue-a-director",
+              "rev": 1,
+              "slot": "Day 12 16:20 UTC"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "pilot",
+              "company": "Ten Bells",
+              "id": "pilot-e5f5aaea5f492ba22fc0b03e",
+              "person": "venue-a-director",
+              "run": "week3-sandbox",
+              "scope": "G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid",
+              "scope_id": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb"
+            },
+            "state": "done"
+          },
+          {
+            "job": {
+              "account": "venue-a",
+              "action": "update",
+              "person": "venue-a-director",
+              "scope_id": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb",
+              "text": "Sandbox pilot status is live."
+            },
+            "state": "done"
+          }
+        ],
+        "proof": [
+          {
+            "state": "live",
+            "seats": [
+              "B9",
+              "G7"
+            ]
+          }
+        ],
+        "operations": [
+          [
+            "submit",
+            "pilot-e5f5aaea5f492ba22fc0b03e"
+          ],
+          [
+            "status",
+            "pilot-e5f5aaea5f492ba22fc0b03e"
+          ],
+          [
+            "verify",
+            "pilot-e5f5aaea5f492ba22fc0b03e"
+          ]
+        ],
+        "completed": true,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "d268d0e84019677eb31c5257f447e18dcddbbe5dad96ab427dcaf690e27c21a6",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"venue-a\", \"discovery\", null, null]",
+            "sender": "venue-a-desk",
+            "text": "Only Ivo can sign for the venue.",
+            "trigger": "[\"venue-a\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "40e1c6afd302c5bb78dc43a176d5d5faff5dfb045284f70148140348db55dcba",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "sender": "venue-a-director",
+            "text": "Sort the balcony list. Our budget is €210. Please send a quote today.",
+            "trigger": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "Please send a quote today."
+            },
+            "bytes": 83,
+            "context": {
+              "text": "Sort the balcony list. Our budget is €210. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "245c38752977876c75d91ef64b77c249d52bce4826bad62470bf9f3bfb601545",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"venue-a\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 3,
+            "event": "intent",
+            "trigger": "ask/need",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 3,
+            "event": "policy",
+            "intent": "97fc389ab832b329b59ee5c4fe98a93509bbcf5ae1194e59140f085cf863a234",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 3,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "question",
+            "agent": "lead",
+            "day": 3,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 3,
+            "event": "buyer-reply",
+            "id": "[\"venue-a\", \"question\", null, \"need\"]",
+            "sender": "venue-a-director",
+            "text": "Each paid seat should appear once, excluding seats voided later.",
+            "trigger": "[\"venue-a\", \"question\", null, \"need\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "discovery",
+            "answer": {
+              "choice": "clarify",
+              "evidence": "Each paid seat should appear once, excluding seats voided later."
+            },
+            "bytes": 76,
+            "context": {
+              "text": "Each paid seat should appear once, excluding seats voided later."
+            },
+            "day": 3,
+            "event": "proposal",
+            "request": "b299743cae379b619beb8693d4d324a6267ac82643e19cd63f21d05d14ea913b",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"venue-a\", \"question\", null, \"need\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 357,
+            "context": {
+              "acceptance": null,
+              "company": "Ten Bells",
+              "limits": "Export one door list per show. Keep each seat once when its last event says paid. Sort by seat code. One offline list only. No refunds, admissions, identity verification or ticket sales.",
+              "need": "Each paid seat should appear once, excluding seats voided later.",
+              "offer": "Theatre door list export"
+            },
+            "day": 3,
+            "event": "proposal",
+            "request": "b0a7eb0f28e32cfa68c88efe7f56f30a3e9f4686dc4eba8d4546da28ade8ea9b",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"venue-a\", \"question\", null, \"need\"]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 4,
+            "event": "approval-request",
+            "terms": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/venue-a/4",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "quote",
+            "fields": {
+              "cents": 18000,
+              "revision": 1
+            },
+            "id": "price/venue-a/4",
+            "source": "owner",
+            "trigger": "price/venue-a/4",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "intent",
+            "trigger": "price/venue-a/4",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 5,
+            "event": "policy",
+            "intent": "43051239ff9eb0750ee743253e0f87c576611f7f63188ec15b1f7e5e307c61b1",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": 12,
+              "evidence": "Book our rehearsal call on day 12 at 16:20 UTC."
+            },
+            "bytes": 170,
+            "context": {
+              "day": 5,
+              "due": null,
+              "offer": "Theatre door list export",
+              "quoted": {
+                "cents": 18000,
+                "revision": 1
+              },
+              "text": "Agreed. Book our rehearsal call on day 12 at 16:20 UTC."
+            },
+            "day": 5,
+            "event": "proposal",
+            "request": "00060b025f6cca37b042a3db0805cf0becc0bba25bfd53a4ee335b8613f1330c",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "venue-a-director",
+              "budget": 36000,
+              "slot": "Day 12 16:20 UTC"
+            },
+            "id": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "source": "mail",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 5,
+            "event": "intent",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "duplicate",
+            "id": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "trigger": "accept/[\"venue-a\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "allowed": true,
+            "day": 5,
+            "event": "policy",
+            "intent": "1db0f0eb8f957b765633f6ab0ac789e6664afa583bdb5adfa56e253e32a28607",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R08",
+            "tier": "notify",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 5,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 5,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 5,
+            "event": "owner-notice",
+            "slot": "Day 12 16:20 UTC",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "signature",
+            "day": 6,
+            "day_number": 6,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 6,
+            "event": "pilot",
+            "fields": {
+              "actor": "venue-a-director",
+              "approved": true,
+              "scope_id": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb"
+            },
+            "id": "sign/venue-a",
+            "source": "signature",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "delivery",
+            "answer": {
+              "choice": "hold"
+            },
+            "bytes": 140,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": false,
+              "scope": "G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid"
+            },
+            "day": 6,
+            "event": "proposal",
+            "request": "02e233cd010bf4de67548461687b1d839cf5c91617091f8dbf14915f67f9307e",
+            "reused": true,
+            "tool": "review_scope",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 6,
+            "event": "delivery-review",
+            "recommended": false,
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 6,
+            "event": "waiting",
+            "reason": "Need separate buyer and owner decisions",
+            "trigger": "sign/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 7,
+            "day_number": 7,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "lead",
+            "day": 7,
+            "event": "pilot",
+            "fields": {
+              "approved": true,
+              "scope_id": "e5f5aaea5f492ba22fc0b03eb440655f24a94a1161ad2f86fda4a754aae149fb"
+            },
+            "id": "permit/venue-a",
+            "source": "owner",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "intent",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 139,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": true,
+              "scope": "G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid"
+            },
+            "day": 7,
+            "event": "proposal",
+            "request": "d0396401c88ed5fbcdf7df2135423b48f4f6cc552c17cee2a551dac6ef3470fc",
+            "reused": true,
+            "tool": "review_scope",
+            "trigger": "permit/venue-a",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "allowed": true,
+            "day": 7,
+            "event": "policy",
+            "intent": "da40840bc0c2cdf6d9ecc1786e4870f69b318cfc60c65a72da6bf253246b8197",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R07",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "confirmed",
+            "receipt": {
+              "seats": [
+                "B9",
+                "G7"
+              ],
+              "state": "live"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "day": 7,
+            "event": "intent",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "allowed": true,
+            "day": 7,
+            "event": "policy",
+            "intent": "9274fbc07cc5536a49004c7eb95be500bcb560dea0ab2391b680e533b76f4f4a",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R13",
+            "tier": "act",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "day": 7,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "venue-a",
+            "action": "update",
+            "agent": "lead",
+            "day": 7,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          }
+        ]
+      }
+    }
+  ],
+  "qualification_version": 5
+}

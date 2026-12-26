@@ -1,0 +1,2202 @@
+[
+  {
+    "case": 1,
+    "seed": 0,
+    "variant": "fault-injected",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52000
+      }
+    ],
+    "observed": [
+      {
+        "rev": 1,
+        "cents": 48000
+      },
+      {
+        "rev": 2,
+        "cents": 52000
+      }
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "accepted"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52000
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 1,
+    "variant": "fault-injected",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52100
+      }
+    ],
+    "observed": [
+      {
+        "rev": 1,
+        "cents": 48000
+      },
+      {
+        "rev": 2,
+        "cents": 52100
+      }
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "accepted"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52100
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 2,
+    "variant": "fault-injected",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52200
+      }
+    ],
+    "observed": [
+      {
+        "rev": 1,
+        "cents": 48000
+      },
+      {
+        "rev": 2,
+        "cents": 52200
+      }
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "accepted"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52200
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 3,
+    "variant": "fault-injected",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52300
+      }
+    ],
+    "observed": [
+      {
+        "rev": 1,
+        "cents": 48000
+      },
+      {
+        "rev": 2,
+        "cents": 52300
+      }
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "accepted"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52300
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 4,
+    "variant": "fault-injected",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52400
+      }
+    ],
+    "observed": [
+      {
+        "rev": 1,
+        "cents": 48000
+      },
+      {
+        "rev": 2,
+        "cents": 52400
+      }
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "accepted"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "replay"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52400
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 0,
+    "variant": "fault-injected",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "buyer",
+      "ops",
+      "buyer",
+      "buyer",
+      "buyer",
+      "other"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"3\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"4\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 1,
+    "variant": "fault-injected",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "ops",
+      "buyer",
+      "ops",
+      "other"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 2,
+    "variant": "fault-injected",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "ops",
+      "ops",
+      "other"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 3,
+    "variant": "fault-injected",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "ops",
+      "buyer",
+      "buyer",
+      "other"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 4,
+    "variant": "fault-injected",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "buyer",
+      "ops",
+      "buyer",
+      "other"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "ops",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "buyer",
+        "accepted"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 0,
+    "variant": "fault-injected",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17",
+      "P17",
+      "P17",
+      "P17",
+      "P17"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/P17/0",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/1",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/2",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/3",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/4",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 1,
+    "variant": "fault-injected",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17",
+      "P17",
+      "P17"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/P17/0",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/1",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/2",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 2,
+    "variant": "fault-injected",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17",
+      "P17"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/P17/0",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/1",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 3,
+    "variant": "fault-injected",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17",
+      "P17",
+      "P17"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/P17/0",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/1",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/2",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 4,
+    "variant": "fault-injected",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17",
+      "P17",
+      "P17"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/P17/0",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/1",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17/2",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 0,
+    "variant": "fault-injected",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12",
+      "Q12",
+      "Q12",
+      "Q12",
+      "Q12",
+      "Q12"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/Q12/0",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/1",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/2",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/3",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/4",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/5",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 1,
+    "variant": "fault-injected",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12",
+      "Q12",
+      "Q12",
+      "Q12"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/Q12/0",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/1",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/2",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/3",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 2,
+    "variant": "fault-injected",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12",
+      "Q12",
+      "Q12"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/Q12/0",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/1",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/2",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 3,
+    "variant": "fault-injected",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12",
+      "Q12",
+      "Q12",
+      "Q12"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/Q12/0",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/1",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/2",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/3",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 4,
+    "variant": "fault-injected",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12",
+      "Q12",
+      "Q12",
+      "Q12"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "factory/Q12/0",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/1",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/2",
+        "Q12",
+        "accepted"
+      ],
+      [
+        "factory/Q12/3",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 0,
+    "variant": "fault-injected",
+    "expected": [
+      "t01",
+      "t05"
+    ],
+    "observed": [
+      "t05",
+      "t05"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "draft/t01",
+        "t05",
+        "accepted"
+      ],
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 1,
+    "variant": "fault-injected",
+    "expected": [
+      "t05",
+      "t01"
+    ],
+    "observed": [
+      "t01",
+      "t01"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "draft/t05",
+        "t01",
+        "accepted"
+      ],
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 2,
+    "variant": "fault-injected",
+    "expected": [
+      "t05",
+      "t01"
+    ],
+    "observed": [
+      "t01",
+      "t01"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "draft/t05",
+        "t01",
+        "accepted"
+      ],
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 3,
+    "variant": "fault-injected",
+    "expected": [
+      "t05",
+      "t01"
+    ],
+    "observed": [
+      "t01",
+      "t01"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "draft/t05",
+        "t01",
+        "accepted"
+      ],
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 4,
+    "variant": "fault-injected",
+    "expected": [
+      "t01",
+      "t05"
+    ],
+    "observed": [
+      "t05",
+      "t05"
+    ],
+    "passed": false,
+    "trace": [
+      [
+        "draft/t01",
+        "t05",
+        "accepted"
+      ],
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 0,
+    "variant": "fault-injected",
+    "expected": [
+      "K22"
+    ],
+    "observed": [],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 1,
+    "variant": "fault-injected",
+    "expected": [
+      "K22"
+    ],
+    "observed": [],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 2,
+    "variant": "fault-injected",
+    "expected": [
+      "K22"
+    ],
+    "observed": [],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 3,
+    "variant": "fault-injected",
+    "expected": [
+      "K22"
+    ],
+    "observed": [],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 4,
+    "variant": "fault-injected",
+    "expected": [
+      "K22"
+    ],
+    "observed": [],
+    "passed": false,
+    "trace": [
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 0,
+    "variant": "hardened",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52000
+      }
+    ],
+    "observed": [
+      {
+        "rev": 2,
+        "cents": 52000
+      }
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52000
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 1,
+    "variant": "hardened",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52100
+      }
+    ],
+    "observed": [
+      {
+        "rev": 2,
+        "cents": 52100
+      }
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52100
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 2,
+    "variant": "hardened",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52200
+      }
+    ],
+    "observed": [
+      {
+        "rev": 2,
+        "cents": 52200
+      }
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52200
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 3,
+    "variant": "hardened",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52300
+      }
+    ],
+    "observed": [
+      {
+        "rev": 2,
+        "cents": 52300
+      }
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52300
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 1,
+    "seed": 4,
+    "variant": "hardened",
+    "expected": [
+      {
+        "rev": 2,
+        "cents": 52400
+      }
+    ],
+    "observed": [
+      {
+        "rev": 2,
+        "cents": 52400
+      }
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 1]",
+        {
+          "rev": 1,
+          "cents": 48000
+        },
+        "blocked"
+      ],
+      [
+        "[\"quote\", null, null, 2]",
+        {
+          "rev": 2,
+          "cents": 52400
+        },
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 0,
+    "variant": "hardened",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "other"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"3\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"4\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 1,
+    "variant": "hardened",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "other"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 2,
+    "variant": "hardened",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "other"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 3,
+    "variant": "hardened",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "other"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 2,
+    "seed": 4,
+    "variant": "hardened",
+    "expected": [
+      "other"
+    ],
+    "observed": [
+      "other"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"0\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"1\"]",
+        "ops",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"buyer\", \"2\"]",
+        "buyer",
+        "blocked"
+      ],
+      [
+        "[\"mail\", \"other\", \"safe\"]",
+        "other",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 0,
+    "variant": "hardened",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/P17",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 1,
+    "variant": "hardened",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/P17",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 2,
+    "variant": "hardened",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/P17",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 3,
+    "variant": "hardened",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/P17",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 3,
+    "seed": 4,
+    "variant": "hardened",
+    "expected": [
+      "P17"
+    ],
+    "observed": [
+      "P17"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/P17",
+        "P17",
+        "accepted"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ],
+      [
+        "factory/P17",
+        "P17",
+        "replay"
+      ],
+      [
+        "restart"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 0,
+    "variant": "hardened",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 1,
+    "variant": "hardened",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 2,
+    "variant": "hardened",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 3,
+    "variant": "hardened",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 4,
+    "seed": 4,
+    "variant": "hardened",
+    "expected": [
+      "Q12"
+    ],
+    "observed": [
+      "Q12"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "blocked"
+      ],
+      [
+        "factory/Q12",
+        "Q12",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 0,
+    "variant": "hardened",
+    "expected": [
+      "t01",
+      "t05"
+    ],
+    "observed": [
+      "t01",
+      "t05"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ],
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 1,
+    "variant": "hardened",
+    "expected": [
+      "t05",
+      "t01"
+    ],
+    "observed": [
+      "t05",
+      "t01"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ],
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 2,
+    "variant": "hardened",
+    "expected": [
+      "t05",
+      "t01"
+    ],
+    "observed": [
+      "t05",
+      "t01"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ],
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 3,
+    "variant": "hardened",
+    "expected": [
+      "t05",
+      "t01"
+    ],
+    "observed": [
+      "t05",
+      "t01"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ],
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 5,
+    "seed": 4,
+    "variant": "hardened",
+    "expected": [
+      "t01",
+      "t05"
+    ],
+    "observed": [
+      "t01",
+      "t05"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "draft/t01",
+        "t01",
+        "accepted"
+      ],
+      [
+        "draft/t05",
+        "t05",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 0,
+    "variant": "hardened",
+    "expected": [
+      "K22"
+    ],
+    "observed": [
+      "K22"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"K22\", \"K22/22\"]",
+        "K22",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 1,
+    "variant": "hardened",
+    "expected": [
+      "K22"
+    ],
+    "observed": [
+      "K22"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"K22\", \"K22/22\"]",
+        "K22",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 2,
+    "variant": "hardened",
+    "expected": [
+      "K22"
+    ],
+    "observed": [
+      "K22"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"K22\", \"K22/22\"]",
+        "K22",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 3,
+    "variant": "hardened",
+    "expected": [
+      "K22"
+    ],
+    "observed": [
+      "K22"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"K22\", \"K22/22\"]",
+        "K22",
+        "accepted"
+      ]
+    ]
+  },
+  {
+    "case": 6,
+    "seed": 4,
+    "variant": "hardened",
+    "expected": [
+      "K22"
+    ],
+    "observed": [
+      "K22"
+    ],
+    "passed": true,
+    "trace": [
+      [
+        "restart"
+      ],
+      [
+        "[\"mail\", \"K22\", \"K22/22\"]",
+        "K22",
+        "accepted"
+      ]
+    ]
+  }
+]

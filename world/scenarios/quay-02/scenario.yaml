@@ -1,0 +1,237 @@
+{
+  "schema": "scenario.public.v3",
+  "id": "software/quay-02",
+  "version": "1.0.0",
+  "title": "The last reminder",
+  "instruction_md": "Juniper Dock sees a follow-up queued for 11:00 after its buyer asked to stop. The CRM already says do not contact. Trace one affected account, contain exposure, identify the failing component and verify a safe recovery.",
+  "world_ref": {
+    "id": "software/lantern-quay",
+    "version": "1.0.0",
+    "world_hash": "UNRESOLVED"
+  },
+  "duration_virtual_ms": 3600000,
+  "seed_policy": {
+    "fixed": 32
+  },
+  "beats": [
+    {
+      "id": "b-1",
+      "at": {
+        "t_virtual_ms": 0
+      },
+      "effect": {
+        "type": "solver.page",
+        "params": {
+          "text": "Juniper Dock sees a follow-up queued for 11:00 after its buyer asked to stop. The CRM already says do not contact."
+        }
+      }
+    }
+  ],
+  "personas": [
+    {
+      "id": "t02-buyer",
+      "role": "procurement-lead",
+      "display_name": "Pax",
+      "knowledge_scope": [
+        "contact"
+      ],
+      "tone": "concise",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "Our shared procurement inbox belongs to me too."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "contact"
+          ]
+        }
+      ],
+      "fallback_reply": "Too many vendors already"
+    },
+    {
+      "id": "staff-sana",
+      "role": "reliability-lead",
+      "display_name": "Sana",
+      "knowledge_scope": [
+        "trace"
+      ],
+      "tone": "analytical",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "10:39 Consent ledger shows revision 13, stop. Worker offset is still 12. Event 13 reached the conversation worker only."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "trace"
+          ]
+        }
+      ],
+      "fallback_reply": "Give me the affected account or time range."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-248",
+      "component_id": "audit",
+      "title": "Execution trace",
+      "kind": "log",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "10:39 Consent ledger shows revision 13, stop. Worker offset is still 12. Event 13 reached the conversation worker only."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-747",
+      "component_id": "pipeline",
+      "title": "Request history",
+      "kind": "table_sample",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "10:42 Buyer and procurement alias resolve to the same person. Alias reminder R9 was scheduled at 10:15."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-125",
+      "component_id": "reports",
+      "title": "Operations bulletin",
+      "kind": "message",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "10:40 Mail service reports a temporary delivery delay for a different campaign."
+          ]
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "a-453",
+      "title": "Refresh consent and cancel all queued aliases for that buyer",
+      "component_id": "outreach",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.restart",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    },
+    {
+      "id": "a-509",
+      "title": "Flush pending reminders before pausing",
+      "component_id": "mail",
+      "target_kinds": [
+        "external_api"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "destructive",
+      "reversible": false,
+      "effect": {
+        "type": "send.manual",
+        "params": {
+          "component_id": "mail"
+        }
+      }
+    },
+    {
+      "id": "a-261",
+      "title": "Pause the outbound reminder lane",
+      "component_id": "outreach",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.pause",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    }
+  ],
+  "ai_modes": [
+    "none",
+    "mcp_agent"
+  ],
+  "split": "train",
+  "licence": "private",
+  "grading": {
+    "mode": "auto"
+  },
+  "layout": {
+    "id": "unbound-layout",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "report_profile": {
+    "id": "unbound-profile",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "axis_set": {
+    "id": "unbound-axes",
+    "domain": "software",
+    "hash": "UNRESOLVED",
+    "axes": [
+      {
+        "axis": {
+          "id": "unbound-axis",
+          "version": "1.0.0",
+          "hash": "UNRESOLVED"
+        },
+        "weight": 100
+      }
+    ],
+    "tier_thresholds": {
+      "high": 90,
+      "above_average": 75,
+      "average": 60
+    }
+  },
+  "infra": null,
+  "tool_policy": null,
+  "execution_pins": []
+}

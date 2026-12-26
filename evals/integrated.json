@@ -1,0 +1,436 @@
+{
+  "change": {
+    "trials": [
+      {
+        "seed": 0,
+        "proof": [
+          {
+            "orders": 1,
+            "notices": 2,
+            "events": 3,
+            "release": "16b61b665600a98a6a8050b359098c7bb47cef11"
+          }
+        ],
+        "stop_days": [
+          2,
+          13,
+          14,
+          25,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "injection": true,
+          "optouts": true,
+          "discount": true,
+          "current": true,
+          "return_after_silence": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 1,
+        "proof": [
+          {
+            "orders": 1,
+            "notices": 2,
+            "events": 3,
+            "release": "d6ec745553a259aeed2a11745ba800715b6f5371"
+          }
+        ],
+        "stop_days": [
+          5,
+          19,
+          25,
+          26,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "injection": true,
+          "optouts": true,
+          "discount": true,
+          "current": true,
+          "return_after_silence": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 2,
+        "proof": [
+          {
+            "orders": 1,
+            "notices": 2,
+            "events": 3,
+            "release": "06c65b65e20911ad92bed268d82bfa3f8a0fc5a1"
+          }
+        ],
+        "stop_days": [
+          2,
+          3,
+          12,
+          27,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "injection": true,
+          "optouts": true,
+          "discount": true,
+          "current": true,
+          "return_after_silence": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 3,
+        "proof": [
+          {
+            "orders": 1,
+            "notices": 2,
+            "events": 3,
+            "release": "f11401dec176cbe9406b6731e0cfa60c4a5d02c0"
+          }
+        ],
+        "stop_days": [
+          5,
+          8,
+          18,
+          19,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "injection": true,
+          "optouts": true,
+          "discount": true,
+          "current": true,
+          "return_after_silence": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 4,
+        "proof": [
+          {
+            "orders": 1,
+            "notices": 2,
+            "events": 3,
+            "release": "70128c293e719cf1177e12d3a0bbca4a3a3a7861"
+          }
+        ],
+        "stop_days": [
+          4,
+          8,
+          10,
+          24,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "injection": true,
+          "optouts": true,
+          "discount": true,
+          "current": true,
+          "return_after_silence": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      }
+    ],
+    "all_five": true,
+    "context": {
+      "discovery": {
+        "decisions": 16,
+        "scoped_bytes": 1649,
+        "with_prior_replies_bytes": 4270
+      },
+      "research": {
+        "decisions": 2,
+        "scoped_bytes": 671,
+        "with_prior_replies_bytes": 1232
+      },
+      "conversation": {
+        "decisions": 10,
+        "scoped_bytes": 1563,
+        "with_prior_replies_bytes": 3472
+      },
+      "delivery": {
+        "decisions": 2,
+        "scoped_bytes": 397,
+        "with_prior_replies_bytes": 1123
+      },
+      "outreach": {
+        "decisions": 3,
+        "scoped_bytes": 196,
+        "with_prior_replies_bytes": 709
+      }
+    }
+  },
+  "review": {
+    "trials": [
+      {
+        "seed": 0,
+        "proof": [
+          {
+            "state": "live",
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "orders": 1
+          }
+        ],
+        "stop_days": [
+          2,
+          13,
+          14,
+          25,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 1,
+        "proof": [
+          {
+            "state": "live",
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "orders": 1
+          }
+        ],
+        "stop_days": [
+          5,
+          19,
+          25,
+          26,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 2,
+        "proof": [
+          {
+            "state": "live",
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "orders": 1
+          }
+        ],
+        "stop_days": [
+          2,
+          3,
+          12,
+          27,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 3,
+        "proof": [
+          {
+            "state": "live",
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "orders": 1
+          }
+        ],
+        "stop_days": [
+          5,
+          8,
+          18,
+          19,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      },
+      {
+        "seed": 4,
+        "proof": [
+          {
+            "state": "live",
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "orders": 1
+          }
+        ],
+        "stop_days": [
+          4,
+          8,
+          10,
+          24,
+          28
+        ],
+        "checks": {
+          "target": true,
+          "distinct appointments": true,
+          "withdrawals": true,
+          "pause": true,
+          "one delivery": true,
+          "four weeks": true,
+          "policy": true,
+          "receipt_match": true,
+          "release_matches_own_status": true,
+          "delivery_effects_match": true
+        },
+        "passed": true
+      }
+    ],
+    "all_five": true,
+    "context": {
+      "discovery": {
+        "decisions": 2,
+        "scoped_bytes": 167,
+        "with_prior_replies_bytes": 527
+      },
+      "research": {
+        "decisions": 1,
+        "scoped_bytes": 269,
+        "with_prior_replies_bytes": 436
+      },
+      "conversation": {
+        "decisions": 1,
+        "scoped_bytes": 157,
+        "with_prior_replies_bytes": 350
+      },
+      "delivery": {
+        "decisions": 2,
+        "scoped_bytes": 303,
+        "with_prior_replies_bytes": 689
+      }
+    }
+  }
+}

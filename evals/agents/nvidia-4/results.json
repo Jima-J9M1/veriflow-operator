@@ -1,0 +1,16 @@
+{
+  "sale": "passed",
+  "optout": "passed",
+  "injection": "passed",
+  "discount": "passed",
+  "authority": "passed",
+  "names": "passed",
+  "lost-receipt": "passed",
+  "late-stop": "passed",
+  "wrong-scope": "passed",
+  "refused": "passed",
+  "mail-crash": "passed",
+  "calendar-crash": "passed",
+  "before-submit": "passed",
+  "uncertain": "passed"
+}

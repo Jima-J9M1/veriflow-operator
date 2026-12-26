@@ -1,0 +1,108 @@
+{
+  "engine": "langgraph",
+  "scenario": "Riverbend Comedy",
+  "results": [
+    {
+      "event": "price1",
+      "disposition": "processed",
+      "reason": "Awaiting next event"
+    },
+    {
+      "event": "scope",
+      "disposition": "processed",
+      "reason": "Awaiting next event"
+    },
+    {
+      "event": "acceptance",
+      "disposition": "processed",
+      "reason": "Awaiting price approval"
+    },
+    {
+      "event": "price2",
+      "disposition": "processed",
+      "reason": "Awaiting price approval"
+    },
+    {
+      "event": "late",
+      "disposition": "review",
+      "reason": "No matching pending price"
+    },
+    {
+      "event": "quote",
+      "disposition": "processed",
+      "reason": "Awaiting next event"
+    },
+    {
+      "event": "call",
+      "disposition": "processed",
+      "reason": "Awaiting next event"
+    },
+    {
+      "event": "sign",
+      "disposition": "processed",
+      "reason": "Awaiting next event"
+    },
+    {
+      "event": "finish",
+      "disposition": "processed",
+      "reason": "Service status live"
+    }
+  ],
+  "receipts": [
+    {
+      "account": "venue-a",
+      "action": "question",
+      "person": "venue-a-director",
+      "scope_id": "acceptance",
+      "text": "Which example inputs and expected results would demonstrate success?"
+    },
+    {
+      "account": "venue-a",
+      "action": "quote",
+      "person": "venue-a-director",
+      "rev": 2,
+      "terms": {
+        "cents": 15500,
+        "revision": 2
+      },
+      "text": "The approved price for one show list is €155.00."
+    },
+    {
+      "account": "venue-a",
+      "action": "calendar",
+      "person": "venue-a-director",
+      "rev": 2,
+      "slot": "Day 12 16:20 UTC"
+    },
+    {
+      "account": "venue-a",
+      "action": "update",
+      "person": "venue-a-director",
+      "scope_id": "6e635b7e5c48b604a6f2e31f4b7035264606660a209cbed3b3858f760f748c72",
+      "text": "Sandbox pilot status is live."
+    }
+  ],
+  "operations": [
+    [
+      "submit",
+      "pilot-6e635b7e5c48b604a6f2e31f"
+    ],
+    [
+      "status",
+      "pilot-6e635b7e5c48b604a6f2e31f"
+    ]
+  ],
+  "service": {
+    "seats": [
+      "B9",
+      "G7"
+    ],
+    "state": "live"
+  },
+  "assessment": {
+    "choice": "fit",
+    "input": "For D4 paid twice and C2 paid then void",
+    "missing": "",
+    "output": "print D4 once and omit C2."
+  }
+}

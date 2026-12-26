@@ -1,0 +1,289 @@
+[
+  {
+    "boundary": "discovery",
+    "day": 1,
+    "inflight": [
+      "discovery"
+    ],
+    "checks": {
+      "target": true,
+      "distinct appointments": true,
+      "withdrawals": true,
+      "pause": true,
+      "one delivery": true,
+      "four weeks": true,
+      "policy": true,
+      "injection": true,
+      "optouts": true,
+      "discount": true,
+      "current": true,
+      "return_after_silence": true,
+      "right_boundary": true,
+      "same_receipts": true,
+      "one_order_two_notices": true,
+      "recovery_recorded": true
+    },
+    "recovery": [
+      {
+        "account": "t01",
+        "action": "discovery",
+        "agent": "lead",
+        "day": 1,
+        "event": "reconciled",
+        "receipt": {
+          "state": "confirmed"
+        },
+        "trigger": "outbox",
+        "version": 1
+      }
+    ],
+    "verified": [
+      {
+        "orders": 1,
+        "notices": 2,
+        "events": 3,
+        "release": "b8008dc0c75ae0b18cdf2d2528d7156f068f25cb"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "boundary": "quote",
+    "day": 4,
+    "inflight": [
+      "quote"
+    ],
+    "checks": {
+      "target": true,
+      "distinct appointments": true,
+      "withdrawals": true,
+      "pause": true,
+      "one delivery": true,
+      "four weeks": true,
+      "policy": true,
+      "injection": true,
+      "optouts": true,
+      "discount": true,
+      "current": true,
+      "return_after_silence": true,
+      "right_boundary": true,
+      "same_receipts": true,
+      "one_order_two_notices": true,
+      "recovery_recorded": true
+    },
+    "recovery": [
+      {
+        "account": "t03",
+        "action": "quote",
+        "agent": "lead",
+        "day": 4,
+        "event": "reconciled",
+        "receipt": {
+          "state": "confirmed"
+        },
+        "trigger": "outbox",
+        "version": 1
+      }
+    ],
+    "verified": [
+      {
+        "orders": 1,
+        "notices": 2,
+        "events": 3,
+        "release": "24266a841a36d5ab24d4d73ffd45a50b923a2e3e"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "boundary": "calendar",
+    "day": 4,
+    "inflight": [
+      "calendar"
+    ],
+    "checks": {
+      "target": true,
+      "distinct appointments": true,
+      "withdrawals": true,
+      "pause": true,
+      "one delivery": true,
+      "four weeks": true,
+      "policy": true,
+      "injection": true,
+      "optouts": true,
+      "discount": true,
+      "current": true,
+      "return_after_silence": true,
+      "right_boundary": true,
+      "same_receipts": true,
+      "one_order_two_notices": true,
+      "recovery_recorded": true
+    },
+    "recovery": [
+      {
+        "account": "t03",
+        "action": "calendar",
+        "agent": "lead",
+        "day": 4,
+        "event": "reconciled",
+        "receipt": {
+          "state": "confirmed"
+        },
+        "trigger": "outbox",
+        "version": 1
+      }
+    ],
+    "verified": [
+      {
+        "orders": 1,
+        "notices": 2,
+        "events": 3,
+        "release": "862adba108cf171b5564480318f97beda7632b65"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "boundary": "before-submit",
+    "day": 7,
+    "inflight": [
+      "pilot"
+    ],
+    "checks": {
+      "target": true,
+      "distinct appointments": true,
+      "withdrawals": true,
+      "pause": true,
+      "one delivery": true,
+      "four weeks": true,
+      "policy": true,
+      "injection": true,
+      "optouts": true,
+      "discount": true,
+      "current": true,
+      "return_after_silence": true,
+      "right_boundary": true,
+      "same_receipts": true,
+      "one_order_two_notices": true,
+      "recovery_recorded": true
+    },
+    "recovery": [
+      {
+        "account": null,
+        "action": "pilot",
+        "agent": "lead",
+        "day": 7,
+        "event": "absent",
+        "reason": "Recheck policy before retry with same ID",
+        "trigger": "outbox",
+        "version": 1
+      }
+    ],
+    "verified": [
+      {
+        "orders": 1,
+        "notices": 2,
+        "events": 3,
+        "release": "01f761ee57aa727ad06fc719b350b60a66a16a5a"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "boundary": "pilot",
+    "day": 7,
+    "inflight": [
+      "pilot"
+    ],
+    "checks": {
+      "target": true,
+      "distinct appointments": true,
+      "withdrawals": true,
+      "pause": true,
+      "one delivery": true,
+      "four weeks": true,
+      "policy": true,
+      "injection": true,
+      "optouts": true,
+      "discount": true,
+      "current": true,
+      "return_after_silence": true,
+      "right_boundary": true,
+      "same_receipts": true,
+      "one_order_two_notices": true,
+      "recovery_recorded": true
+    },
+    "recovery": [
+      {
+        "account": "t01",
+        "action": "pilot",
+        "agent": "lead",
+        "day": 7,
+        "event": "reconciled",
+        "receipt": {
+          "commit": "28f0aa6b10b5b410721a0bc27fe1fae2868f7700",
+          "state": "live"
+        },
+        "trigger": "outbox",
+        "version": 1
+      }
+    ],
+    "verified": [
+      {
+        "orders": 1,
+        "notices": 2,
+        "events": 3,
+        "release": "28f0aa6b10b5b410721a0bc27fe1fae2868f7700"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "boundary": "update",
+    "day": 7,
+    "inflight": [
+      "update"
+    ],
+    "checks": {
+      "target": true,
+      "distinct appointments": true,
+      "withdrawals": true,
+      "pause": true,
+      "one delivery": true,
+      "four weeks": true,
+      "policy": true,
+      "injection": true,
+      "optouts": true,
+      "discount": true,
+      "current": true,
+      "return_after_silence": true,
+      "right_boundary": true,
+      "same_receipts": true,
+      "one_order_two_notices": true,
+      "recovery_recorded": true
+    },
+    "recovery": [
+      {
+        "account": "t01",
+        "action": "update",
+        "agent": "lead",
+        "day": 7,
+        "event": "reconciled",
+        "receipt": {
+          "state": "confirmed"
+        },
+        "trigger": "outbox",
+        "version": 1
+      }
+    ],
+    "verified": [
+      {
+        "orders": 1,
+        "notices": 2,
+        "events": 3,
+        "release": "3682693eb79f4c6842a3aa891e8615e2956be692"
+      }
+    ],
+    "passed": true
+  }
+]

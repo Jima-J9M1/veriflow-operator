@@ -1,0 +1,25 @@
+{
+  "scope": "c87f1fd8686423725f060d91a921dda0ccdf7ad161f993c49d0f0290ec123ba6",
+  "week": 2,
+  "source_weeks": [
+    1
+  ],
+  "choices": {
+    "small": {
+      "action": "scope",
+      "reason": "insufficient evidence",
+      "forecasts": {
+        "scope": 0.25,
+        "brief": 0.75
+      }
+    },
+    "large": {
+      "action": "scope",
+      "reason": "insufficient evidence",
+      "forecasts": {
+        "scope": 0.5,
+        "brief": 0.5
+      }
+    }
+  }
+}

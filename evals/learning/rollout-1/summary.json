@@ -1,0 +1,26 @@
+[
+  {
+    "week": 3,
+    "mode": "baseline",
+    "booked": 2,
+    "withdrawn": 4
+  },
+  {
+    "week": 3,
+    "mode": "staged",
+    "booked": 6,
+    "withdrawn": 0
+  },
+  {
+    "week": 4,
+    "mode": "baseline",
+    "booked": 6,
+    "withdrawn": 0
+  },
+  {
+    "week": 4,
+    "mode": "staged",
+    "booked": 4,
+    "withdrawn": 2
+  }
+]

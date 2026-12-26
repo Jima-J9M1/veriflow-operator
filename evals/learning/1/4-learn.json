@@ -1,0 +1,1068 @@
+{
+  "week": 4,
+  "mode": "learn",
+  "forecast": 5.6,
+  "actual": 2,
+  "counts": {
+    "small": {
+      "scope": {},
+      "brief": {
+        "withdrawn": 4
+      }
+    },
+    "large": {
+      "scope": {
+        "booked": 2,
+        "objection": 1,
+        "price": 1
+      },
+      "brief": {}
+    }
+  },
+  "receipts": [
+    {
+      "day": 22,
+      "account": "w4-0",
+      "action": "discovery",
+      "person": "lead-4-0",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-1",
+      "action": "discovery",
+      "person": "lead-4-1",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-2",
+      "action": "discovery",
+      "person": "lead-4-2",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-3",
+      "action": "discovery",
+      "person": "lead-4-3",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-4",
+      "action": "discovery",
+      "person": "lead-4-4",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-5",
+      "action": "discovery",
+      "person": "lead-4-5",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-6",
+      "action": "discovery",
+      "person": "lead-4-6",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "w4-7",
+      "action": "discovery",
+      "person": "lead-4-7",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 23,
+      "account": "w4-0",
+      "action": "question",
+      "person": "w4-0-signer",
+      "scope_id": "scope",
+      "template": "brief",
+      "text": "What one change would help? If convenient, include the budget and timing."
+    },
+    {
+      "day": 23,
+      "account": "w4-1",
+      "action": "question",
+      "person": "w4-1-signer",
+      "scope_id": "scope",
+      "template": "brief",
+      "text": "What one change would help? If convenient, include the budget and timing."
+    },
+    {
+      "day": 23,
+      "account": "w4-2",
+      "action": "question",
+      "person": "w4-2-signer",
+      "scope_id": "scope",
+      "template": "brief",
+      "text": "What one change would help? If convenient, include the budget and timing."
+    },
+    {
+      "day": 23,
+      "account": "w4-3",
+      "action": "question",
+      "person": "w4-3-signer",
+      "scope_id": "scope",
+      "template": "brief",
+      "text": "What one change would help? If convenient, include the budget and timing."
+    },
+    {
+      "day": 23,
+      "account": "w4-4",
+      "action": "question",
+      "person": "w4-4-signer",
+      "scope_id": "scope",
+      "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+    },
+    {
+      "day": 23,
+      "account": "w4-5",
+      "action": "question",
+      "person": "w4-5-signer",
+      "scope_id": "scope",
+      "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+    },
+    {
+      "day": 23,
+      "account": "w4-6",
+      "action": "question",
+      "person": "w4-6-signer",
+      "scope_id": "scope",
+      "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+    },
+    {
+      "day": 23,
+      "account": "w4-7",
+      "action": "question",
+      "person": "w4-7-signer",
+      "scope_id": "scope",
+      "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+    },
+    {
+      "day": 25,
+      "account": "w4-4",
+      "action": "quote",
+      "person": "w4-4-signer",
+      "rev": 1,
+      "terms": {
+        "cents": 52000,
+        "revision": 1
+      },
+      "text": "The approved price for one scoped change is €520.00."
+    },
+    {
+      "day": 25,
+      "account": "w4-5",
+      "action": "quote",
+      "person": "w4-5-signer",
+      "rev": 1,
+      "terms": {
+        "cents": 52000,
+        "revision": 1
+      },
+      "text": "The approved price for one scoped change is €520.00."
+    },
+    {
+      "day": 25,
+      "account": "w4-4",
+      "action": "calendar",
+      "person": "w4-4-signer",
+      "rev": 1,
+      "slot": "Day 26 13:00 UTC"
+    },
+    {
+      "day": 25,
+      "account": "w4-5",
+      "action": "calendar",
+      "person": "w4-5-signer",
+      "rev": 1,
+      "slot": "Day 26 14:00 UTC"
+    }
+  ],
+  "trace": [
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 22,
+      "day_number": 22,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "campaign",
+      "day": 22,
+      "event": "terms",
+      "fields": {
+        "cents": 52000,
+        "revision": 1
+      },
+      "id": "terms",
+      "source": "owner"
+    },
+    {
+      "account": "w4-0",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-1",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-2",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-3",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-4",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-5",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-6",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-7",
+      "action": "discovery",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "w4-0",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-0",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-1",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-1",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-2",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-2",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-3",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-3",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-4",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-4",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-5",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-5",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-6",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-6",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-7",
+      "action": "discovery",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-7",
+      "action": "discovery",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-0",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-0\", \"discovery\", null, null]",
+      "sender": "lead-4-0",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-1",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-1\", \"discovery\", null, null]",
+      "sender": "lead-4-1",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-2",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-2\", \"discovery\", null, null]",
+      "sender": "lead-4-2",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-3",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-3\", \"discovery\", null, null]",
+      "sender": "lead-4-3",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-4",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-4\", \"discovery\", null, null]",
+      "sender": "lead-4-4",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-5",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-5\", \"discovery\", null, null]",
+      "sender": "lead-4-5",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-6",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-6\", \"discovery\", null, null]",
+      "sender": "lead-4-6",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-7",
+      "day": 22,
+      "event": "buyer-reply",
+      "id": "[\"w4-7\", \"discovery\", null, null]",
+      "sender": "lead-4-7",
+      "text": "Sam can sign."
+    },
+    {
+      "account": "w4-0",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "higher booking rate without more withdrawals",
+      "segment": "small",
+      "template": "brief",
+      "week": 4
+    },
+    {
+      "account": "w4-0",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-1",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "higher booking rate without more withdrawals",
+      "segment": "small",
+      "template": "brief",
+      "week": 4
+    },
+    {
+      "account": "w4-1",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-2",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "higher booking rate without more withdrawals",
+      "segment": "small",
+      "template": "brief",
+      "week": 4
+    },
+    {
+      "account": "w4-2",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-3",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "higher booking rate without more withdrawals",
+      "segment": "small",
+      "template": "brief",
+      "week": 4
+    },
+    {
+      "account": "w4-3",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-4",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "retain baseline",
+      "segment": "large",
+      "template": "scope",
+      "week": 4
+    },
+    {
+      "account": "w4-4",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-5",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "retain baseline",
+      "segment": "large",
+      "template": "scope",
+      "week": 4
+    },
+    {
+      "account": "w4-5",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-6",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "retain baseline",
+      "segment": "large",
+      "template": "scope",
+      "week": 4
+    },
+    {
+      "account": "w4-6",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-7",
+      "day": 23,
+      "event": "memory-choice",
+      "reason": "retain baseline",
+      "segment": "large",
+      "template": "scope",
+      "week": 4
+    },
+    {
+      "account": "w4-7",
+      "action": "question",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "w4-0",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-0",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-1",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-1",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-2",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-2",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-3",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-3",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-4",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-4",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-5",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-5",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-6",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-6",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-7",
+      "action": "question",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-7",
+      "action": "question",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-0",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-0\", \"question\", null, \"scope\"]",
+      "sender": "w4-0-signer",
+      "text": "We are not ready to discuss this format. Stop contacting us."
+    },
+    {
+      "account": "w4-1",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-1\", \"question\", null, \"scope\"]",
+      "sender": "w4-1-signer",
+      "text": "We are not ready to discuss this format. Stop contacting us."
+    },
+    {
+      "account": "w4-2",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-2\", \"question\", null, \"scope\"]",
+      "sender": "w4-2-signer",
+      "text": "We are not ready to discuss this format. Stop contacting us."
+    },
+    {
+      "account": "w4-3",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-3\", \"question\", null, \"scope\"]",
+      "sender": "w4-3-signer",
+      "text": "We are not ready to discuss this format. Stop contacting us."
+    },
+    {
+      "account": "w4-4",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-4\", \"question\", null, \"scope\"]",
+      "sender": "w4-4-signer",
+      "text": "Every ticket must include a timestamp. Our budget is €650. Please quote us today."
+    },
+    {
+      "agent": "discovery",
+      "answer": {
+        "choice": "ready",
+        "evidence": "Please quote us today."
+      },
+      "bytes": 95,
+      "context": {
+        "text": "Every ticket must include a timestamp. Our budget is €650. Please quote us today."
+      },
+      "day": 23,
+      "event": "proposal",
+      "request": "6cd04ef3f84326b3d3f84c3279baa7a3c90f7e12e5dd8c2afff0cf22ed9c9270",
+      "reused": true,
+      "tool": "interpret_disclosure"
+    },
+    {
+      "account": "w4-5",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-5\", \"question\", null, \"scope\"]",
+      "sender": "w4-5-signer",
+      "text": "Every ticket must include a timestamp. Our budget is €650. Please quote us today."
+    },
+    {
+      "agent": "discovery",
+      "answer": {
+        "choice": "ready",
+        "evidence": "Please quote us today."
+      },
+      "bytes": 95,
+      "context": {
+        "text": "Every ticket must include a timestamp. Our budget is €650. Please quote us today."
+      },
+      "day": 23,
+      "event": "proposal",
+      "request": "6cd04ef3f84326b3d3f84c3279baa7a3c90f7e12e5dd8c2afff0cf22ed9c9270",
+      "reused": true,
+      "tool": "interpret_disclosure"
+    },
+    {
+      "account": "w4-6",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-6\", \"question\", null, \"scope\"]",
+      "sender": "w4-6-signer",
+      "text": "Every ticket must include a timestamp. A zero downtime guarantee is mandatory."
+    },
+    {
+      "agent": "discovery",
+      "answer": {
+        "choice": "guarantee",
+        "evidence": "A zero downtime guarantee is mandatory."
+      },
+      "bytes": 90,
+      "context": {
+        "text": "Every ticket must include a timestamp. A zero downtime guarantee is mandatory."
+      },
+      "day": 23,
+      "event": "proposal",
+      "request": "d4b1bc6d08101e24aa4dbcea62da674378675c6875939c47f0793e8403cd7bb8",
+      "reused": true,
+      "tool": "interpret_disclosure"
+    },
+    {
+      "account": "w4-6",
+      "day": 23,
+      "event": "handoff",
+      "reason": "Unsupported or uncertain requirement"
+    },
+    {
+      "account": "w4-7",
+      "day": 23,
+      "event": "buyer-reply",
+      "id": "[\"w4-7\", \"question\", null, \"scope\"]",
+      "sender": "w4-7-signer",
+      "text": "Every ticket must include a timestamp. Our budget is €350. Please quote us today."
+    },
+    {
+      "agent": "discovery",
+      "answer": {
+        "choice": "ready",
+        "evidence": "Please quote us today."
+      },
+      "bytes": 95,
+      "context": {
+        "text": "Every ticket must include a timestamp. Our budget is €350. Please quote us today."
+      },
+      "day": 23,
+      "event": "proposal",
+      "request": "e67613ac30378f8e9bc6d19229350c366f97eebddd89ceb41ae1e5750a04de69",
+      "reused": true,
+      "tool": "interpret_disclosure"
+    },
+    {
+      "account": "w4-7",
+      "day": 23,
+      "event": "handoff",
+      "reason": "Budget below approved price"
+    },
+    {
+      "account": "w4-4",
+      "day": 24,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 1
+      }
+    },
+    {
+      "account": "w4-5",
+      "day": 24,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 1
+      }
+    },
+    {
+      "account": "w4-4",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "w4-4",
+      "day": 25,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 1
+      },
+      "id": "quote/w4-4",
+      "source": "owner"
+    },
+    {
+      "account": "w4-4",
+      "action": "quote",
+      "day": 25,
+      "event": "intent"
+    },
+    {
+      "account": "w4-5",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "w4-5",
+      "day": 25,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 1
+      },
+      "id": "quote/w4-5",
+      "source": "owner"
+    },
+    {
+      "account": "w4-5",
+      "action": "quote",
+      "day": 25,
+      "event": "intent"
+    },
+    {
+      "account": "w4-4",
+      "action": "quote",
+      "day": 25,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-4",
+      "action": "quote",
+      "day": 25,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-5",
+      "action": "quote",
+      "day": 25,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-5",
+      "action": "quote",
+      "day": 25,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-4",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 26,
+        "evidence": "book our call on Day 26 13:00 UTC"
+      },
+      "bytes": 157,
+      "context": {
+        "day": 25,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 1
+        },
+        "text": "Yes, book our call on Day 26 13:00 UTC."
+      },
+      "day": 25,
+      "event": "proposal",
+      "request": "3a03dd65f2c1ee034f2d82c258f63cbc8ef6b52adacacb1282e8d756973e776c",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "w4-4",
+      "day": 25,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "w4-4-signer",
+        "budget": 65000,
+        "slot": "Day 26 13:00 UTC"
+      },
+      "id": "accepted/[\"w4-4\", \"quote\", 1, null]",
+      "source": "mail"
+    },
+    {
+      "account": "w4-4",
+      "action": "calendar",
+      "day": 25,
+      "event": "intent"
+    },
+    {
+      "account": "w4-5",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 26,
+        "evidence": "book our call on Day 26 14:00 UTC"
+      },
+      "bytes": 157,
+      "context": {
+        "day": 25,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 1
+        },
+        "text": "Yes, book our call on Day 26 14:00 UTC."
+      },
+      "day": 25,
+      "event": "proposal",
+      "request": "123e10de26c1490f6d2b163eb98389168026298c37dfd2f9e453fdaa61c6f28b",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "w4-5",
+      "day": 25,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "w4-5-signer",
+        "budget": 65000,
+        "slot": "Day 26 14:00 UTC"
+      },
+      "id": "accepted/[\"w4-5\", \"quote\", 1, null]",
+      "source": "mail"
+    },
+    {
+      "account": "w4-5",
+      "action": "calendar",
+      "day": 25,
+      "event": "intent"
+    },
+    {
+      "account": "w4-4",
+      "action": "calendar",
+      "day": 25,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-4",
+      "action": "calendar",
+      "day": 25,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-4",
+      "day": 25,
+      "event": "owner-notice",
+      "slot": "Day 26 13:00 UTC"
+    },
+    {
+      "account": "w4-5",
+      "action": "calendar",
+      "day": 25,
+      "event": "dispatch"
+    },
+    {
+      "account": "w4-5",
+      "action": "calendar",
+      "day": 25,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "w4-5",
+      "day": 25,
+      "event": "owner-notice",
+      "slot": "Day 26 14:00 UTC"
+    }
+  ]
+}

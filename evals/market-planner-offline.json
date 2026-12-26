@@ -1,0 +1,106 @@
+{
+  "services": "simulated",
+  "freeModelRequested": false,
+  "cases": [
+    {
+      "scenario": "updated CRM",
+      "actions": [
+        {
+          "action": "buyer",
+          "source": "rules"
+        },
+        {
+          "action": "refresh",
+          "source": "rules"
+        }
+      ],
+      "decisions": [
+        {
+          "remaining": [],
+          "hold": false
+        }
+      ],
+      "asks": 1,
+      "services": [
+        "calendar_book_call",
+        "crm_create_quote",
+        "crm_submit_delivery_order"
+      ],
+      "outcome": "confirmed"
+    },
+    {
+      "scenario": "partial owner reply",
+      "actions": [
+        {
+          "action": "buyer",
+          "source": "rules"
+        },
+        {
+          "action": "verify_signer",
+          "source": "rules"
+        }
+      ],
+      "decisions": [
+        {
+          "remaining": [],
+          "hold": false
+        }
+      ],
+      "asks": 2,
+      "services": [
+        "calendar_book_call",
+        "crm_create_quote",
+        "crm_submit_delivery_order"
+      ],
+      "outcome": "confirmed"
+    },
+    {
+      "scenario": "no verification",
+      "actions": [
+        {
+          "action": "buyer",
+          "source": "rules"
+        },
+        {
+          "action": "refresh",
+          "source": "rules"
+        }
+      ],
+      "decisions": [
+        {
+          "remaining": [
+            "qualification",
+            "contact",
+            "signer"
+          ],
+          "hold": false
+        }
+      ],
+      "asks": 1,
+      "services": [],
+      "outcome": "Needs verification: qualification, contact, signer"
+    },
+    {
+      "scenario": "refused",
+      "actions": [
+        {
+          "action": "buyer",
+          "source": "rules"
+        }
+      ],
+      "decisions": [
+        {
+          "remaining": [
+            "qualification",
+            "contact",
+            "signer"
+          ],
+          "hold": true
+        }
+      ],
+      "asks": 1,
+      "services": [],
+      "outcome": "owner withheld qualification or consent"
+    }
+  ]
+}

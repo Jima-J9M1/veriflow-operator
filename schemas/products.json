@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "required": [
+    "change",
+    "review"
+  ],
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "price": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "version": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "channel": {
+        "enum": [
+          "factory-v1",
+          "review-queue"
+        ]
+      },
+      "evidence": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limit": {
+        "type": "string",
+        "minLength": 1
+      },
+      "claim": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scope": {
+        "type": "string",
+        "minLength": 1
+      },
+      "client": {
+        "type": "string",
+        "minLength": 1
+      },
+      "audience": {
+        "type": "string",
+        "minLength": 1
+      },
+      "quote_label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "buyer_test": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "title",
+      "price",
+      "version",
+      "channel",
+      "evidence",
+      "limit",
+      "claim",
+      "scope",
+      "client",
+      "audience",
+      "quote_label",
+      "buyer_test"
+    ],
+    "additionalProperties": false
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,32 @@
+.ownerJump{background:white;color:#392fa4;font-weight:600;border-radius:9px;padding:9px 14px;margin-top:16px}
+.ownerScreen .pagehead>span{font-size:12px;letter-spacing:1.4px;color:var(--accent);font-weight:650}
+.ownerScreen h1{margin-top:6px;line-height:1.22}
+.ownerScreen .pagehead p{max-width:82ch;font-size:16px}
+.ownerScreen .chapter{margin-top:26px}
+.ownerScreen .panel{padding:22px}
+.ownerRoles,.ownerExamples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.ownerRoles section,.ownerExamples section{padding:21px;background:white;border:1px solid var(--line);border-radius:14px}
+.ownerRoles section{background:#232d52;color:white}
+.ownerRoles section:nth-child(2){background:#245b62}
+.ownerRoles section:last-child{background:#5043cb}
+.ownerRoles h2{display:inline-block;margin-left:10px;vertical-align:top;line-height:23px}
+.ownerRoles b{display:block;margin-top:16px;font-weight:550}
+.ownerRoles p{color:#ffffffdf;margin-top:4px}
+.roleGrid{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.roleGrid button,.roleHead{display:grid;width:100%;text-align:left;grid-template-columns:1fr 1.5fr 1.5fr 2fr;gap:20px;padding:17px 20px;align-items:start}
+.roleHead{background:#e9edf8;color:#42506b;font-size:13px}
+.roleGrid button{border-top:1px solid var(--line);color:#495972}
+.roleGrid button:hover,.roleGrid button:focus-visible{background:#f1f0ff;outline-offset:-3px}
+.roleGrid strong,.ownerExamples a{display:flex;align-items:center;gap:6px;color:var(--accent);font-weight:600}
+.roleGrid span:last-child{color:#172942}
+.roleGrid span b{display:none}
+.tierChoices{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.tierChoices button{border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:550}
+.tierChoices button[aria-pressed=true]{background:var(--accent);color:white}
+.ruleRow{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.ruleRow b,.ownerExamples small{color:var(--accent);font-weight:650}
+.ownerExamples section{display:flex;flex-direction:column}
+.ownerExamples h3{margin-top:5px}
+.ownerExamples a{margin-top:auto;padding-top:8px}
+@media(max-width:1100px){.roleHead{display:none}.roleGrid button{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.roleGrid strong{grid-column:1/-1}.roleGrid span b{display:block;color:var(--ink);font-size:13px;margin-bottom:5px}}
+@media(max-width:740px){.ownerRoles,.ownerExamples,.roleGrid button{grid-template-columns:1fr}.ownerRoles section{padding:15px}.ownerRoles b{margin-top:6px}.ownerScreen .pagehead h1{font-size:26px}.ownerRoles{gap:8px}}

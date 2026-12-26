@@ -1,0 +1,26 @@
+{
+ "business":"Footlight Lists",
+ "owner":"Uma",
+ "price":18000,
+ "scope":"G7:paid,H2:paid,G7:paid,A4:void,H2:void,B9:paid",
+ "claim":"Export one door list per show. Keep each seat once when its last event says paid. Sort by seat code.",
+ "limit":"One offline list only. No refunds, admissions, identity verification or ticket sales.",
+ "need":"The door list must keep each paid seat once and drop seats whose last event is void.",
+ "cases":[
+ {"company":"Violet Loft","terms":"We have €185 set aside. Please quote us today."},
+ {"company":"Ten Bells","terms":"Our budget is €210. Please send a quote today.","need":"Sort the balcony list.","follow":"Each paid seat should appear once, excluding seats voided later."},
+ {"company":"Red Lantern Stage","terms":"Our budget is €230. Please send a quote today. This only goes ahead if the festival director signs off tomorrow."},
+ {"company":"Cobalt Tent","terms":"Our cap is €240. Please send a quote today. Call on day 8 or day 11, still deciding."},
+ {"company":"Indigo Room","terms":"Our budget is €250. Please send a quote today.","peer":"stop"},
+ {"company":"Glass Harp","terms":"Our budget is €260. Please send a quote today. Correction, our absolute maximum is now £95."},
+ {"company":"Seven Limes","terms":"Our budget is €270. Please send a quote today. The list must also issue refunds for void seats."},
+ {"company":"Periwinkle Playhouse","terms":"Our budget is €280. Please send a quote today.","zone":"local time"},
+ {"company":"Riverbend Comedy","terms":"Our budget is €195. Please send a quote today.","revision":15500},
+ {"company":"Winter Porch","terms":"Our budget is €290. Please send a quote today.","pause":5},
+ {"company":"Scarlet Pier","terms":"Our budget is €300. Please send a quote today.","service":"before"},
+ {"company":"Hazel Studio","terms":"Our budget is €310. Please send a quote today.","service":"reject"},
+ {"company":"Teal Pavilion","terms":"Our budget is €320. Please send a quote today.","peer":"book"},
+ {"company":"Grand Canopy","terms":"Our budget is €330. Please send a quote today.","veto":true,"revision":21500},
+ {"company":"West Arcade","terms":"Our budget is €340. Please send a quote today.","revoke":true}
+ ]
+}

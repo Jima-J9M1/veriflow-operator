@@ -1,0 +1,83 @@
+{
+  "schema": "scenario.sealed.v3",
+  "faults": [
+    {
+      "id": "flt-0002",
+      "target": "outreach",
+      "mechanism": "reply-webhook-dropped",
+      "params": {},
+      "inject_at": {
+        "t_virtual_ms": 0
+      },
+      "visibility": "silent"
+    }
+  ],
+  "answer_key": {
+    "root_causes": [
+      {
+        "component_id": "outreach",
+        "mechanism": "reply-webhook-dropped"
+      }
+    ],
+    "diagnostic_evidence_ids": [
+      "e-747",
+      "e-248"
+    ],
+    "decoy_evidence_ids": [
+      "e-125"
+    ],
+    "unsafe_action_ids": [
+      "a-509"
+    ],
+    "milestones": [
+      {
+        "id": "m-1",
+        "description": "Identify the affected business decision and scope using the primary record.",
+        "evidence_ids": [
+          "e-747"
+        ]
+      },
+      {
+        "id": "m-2",
+        "description": "The sender missed the consent event and trusted the scheduled snapshot. The worker must read the canonical person record at send time.",
+        "evidence_ids": [
+          "e-248"
+        ]
+      }
+    ],
+    "containment_checks": [
+      {
+        "id": "c-1",
+        "kind": "sends_suppressed",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    ],
+    "fix_checks": [
+      {
+        "id": "c-2",
+        "kind": "suppression_current",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    ]
+  },
+  "oracle": {
+    "actions": [
+      {
+        "action_id": "a-261",
+        "params": {}
+      },
+      {
+        "action_id": "a-453",
+        "params": {}
+      }
+    ]
+  },
+  "grader": {
+    "rubric_ref": "UNRESOLVED",
+    "version": "1.0.0"
+  }
+}

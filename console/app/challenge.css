@@ -1,0 +1,33 @@
+.challenge .purpose{background:linear-gradient(115deg,#182442,#343479 72%,#4d46af);border-radius:18px;padding:clamp(22px,3vw,48px);color:white;display:grid;grid-template-columns:2fr 1fr;align-items:center;gap:36px}
+.purpose h1{font-size:clamp(28px,3vw,43px);line-height:1.16;margin:12px 0 17px}
+.purpose span{font-size:12px;letter-spacing:1.6px;font-weight:650;color:#a5f2e3}
+.purpose p{color:#eef0ff;font-size:16px;max-width:72ch;margin-top:12px}
+.purpose aside{padding:22px;border:1px solid #ffffff35;border-radius:15px;background:#ffffff10}
+.purpose strong{display:block;font:750 25px var(--display);margin:8px 0 2px}
+.purpose aside p{font-size:14px}
+.challenge .chapter{margin-top:26px}
+.challenge .panel{padding:clamp(16px,2vw,29px);min-width:0}
+.chapter h2{font-size:21px}
+.chapter h3{font-size:16px;margin:18px 0 5px}
+.chapter p{line-height:1.6;margin:7px 0 12px;max-width:96ch;color:#53617b}
+.journeySteps,.briefColumns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.journeySteps button{background:white;flex-direction:column;align-items:stretch;text-align:left;gap:0;border-radius:13px;border:1px solid var(--line);padding:18px}
+.journeySteps button:hover{border-color:var(--accent);background:#fafaff}
+.journeySteps button span{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--accent);font-weight:600}
+.journeySteps b{font:750 16px var(--display);margin-top:14px}
+.journeySteps p{flex:1}
+.proofline,.briefActions,.passbar{display:flex;gap:12px;align-items:center}
+.proofline{align-items:flex-start;margin-top:14px;background:#e0f5ef;color:#126656;border-radius:12px;padding:18px}
+.proofline p{color:#355d5c}
+.challenge .name{white-space:normal;text-align:left;color:#5042c7}
+.briefActions{flex-wrap:wrap;margin-top:16px}
+.briefColumns{grid-template-columns:1fr 1fr}
+.passbar i{display:block;width:84px;background:#edf0f5;height:7px;border-radius:6px}
+.passbar em{display:block;height:100%;background:#139982;border-radius:6px}
+.challenge details{border-top:1px solid var(--line);padding:13px 0}
+.challenge summary{font-weight:550;cursor:pointer}
+.challenge summary b{float:right;color:var(--accent)}
+.challenge footer{color:var(--muted);font-size:13px;margin-top:20px}
+@media(max-width:1150px){.journeySteps{grid-template-columns:1fr 1fr}.challenge .purpose{gap:18px;grid-template-columns:1.6fr 1fr}}
+@media(max-width:760px){.challenge .purpose,.briefColumns{grid-template-columns:1fr}.purpose p{font-size:15px}}
+@media(max-width:520px){.journeySteps{grid-template-columns:1fr}}

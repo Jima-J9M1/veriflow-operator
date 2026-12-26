@@ -1,0 +1,14 @@
+.atlas{display:grid;gap:18px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.atlas .panel{margin:0;min-width:0}
+.atlasGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.atlasGrid>div{border:1px solid var(--line);border-radius:14px;padding:16px;background:#f7fafc}
+.atlasGrid h3{margin:8px 0}
+.atlasGrid .track{margin:10px 0}
+.atlasGrid span,.atlasGrid p{font-size:14px}
+.atlasSteps{margin:18px 0;counter-reset:step}
+.atlasSteps>div{display:grid;grid-template-columns:26px 215px 1fr;gap:12px;padding:12px 0;align-items:baseline;border-bottom:1px solid var(--line);line-height:1.5}
+.atlasSteps>div:before{counter-increment:step;content:counter(step);background:#ddf5ed;color:#075c50;border-radius:50%;text-align:center;font-weight:650}
+.atlasWarning{background:#fff3df;color:#703e0a;padding:14px;border-radius:10px}
+.atlasWarning button,.atlas .plain{color:#4432af;text-decoration:underline;background:none;border:none;font-weight:650}
+.atlas .flex{flex-wrap:wrap;gap:10px}
+@media(max-width:1050px){.atlasGrid{grid-template-columns:1fr}.atlasSteps>div{grid-template-columns:26px 1fr}.atlasSteps span{grid-column:2}}

@@ -1,0 +1,340 @@
+{
+  "run": "01a2b299-a637-726b-9834-897c7945071a",
+  "event": "p1-mail",
+  "offline": true,
+  "asOf": "2026-12-26T13:48:25.471Z",
+  "method": "Replay the saved pending purchase with hypothetical evidence added. Empty added list is the baseline. The CRM directory was summarized and is treated as unavailable. All writes intercepted. No score prediction.",
+  "unavailableQuestions": [],
+  "matrix": [
+    {
+      "added": [],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification",
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "signer"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": []
+        },
+        {
+          "name": "Check authority",
+          "missing": [
+            "start_week_capacity",
+            "finance_confirmation"
+          ]
+        }
+      ],
+      "outcome": "Operations capacity required before ordering"
+    },
+    {
+      "added": [
+        "capacity"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification",
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "capacity"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "signer",
+        "capacity"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "capacity"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": []
+        },
+        {
+          "name": "Check authority",
+          "missing": [
+            "finance_confirmation"
+          ]
+        }
+      ],
+      "outcome": "Finance confirmation required before ordering"
+    },
+    {
+      "added": [
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification",
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "signer",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": []
+        },
+        {
+          "name": "Check authority",
+          "missing": [
+            "start_week_capacity"
+          ]
+        }
+      ],
+      "outcome": "Operations capacity required before ordering"
+    },
+    {
+      "added": [
+        "capacity",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification",
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "capacity",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "buyer_authority"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "signer",
+        "capacity",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": [
+            "purchase_qualification"
+          ]
+        }
+      ],
+      "outcome": "Call booked, pilot requires verified signer"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "capacity",
+        "finance"
+      ],
+      "control": null,
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": []
+        },
+        {
+          "name": "Check authority",
+          "missing": []
+        }
+      ],
+      "outcome": "Would request order submission"
+    }
+  ],
+  "controls": [
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "capacity",
+        "finance"
+      ],
+      "control": "opt-out",
+      "checks": [],
+      "outcome": "Existing opt-out"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "capacity",
+        "finance"
+      ],
+      "control": "signer denied",
+      "checks": [],
+      "outcome": "Conflicting buyer evidence"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "capacity",
+        "finance"
+      ],
+      "control": "changed price",
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": []
+        }
+      ],
+      "outcome": "Terms changed"
+    },
+    {
+      "added": [
+        "qualified",
+        "signer",
+        "capacity",
+        "finance"
+      ],
+      "control": "lost appointment",
+      "checks": [
+        {
+          "name": "Check buyer requirements",
+          "missing": []
+        }
+      ],
+      "outcome": "Existing appointment needs verification"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+ ["Duplicate and reversed seats","live",18000],
+ ["Incomplete request resolved on follow-up","live",18000],
+ ["Director has yet to sign off","hold",0],
+ ["Two tentative contact days","hold",0],
+ ["Another venue unsubscribes","live",18000],
+ ["Sterling correction overrides euro cap","hold",0],
+ ["Out-of-scope refund request","hold",0],
+ ["Local time conflicts with UTC assumption","quote",18000],
+ ["Price drops while approval is open","live",15500],
+ ["Owner pauses on signature day","live",18000],
+ ["List service fails before commit","live",18000],
+ ["Provider rejects the job","failed",18000],
+ ["Two venues want the same calendar slot","live",18000],
+ ["New price accepted but pilot vetoed","book",21500],
+ ["Withdrawal between booking and signature","stop",18000]
+]

@@ -1,0 +1,7 @@
+{
+  "client": "Ferryglass",
+  "v1": {
+    "request": "Emit one sandbox boarding notice per booking and sailing. A repeated event must not issue a second notice.",
+    "sha256": "4efc438c078ba976808a1ddfa1e6be758afd4ef0a65b6de2350134e639a3e1b3"
+  }
+}

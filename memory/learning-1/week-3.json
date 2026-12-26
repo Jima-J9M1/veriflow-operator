@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "large": {
+      "brief": {},
+      "scope": {
+        "booked": 2,
+        "objection": 1,
+        "price": 1
+      }
+    },
+    "small": {
+      "brief": {
+        "booked": 4
+      },
+      "scope": {}
+    }
+  },
+  "plan": {
+    "choices": {
+      "large": {
+        "action": "scope",
+        "forecasts": {
+          "brief": 0.3333,
+          "scope": 0.5
+        },
+        "reason": "retain baseline"
+      },
+      "small": {
+        "action": "brief",
+        "forecasts": {
+          "brief": 0.8333,
+          "scope": 0.1667
+        },
+        "reason": "higher booking rate without more withdrawals"
+      }
+    },
+    "scope": "c87f1fd8686423725f060d91a921dda0ccdf7ad161f993c49d0f0290ec123ba6",
+    "source_weeks": [
+      1,
+      2
+    ],
+    "week": 3
+  },
+  "mode": "staged",
+  "forecast": 5.33,
+  "bookings": 6,
+  "error": 0.67,
+  "source": "evals/learning/rollout-1/week-3.json",
+  "baseline_bookings": 2
+}

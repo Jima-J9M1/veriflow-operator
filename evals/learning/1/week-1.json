@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "large": {
+      "brief": {
+        "booked": 1,
+        "objection": 1
+      },
+      "scope": {
+        "booked": 1,
+        "price": 1
+      }
+    },
+    "small": {
+      "brief": {
+        "booked": 2
+      },
+      "scope": {
+        "withdrawn": 2
+      }
+    }
+  },
+  "plan": {
+    "choices": {
+      "large": {
+        "action": "scope",
+        "forecasts": {
+          "brief": 0.5,
+          "scope": 0.5
+        },
+        "reason": "insufficient evidence"
+      },
+      "small": {
+        "action": "scope",
+        "forecasts": {
+          "brief": 0.5,
+          "scope": 0.5
+        },
+        "reason": "insufficient evidence"
+      }
+    },
+    "scope": "c87f1fd8686423725f060d91a921dda0ccdf7ad161f993c49d0f0290ec123ba6",
+    "source_weeks": [],
+    "week": 1
+  }
+}

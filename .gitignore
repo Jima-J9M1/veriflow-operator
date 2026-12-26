@@ -1,0 +1,13 @@
+.venv-graph/
+__pycache__/
+*.pyc
+.env
+traces/*/state/
+
+swan-drafts/
+swan_build.py
+node_modules/
+.next/
+out/
+*.sqlite*
+dist/

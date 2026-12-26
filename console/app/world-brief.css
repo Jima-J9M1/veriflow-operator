@@ -1,0 +1,9 @@
+.worldBrief{margin:16px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:white;border:1px solid var(--line);border-radius:14px;padding:18px 0}
+.worldBrief>div{padding:0 20px}
+.worldBrief>div+div{border-left:1px solid var(--line)}
+.worldBrief h3{display:flex;align-items:center;gap:7px;font-size:15px;letter-spacing:-.02em}
+.worldBrief svg{color:#564bdc}
+.worldBrief div:nth-child(2) svg{color:#bb610d}
+.worldBrief div:nth-child(3) svg{color:#08836a}
+.worldBrief>div p{margin:7px 0 0;line-height:1.5;color:#48566f}
+@media(max-width:780px){.worldBrief{grid-template-columns:100%;padding:0 16px}.worldBrief>div{padding:13px 0}.worldBrief>div+div{border:0;border-top:1px solid var(--line)}}

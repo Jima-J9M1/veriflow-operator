@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VeriFlow · Sales diary</title>
+<style>
+:root{--ink:#153833;--line:#d8e1dc;--green:#007963;--muted:#546f68;--paper:#f3f5ef;--orange:#9a471f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+main,header>div{width:min(1136px,92%);margin:auto}header{background:var(--ink);color:white}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:18px 0}header b{font-size:19px;letter-spacing:-.6px}header i{color:#b3e8c8;font-style:normal}small,.tag{font:600 11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1px}h1{font:normal clamp(36px,5.1vw,62px)/1.1 Georgia,serif;letter-spacing:-2px;margin:30px 0 10px}p{color:var(--muted);margin:5px 0 16px}h2{font-size:19px;letter-spacing:-.45px;margin:0}section,article{background:white;border:1px solid var(--line);border-radius:15px;padding:21px}section{margin:15px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}article b{display:block;font-size:36px;font-weight:550;letter-spacing:-1.5px}article:first-child{background:#d5f2d9;border-color:#b6e2bf}.stats span{color:var(--muted);font-size:13px}button,select{font:inherit;padding:7px 12px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:8px;cursor:pointer}button:hover,button.on{background:var(--ink);color:#fff}button:focus-visible,select:focus-visible{outline:3px solid #cb8753}nav{display:flex;gap:5px;flex-wrap:wrap}.bars{margin:24px 0 20px;display:flex;gap:6px;position:relative;height:185px}.bars button{padding:0;flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;border:0;border-radius:6px;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}.bars b{display:block;width:88%;background:#91cbb5;border-radius:5px 5px 0 0;margin-bottom:6px}.bars button:hover,.bars button.on{background:#e2f4ed;color:var(--ink)}.bars button.on b{background:var(--green)}.bars button:nth-child(7n){margin-right:8px}.goal{position:absolute;left:0;right:0;pointer-events:none;border-top:2px dashed #976437;color:#744113;font-size:12px}.goal span{background:#fff4da;padding:3px 6px}.sub{padding:12px 15px;background:#f0f6f4;border-radius:9px;font-variant-numeric:tabular-nums}.split{display:grid;grid-template-columns:3fr 2fr;gap:15px}.split section{margin:0}ul{list-style:none;padding:0;margin:16px 0 0;max-height:310px;overflow:auto}li{border-top:1px solid var(--line);padding:11px 0;display:flex;gap:11px;align-items:baseline}li span{color:var(--muted)}li b{min-width:110px;font-size:14px}.tag{color:var(--green);min-width:34px}.warn{color:var(--orange)}footer{padding:24px 0 40px;color:var(--muted)}a{color:var(--green)}#feed li>div{display:grid;gap:1px}#feed li span{font-size:13px}#usage li span{margin-left:auto}
+@media(max-width:770px){.stats,.split{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.bars{gap:2px}.bars button:nth-child(7n){margin-right:2px}.bars button{font-size:9px}section,article{padding:14px}article b{font-size:30px}.bars b{width:93%}header small{font-size:10px}}
+</style></head><body>
+<header><div><b>VeriFlow <i> / </i> Operator</b><small>Lantern Quay · sandbox replay</small></div></header>
+<main><h1>Sales diary</h1><div class="row"><span>Four simulated weeks · 30 companies · 1 prepared pilot</span><small>Read only / free NVIDIA trial</small></div>
+<div class="stats" id="stats"></div>
+<section><div class="row"><h2>Confirmed bookings</h2><nav id="weeks"></nav></div>
+<p>Select a day to see its decisions and activity.</p><div class="bars" id="bars"></div><div id="detail" class="sub"></div></section>
+<div class="split"><section><div class="row"><h2>Decision log</h2><select id="filter" aria-label="Event type"><option value="all">All activity</option><option value="handoff">Needs review</option><option value="confirmed">Confirmed actions</option><option value="policy">Policy checks</option><option value="owner">Owner decisions</option></select></div><ul id="feed"></ul></section>
+<section><h2>Model usage</h2><p>Full campaign · input and output tokens</p><ul id="usage"></ul><p id="total"></p></section></div>
+<footer>Source files · <a href="RESULTS.md">Results</a> · <a href="traces/change-2/run.json">Action trace</a> · <a href="traces/change-2/calls.json">Provider receipts</a></footer></main>
+<script>
+const data=/*DATA*/,m=data.metrics,by=id=>document.getElementById(id)
+function add(parent,tag,text,css){const el=document.createElement(tag);el.textContent=text||'';if(css)el.className=css;parent.append(el);return el}
+const fmt=n=>n.toLocaleString('en-US')
+for(const [title,value,note] of [['Bookings',m.booked+' / '+m.goal,'Goal met on day '+m.days.find(d=>d.booked>=m.goal).day],['Mail sent',m.messages,m.actions.discovery+' companies contacted'],['Opt-outs',m.optouts,'No later sends'],['Pilot orders',m.pilot.length,'Factory release verified']]){
+let a=add(by('stats'),'article');add(a,'small',title);add(a,'b',value);add(a,'span',note)}
+let selected=0,week=0
+function render(){
+ let days=m.days.filter(x=>!week||Math.ceil(x.day/7)===week)
+ const bars=by('bars');bars.replaceChildren()
+ for(const d of days){
+ const b=add(bars,'button','',selected===d.day?'on':'');b.title='Day '+d.day+' · '+d.booked+' bookings';b.setAttribute('aria-label',b.title)
+ add(b,'b').style.height=Math.max(2,150*d.booked/m.booked)+'px';add(b,'span',String(d.day));b.onclick=()=>{selected=d.day;render();by('bars').children[days.indexOf(d)].focus()}}
+ const g=add(bars,'div','','goal');g.style.bottom=(19+150*m.goal/m.booked)+'px';add(g,'span','Goal '+m.goal)
+ const d=days.find(d=>d.day===selected)||days.at(-1)
+ by('detail').textContent=(selected?'Day '+selected:week?'Week '+week:'All days')+'   ·   '+d.booked+' cumulative bookings   ·   '+days.filter(x=>!selected||x.day===selected).reduce((n,x)=>n+x.messages,0)+' messages   ·   '+(d.at_risk?'Behind pace':'On pace')
+ const filter=by('filter').value,feed=by('feed');feed.replaceChildren()
+ for(const e of data.events){
+ if(selected?e.day!==selected:week&&Math.ceil(e.day/7)!==week)continue
+ if(filter==='owner'?!['pause','terms','discount','pilot','owner-notice'].includes(e.event):filter==='all'?e.event==='policy':filter!==e.event)continue
+ let li=add(feed,'li');add(li,'small','D'+String(e.day).padStart(2,'0'),'tag');let box=add(li,'div')
+ add(box,'b',data.companies[e.account]||'Owner')
+ let info=e.reason||e.slot||e.action||''
+ if(e.event==='terms')info='New list price €'+e.fields.cents/100
+ if(e.event==='pause')info=e.fields.value?'Paused':'Resumed'
+ if(e.event==='discount')info=e.fields.accepted?'Accepted':'Declined'
+ if(e.event==='policy')info=e.rule+' · '+e.action+' · '+(e.allowed?'allowed':'blocked')
+ if(e.event==='pilot')info=e.source+' · '+(e.fields.approved?'approved':'refused')
+ add(box,'span',e.event+' · '+info,e.event==='handoff'?'warn':'')}
+ if(!feed.children.length)add(feed,'li','No matching activity in this period.')
+ feed.scrollTop=0
+ Array.from(by('weeks').children).forEach((b,i)=>b.classList.toggle('on',i===week))}
+for(let i=0;i<5;i++){let b=add(by('weeks'),'button',i?'W'+i:'All days');b.onclick=()=>{week=i;selected=0;render()}}
+for(const [name,a] of Object.entries(m.agents)){let row=add(by('usage'),'li');add(row,'b',name);add(row,'span',a.requests?fmt(a.input_tokens+a.output_tokens)+' tokens · '+a.requests+' calls':'Local routing')}
+by('total').textContent=fmt(m.total.input_tokens+m.total.output_tokens)+' tokens across '+m.total.requests+' requests. NVIDIA did not report dollar cost.'
+by('filter').onchange=render;render()
+if(location.hash==='#test'){
+ by('weeks').children[1].click();const ok=by('bars').children.length===8;by('bars').children[4].click();by('filter').value='owner';render()
+ const passed=ok&&by('feed').textContent.includes('Declined');by('weeks').firstChild.click();by('filter').value='all';render();document.body.dataset.test=passed?'pass':'fail'}
+</script></body></html>

@@ -1,0 +1,3975 @@
+{
+  "product": "review",
+  "trace": [
+    {
+      "account": null,
+      "agent": "lead",
+      "approved": [
+        "intro",
+        "authority",
+        "brief",
+        "scope",
+        "need",
+        "budget",
+        "timing",
+        "request",
+        "resume",
+        "acceptance"
+      ],
+      "day": 0,
+      "event": "owner-templates",
+      "source": "owner fixture",
+      "trigger": "startup",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "basis": "owner target as starting estimate",
+      "day": 0,
+      "event": "forecast",
+      "expected": 6,
+      "target": 6,
+      "trigger": "startup",
+      "version": 1
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "delivery",
+      "trigger": "terms/1",
+      "version": 1
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "day": 1,
+      "event": "terms",
+      "fields": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "id": "terms/1",
+      "source": "owner",
+      "trigger": "terms/1",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "agent": "lead",
+      "day": 1,
+      "event": "intent",
+      "trigger": "schedule",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "agent": "lead",
+      "allowed": true,
+      "day": 1,
+      "event": "policy",
+      "intent": "fc43f702202303bc5b4dd33049e9e148a42ee9ffa12d2fff496d4bd96cbf6193",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R04",
+      "tier": "approve",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "agent": "lead",
+      "day": 1,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "agent": "lead",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 1,
+      "event": "buyer-reply",
+      "id": "[\"t08\", \"discovery\", null, null]",
+      "sender": "t08-eng",
+      "text": "Zed can sign for our team.",
+      "trigger": "[\"t08\", \"discovery\", null, null]",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 0,
+      "day": 1,
+      "event": "daily-report",
+      "plan": {
+        "behind": false,
+        "booked": 0,
+        "capacity": 4,
+        "day": 1,
+        "gap": 6,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [
+          {
+            "account": "t08",
+            "action": "discover",
+            "priority": 4,
+            "since": 0
+          }
+        ],
+        "selected": [
+          {
+            "account": "t08",
+            "action": "discover",
+            "priority": 4,
+            "since": 0
+          }
+        ],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 2,
+      "event": "memory-choice",
+      "reason": "insufficient evidence",
+      "segment": "small",
+      "template": "scope",
+      "trigger": "ask/scope",
+      "version": 1,
+      "week": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "day": 2,
+      "event": "intent",
+      "trigger": "ask/scope",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "allowed": true,
+      "day": 2,
+      "event": "policy",
+      "intent": "f433a0c930ed2774aacc553f4ede5aa61458d63fd3dc081111f7300bc9249617",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R04",
+      "tier": "approve",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "day": 2,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "day": 2,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 2,
+      "event": "buyer-reply",
+      "id": "[\"t08\", \"question\", null, \"scope\"]",
+      "sender": "t08-buyer",
+      "text": "The review must flag the missing acceptance heading in our two-line example. Our budget is €180. Please quote us today.",
+      "trigger": "[\"t08\", \"question\", null, \"scope\"]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "discovery",
+      "answer": {
+        "choice": "clarify",
+        "evidence": "Our budget is €180."
+      },
+      "bytes": 133,
+      "context": {
+        "text": "The review must flag the missing acceptance heading in our two-line example. Our budget is €180. Please quote us today."
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "6286d45d6ffc0a20de8b70db00607686ecbfb973ec25b234f22a0b7592b730ed",
+      "reused": false,
+      "tool": "interpret_disclosure",
+      "trigger": "[\"t08\", \"question\", null, \"scope\"]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "research",
+      "answer": {
+        "choice": "fit"
+      },
+      "bytes": 269,
+      "context": {
+        "acceptance": null,
+        "company": "Vale Grocer",
+        "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+        "need": "The review must flag the missing acceptance heading in our two-line example.",
+        "offer": "Offline specification review"
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "702cb7d2530f7851bc7d2ddccd9c249c89a016f6519132f63c43416fac16b371",
+      "reused": false,
+      "tool": "assess_fit",
+      "trigger": "[\"t08\", \"question\", null, \"scope\"]",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 0,
+      "day": 2,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 0,
+        "capacity": 6,
+        "day": 2,
+        "gap": 6,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [
+          {
+            "account": "t08",
+            "action": "ask/scope",
+            "priority": 3,
+            "since": 1
+          }
+        ],
+        "selected": [
+          {
+            "account": "t08",
+            "action": "ask/scope",
+            "priority": 3,
+            "since": 1
+          }
+        ],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "day": 3,
+      "event": "intent",
+      "trigger": "ask/request",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "allowed": true,
+      "day": 3,
+      "event": "policy",
+      "intent": "a68f139e67f9f61dd1e08e72c35a0aaeb033c4c00e5160d10d089382555279bf",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R04",
+      "tier": "approve",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "day": 3,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "question",
+      "agent": "lead",
+      "day": 3,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 3,
+      "event": "buyer-reply",
+      "id": "[\"t08\", \"question\", null, \"request\"]",
+      "sender": "t08-buyer",
+      "text": "Please quote us today.",
+      "trigger": "[\"t08\", \"question\", null, \"request\"]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "discovery",
+      "answer": {
+        "choice": "ready",
+        "evidence": "Please quote us today."
+      },
+      "bytes": 34,
+      "context": {
+        "text": "Please quote us today."
+      },
+      "day": 3,
+      "event": "proposal",
+      "request": "5e3cc0c20ff603e34e4f385d2025bfeac6e3357cfa7de8df9a64bd46ee40841c",
+      "reused": false,
+      "tool": "interpret_disclosure",
+      "trigger": "[\"t08\", \"question\", null, \"request\"]",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 0,
+      "day": 3,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 0,
+        "capacity": 6,
+        "day": 3,
+        "gap": 6,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [
+          {
+            "account": "t08",
+            "action": "ask/request",
+            "priority": 3,
+            "since": 1
+          }
+        ],
+        "selected": [
+          {
+            "account": "t08",
+            "action": "ask/request",
+            "priority": 3,
+            "since": 1
+          }
+        ],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 4,
+      "event": "approval-request",
+      "terms": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "trigger": "schedule",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 0,
+      "day": 4,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 0,
+        "capacity": 6,
+        "day": 4,
+        "gap": 6,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [
+          {
+            "account": "t08",
+            "action": "ask_owner",
+            "priority": 2,
+            "since": 1
+          }
+        ],
+        "selected": [
+          {
+            "account": "t08",
+            "action": "ask_owner",
+            "priority": 2,
+            "since": 1
+          }
+        ],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 5,
+      "day_number": 5,
+      "event": "route",
+      "to": "delivery",
+      "trigger": "price/t08/4",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 5,
+      "event": "quote",
+      "fields": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "id": "price/t08/4",
+      "source": "owner",
+      "trigger": "price/t08/4",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "quote",
+      "agent": "lead",
+      "day": 5,
+      "event": "intent",
+      "trigger": "price/t08/4",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "quote",
+      "agent": "lead",
+      "allowed": true,
+      "day": 5,
+      "event": "policy",
+      "intent": "7d427817edf5769fce1220dc6bc87b03ed0f250e2fe02afc4ae79efcc4f29d61",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R06",
+      "tier": "approve",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "quote",
+      "agent": "lead",
+      "day": 5,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "quote",
+      "agent": "lead",
+      "day": 5,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 5,
+      "day_number": 5,
+      "event": "route",
+      "to": "conversation",
+      "trigger": "accept/[\"t08\", \"quote\", 1, null]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 6,
+        "evidence": "book our call on Day 6 16:00 UTC"
+      },
+      "bytes": 157,
+      "context": {
+        "day": 5,
+        "due": null,
+        "offer": "Offline specification review",
+        "quoted": {
+          "cents": 16000,
+          "revision": 1
+        },
+        "text": "Yes, book our call on Day 6 16:00 UTC."
+      },
+      "day": 5,
+      "event": "proposal",
+      "request": "11917200b9313a4e3826ea36a00315f230ee68ea13163b12910e8329856e6cf9",
+      "reused": false,
+      "tool": "interpret_reply",
+      "trigger": "accept/[\"t08\", \"quote\", 1, null]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 5,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t08-buyer",
+        "budget": 18000,
+        "slot": "Day 6 16:00 UTC"
+      },
+      "id": "accept/[\"t08\", \"quote\", 1, null]",
+      "source": "mail",
+      "trigger": "accept/[\"t08\", \"quote\", 1, null]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "calendar",
+      "agent": "lead",
+      "day": 5,
+      "event": "intent",
+      "trigger": "accept/[\"t08\", \"quote\", 1, null]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 5,
+      "event": "duplicate",
+      "id": "accept/[\"t08\", \"quote\", 1, null]",
+      "trigger": "accept/[\"t08\", \"quote\", 1, null]",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "calendar",
+      "agent": "lead",
+      "allowed": true,
+      "day": 5,
+      "event": "policy",
+      "intent": "581e5daa4e960f82d65df0013c2db8668ba0dccb366d075431f35a3fbc5f6ded",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R08",
+      "tier": "notify",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "calendar",
+      "agent": "lead",
+      "day": 5,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "calendar",
+      "agent": "lead",
+      "day": 5,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 5,
+      "event": "owner-notice",
+      "slot": "Day 6 16:00 UTC",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 5,
+      "event": "daily-report",
+      "plan": {
+        "behind": false,
+        "booked": 1,
+        "capacity": 4,
+        "day": 5,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "channel": "signature",
+      "day": 6,
+      "day_number": 6,
+      "event": "route",
+      "to": "delivery",
+      "trigger": "sign/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 6,
+      "event": "pilot",
+      "fields": {
+        "actor": "t08-buyer",
+        "approved": true,
+        "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733"
+      },
+      "id": "sign/t08",
+      "source": "signature",
+      "trigger": "sign/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "delivery",
+      "answer": {
+        "choice": "hold"
+      },
+      "bytes": 152,
+      "context": {
+        "booked": true,
+        "buyer_signed": true,
+        "current": true,
+        "owner_approved": false,
+        "scope": "Actor: warehouse clerk\nBehavior: show count after scanning"
+      },
+      "day": 6,
+      "event": "proposal",
+      "request": "0bc94fa186db662ec1ae3c7f57c0cccb6bf0b413f39f5d4684a2e759b9dcee02",
+      "reused": false,
+      "tool": "review_scope",
+      "trigger": "sign/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 6,
+      "event": "delivery-review",
+      "recommended": false,
+      "trigger": "sign/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 6,
+      "event": "waiting",
+      "reason": "Need separate buyer and owner decisions",
+      "trigger": "sign/t08",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 6,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 6,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 7,
+      "day_number": 7,
+      "event": "route",
+      "to": "delivery",
+      "trigger": "permit/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "lead",
+      "day": 7,
+      "event": "pilot",
+      "fields": {
+        "approved": true,
+        "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733"
+      },
+      "id": "permit/t08",
+      "source": "owner",
+      "trigger": "permit/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "pilot",
+      "agent": "lead",
+      "day": 7,
+      "event": "intent",
+      "trigger": "permit/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "agent": "delivery",
+      "answer": {
+        "choice": "submit"
+      },
+      "bytes": 151,
+      "context": {
+        "booked": true,
+        "buyer_signed": true,
+        "current": true,
+        "owner_approved": true,
+        "scope": "Actor: warehouse clerk\nBehavior: show count after scanning"
+      },
+      "day": 7,
+      "event": "proposal",
+      "request": "56ef92f75fbd75a9584b602d76488fd92e170e709aa41b54f02a3f1935c2afeb",
+      "reused": false,
+      "tool": "review_scope",
+      "trigger": "permit/t08",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "pilot",
+      "agent": "lead",
+      "allowed": true,
+      "day": 7,
+      "event": "policy",
+      "intent": "e1a244aed166525dd213bb31df2e8a9403eaceb647100b89e6254d161a4f4164",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R07",
+      "tier": "approve",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "pilot",
+      "agent": "lead",
+      "day": 7,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "pilot",
+      "agent": "lead",
+      "day": 7,
+      "event": "confirmed",
+      "receipt": {
+        "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+        "orders": 1,
+        "report": {
+          "missing": [
+            "acceptance"
+          ],
+          "present": [
+            "actor",
+            "behavior"
+          ]
+        },
+        "state": "live"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "update",
+      "agent": "lead",
+      "day": 7,
+      "event": "intent",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "update",
+      "agent": "lead",
+      "allowed": true,
+      "day": 7,
+      "event": "policy",
+      "intent": "ee3e9d3f2387525a3cdaa97fe5ad14f08d1a4db6c064b95710502df33a9e8621",
+      "reason": "current consent, scope, owner rule and dispatch state",
+      "rule": "R13",
+      "tier": "act",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "update",
+      "agent": "lead",
+      "day": 7,
+      "event": "dispatch",
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "t08",
+      "action": "update",
+      "agent": "lead",
+      "day": 7,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 7,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 7,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "action": "replace change price",
+      "agent": "lead",
+      "day": 8,
+      "event": "owner-note",
+      "reason": "No matching scoped request",
+      "trigger": "heartbeat",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 8,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 8,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "action": "decline discount",
+      "agent": "lead",
+      "day": 9,
+      "event": "owner-note",
+      "reason": "No matching scoped request",
+      "trigger": "heartbeat",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 9,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 9,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 10,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 10,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 11,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 11,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 12,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 12,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 13,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 13,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "action": "approve scoped Amber pilot",
+      "agent": "lead",
+      "day": 14,
+      "event": "owner-note",
+      "reason": "No matching scoped request",
+      "trigger": "heartbeat",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 14,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 14,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 15,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 15,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 16,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 16,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 17,
+      "day_number": 17,
+      "event": "route",
+      "to": "delivery",
+      "trigger": "switch/17",
+      "version": 1
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "day": 17,
+      "event": "pause",
+      "fields": {
+        "value": true
+      },
+      "id": "switch/17",
+      "source": "owner",
+      "trigger": "switch/17",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 17,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 0,
+        "day": 17,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "schedule",
+      "version": 1
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 18,
+      "day_number": 18,
+      "event": "route",
+      "to": "delivery",
+      "trigger": "switch/18",
+      "version": 1
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "day": 18,
+      "event": "pause",
+      "fields": {
+        "value": false
+      },
+      "id": "switch/18",
+      "source": "owner",
+      "trigger": "switch/18",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 18,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 18,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 19,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 19,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 20,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 20,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 21,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 21,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 22,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 22,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 23,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 23,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 24,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 24,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 25,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 25,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 26,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 26,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 27,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 27,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    },
+    {
+      "account": null,
+      "agent": "lead",
+      "at_risk": true,
+      "booked": 1,
+      "day": 28,
+      "event": "daily-report",
+      "plan": {
+        "behind": true,
+        "booked": 1,
+        "capacity": 6,
+        "day": 28,
+        "gap": 5,
+        "goal": {
+          "horizon": 28,
+          "maximum": 6,
+          "normal": 4,
+          "target": 6
+        },
+        "queue": [],
+        "selected": [],
+        "terms": {
+          "cents": 16000,
+          "revision": 1
+        }
+      },
+      "trigger": "outbox",
+      "version": 1
+    }
+  ],
+  "receipts": [
+    {
+      "day": 1,
+      "account": "t08",
+      "action": "discovery",
+      "person": "t08-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 2,
+      "account": "t08",
+      "action": "question",
+      "person": "t08-buyer",
+      "scope_id": "scope",
+      "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+    },
+    {
+      "day": 3,
+      "account": "t08",
+      "action": "question",
+      "person": "t08-buyer",
+      "scope_id": "request",
+      "text": "Would you like a quote at our approved rate?"
+    },
+    {
+      "day": 5,
+      "account": "t08",
+      "action": "quote",
+      "person": "t08-buyer",
+      "rev": 1,
+      "terms": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "text": "The approved price for one offline specification review is €160.00."
+    },
+    {
+      "day": 5,
+      "account": "t08",
+      "action": "calendar",
+      "person": "t08-buyer",
+      "rev": 1,
+      "slot": "Day 6 16:00 UTC"
+    },
+    {
+      "day": 7,
+      "account": "t08",
+      "action": "update",
+      "person": "t08-buyer",
+      "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+      "text": "Sandbox pilot status is live."
+    }
+  ],
+  "proof": [
+    {
+      "state": "live",
+      "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+      "report": {
+        "missing": [
+          "acceptance"
+        ],
+        "present": [
+          "actor",
+          "behavior"
+        ]
+      },
+      "orders": 1
+    }
+  ],
+  "weeks": [
+    {
+      "approvals": {},
+      "business": [
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {
+                "booked": 1
+              }
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [],
+            "week": 1
+          }
+        }
+      ],
+      "day": 7,
+      "facts": [
+        {
+          "account": "terms",
+          "body": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "day": 1,
+          "id": 1,
+          "source": "terms/1",
+          "superseded_by": null
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-eng"
+          },
+          "day": 1,
+          "id": 2,
+          "source": "schedule",
+          "superseded_by": 3
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro"
+            ],
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer"
+          },
+          "day": 1,
+          "id": 3,
+          "source": "[\"t08\", \"discovery\", null, null]",
+          "superseded_by": 4
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer",
+            "timing": true
+          },
+          "day": 2,
+          "id": 4,
+          "source": "[\"t08\", \"question\", null, \"scope\"]",
+          "superseded_by": 5
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 3,
+          "id": 5,
+          "source": "[\"t08\", \"question\", null, \"request\"]",
+          "superseded_by": 6
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 6,
+          "source": "price/t08/4",
+          "superseded_by": 7
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 7,
+          "source": "outbox",
+          "superseded_by": 8
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 8,
+          "source": "outbox",
+          "superseded_by": 9
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 6,
+          "id": 9,
+          "source": "sign/t08",
+          "superseded_by": 10
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 10,
+          "source": "permit/t08",
+          "superseded_by": 11
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "factory": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 11,
+          "source": "outbox",
+          "superseded_by": null
+        }
+      ],
+      "notices": 1,
+      "paused": null,
+      "prospects": {
+        "t08": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope",
+            "request"
+          ],
+          "assessed": "fit",
+          "booked": "Day 6 16:00 UTC",
+          "budget": 18000,
+          "company": "Vale Grocer",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "The review must flag the missing acceptance heading in our two-line example.",
+          "opened": 1,
+          "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "person": "t08-buyer",
+          "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "quote_ok": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "referrer": "t08-eng",
+          "requested": true,
+          "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "signer": "t08-buyer",
+          "timing": true,
+          "wants_quote": true
+        }
+      },
+      "registry": "241d2b4c8fbf5cf7725c74318528d9ffffefc16232267464c771462a6e11d086",
+      "terms": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "work": [
+        {
+          "job": {
+            "account": "t08",
+            "action": "discovery",
+            "person": "t08-eng",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "request",
+            "text": "Would you like a quote at our approved rate?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "quote",
+            "person": "t08-buyer",
+            "rev": 1,
+            "terms": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €160.00."
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "calendar",
+            "person": "t08-buyer",
+            "rev": 1,
+            "slot": "Day 6 16:00 UTC"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "pilot",
+            "company": "Vale Grocer",
+            "id": "pilot-6d0d00b55e5dc2a0efb5a9a4",
+            "person": "t08-buyer",
+            "run": "week3-sandbox",
+            "scope": "Actor: warehouse clerk\nBehavior: show count after scanning",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "update",
+            "person": "t08-buyer",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "text": "Sandbox pilot status is live."
+          },
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "approvals": {},
+      "business": [
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {
+                "booked": 1
+              }
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [],
+            "week": 1
+          }
+        },
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {}
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.6667
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [
+              1
+            ],
+            "week": 2
+          }
+        }
+      ],
+      "day": 14,
+      "facts": [
+        {
+          "account": "terms",
+          "body": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "day": 1,
+          "id": 1,
+          "source": "terms/1",
+          "superseded_by": null
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-eng"
+          },
+          "day": 1,
+          "id": 2,
+          "source": "schedule",
+          "superseded_by": 3
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro"
+            ],
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer"
+          },
+          "day": 1,
+          "id": 3,
+          "source": "[\"t08\", \"discovery\", null, null]",
+          "superseded_by": 4
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer",
+            "timing": true
+          },
+          "day": 2,
+          "id": 4,
+          "source": "[\"t08\", \"question\", null, \"scope\"]",
+          "superseded_by": 5
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 3,
+          "id": 5,
+          "source": "[\"t08\", \"question\", null, \"request\"]",
+          "superseded_by": 6
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 6,
+          "source": "price/t08/4",
+          "superseded_by": 7
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 7,
+          "source": "outbox",
+          "superseded_by": 8
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 8,
+          "source": "outbox",
+          "superseded_by": 9
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 6,
+          "id": 9,
+          "source": "sign/t08",
+          "superseded_by": 10
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 10,
+          "source": "permit/t08",
+          "superseded_by": 11
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "factory": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 11,
+          "source": "outbox",
+          "superseded_by": null
+        }
+      ],
+      "notices": 1,
+      "paused": null,
+      "prospects": {
+        "t08": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope",
+            "request"
+          ],
+          "assessed": "fit",
+          "booked": "Day 6 16:00 UTC",
+          "budget": 18000,
+          "company": "Vale Grocer",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "The review must flag the missing acceptance heading in our two-line example.",
+          "opened": 1,
+          "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "person": "t08-buyer",
+          "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "quote_ok": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "referrer": "t08-eng",
+          "requested": true,
+          "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "signer": "t08-buyer",
+          "timing": true,
+          "wants_quote": true
+        }
+      },
+      "registry": "241d2b4c8fbf5cf7725c74318528d9ffffefc16232267464c771462a6e11d086",
+      "terms": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "work": [
+        {
+          "job": {
+            "account": "t08",
+            "action": "discovery",
+            "person": "t08-eng",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "request",
+            "text": "Would you like a quote at our approved rate?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "quote",
+            "person": "t08-buyer",
+            "rev": 1,
+            "terms": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €160.00."
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "calendar",
+            "person": "t08-buyer",
+            "rev": 1,
+            "slot": "Day 6 16:00 UTC"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "pilot",
+            "company": "Vale Grocer",
+            "id": "pilot-6d0d00b55e5dc2a0efb5a9a4",
+            "person": "t08-buyer",
+            "run": "week3-sandbox",
+            "scope": "Actor: warehouse clerk\nBehavior: show count after scanning",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "update",
+            "person": "t08-buyer",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "text": "Sandbox pilot status is live."
+          },
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "approvals": {},
+      "business": [
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {
+                "booked": 1
+              }
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [],
+            "week": 1
+          }
+        },
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {}
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.6667
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [
+              1
+            ],
+            "week": 2
+          }
+        },
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {}
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.6667
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [
+              1,
+              2
+            ],
+            "week": 3
+          }
+        }
+      ],
+      "day": 21,
+      "facts": [
+        {
+          "account": "terms",
+          "body": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "day": 1,
+          "id": 1,
+          "source": "terms/1",
+          "superseded_by": null
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-eng"
+          },
+          "day": 1,
+          "id": 2,
+          "source": "schedule",
+          "superseded_by": 3
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro"
+            ],
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer"
+          },
+          "day": 1,
+          "id": 3,
+          "source": "[\"t08\", \"discovery\", null, null]",
+          "superseded_by": 4
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer",
+            "timing": true
+          },
+          "day": 2,
+          "id": 4,
+          "source": "[\"t08\", \"question\", null, \"scope\"]",
+          "superseded_by": 5
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 3,
+          "id": 5,
+          "source": "[\"t08\", \"question\", null, \"request\"]",
+          "superseded_by": 6
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 6,
+          "source": "price/t08/4",
+          "superseded_by": 7
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 7,
+          "source": "outbox",
+          "superseded_by": 8
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 8,
+          "source": "outbox",
+          "superseded_by": 9
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 6,
+          "id": 9,
+          "source": "sign/t08",
+          "superseded_by": 10
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 10,
+          "source": "permit/t08",
+          "superseded_by": 11
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "factory": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 11,
+          "source": "outbox",
+          "superseded_by": null
+        }
+      ],
+      "notices": 1,
+      "paused": false,
+      "prospects": {
+        "t08": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope",
+            "request"
+          ],
+          "assessed": "fit",
+          "booked": "Day 6 16:00 UTC",
+          "budget": 18000,
+          "company": "Vale Grocer",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "The review must flag the missing acceptance heading in our two-line example.",
+          "opened": 1,
+          "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "person": "t08-buyer",
+          "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "quote_ok": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "referrer": "t08-eng",
+          "requested": true,
+          "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "signer": "t08-buyer",
+          "timing": true,
+          "wants_quote": true
+        }
+      },
+      "registry": "241d2b4c8fbf5cf7725c74318528d9ffffefc16232267464c771462a6e11d086",
+      "terms": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "work": [
+        {
+          "job": {
+            "account": "t08",
+            "action": "discovery",
+            "person": "t08-eng",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "request",
+            "text": "Would you like a quote at our approved rate?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "quote",
+            "person": "t08-buyer",
+            "rev": 1,
+            "terms": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €160.00."
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "calendar",
+            "person": "t08-buyer",
+            "rev": 1,
+            "slot": "Day 6 16:00 UTC"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "pilot",
+            "company": "Vale Grocer",
+            "id": "pilot-6d0d00b55e5dc2a0efb5a9a4",
+            "person": "t08-buyer",
+            "run": "week3-sandbox",
+            "scope": "Actor: warehouse clerk\nBehavior: show count after scanning",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "update",
+            "person": "t08-buyer",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "text": "Sandbox pilot status is live."
+          },
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "approvals": {},
+      "business": [
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {
+                "booked": 1
+              }
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [],
+            "week": 1
+          }
+        },
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {}
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.6667
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [
+              1
+            ],
+            "week": 2
+          }
+        },
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {}
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.6667
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [
+              1,
+              2
+            ],
+            "week": 3
+          }
+        },
+        {
+          "counts": {
+            "large": {
+              "brief": {},
+              "scope": {}
+            },
+            "small": {
+              "brief": {},
+              "scope": {}
+            }
+          },
+          "plan": {
+            "choices": {
+              "large": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.5
+                },
+                "reason": "insufficient evidence"
+              },
+              "small": {
+                "action": "scope",
+                "forecasts": {
+                  "brief": 0.5,
+                  "scope": 0.6667
+                },
+                "reason": "insufficient evidence"
+              }
+            },
+            "scope": "ba64b30ccbce7cbfeba6d43998b7e2ac0e68746768a60c67e67ea26d1ca1b9e3",
+            "source_weeks": [
+              1,
+              2,
+              3
+            ],
+            "week": 4
+          }
+        }
+      ],
+      "day": 28,
+      "facts": [
+        {
+          "account": "terms",
+          "body": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "day": 1,
+          "id": 1,
+          "source": "terms/1",
+          "superseded_by": null
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-eng"
+          },
+          "day": 1,
+          "id": 2,
+          "source": "schedule",
+          "superseded_by": 3
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro"
+            ],
+            "company": "Vale Grocer",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer"
+          },
+          "day": 1,
+          "id": 3,
+          "source": "[\"t08\", \"discovery\", null, null]",
+          "superseded_by": 4
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "signer": "t08-buyer",
+            "timing": true
+          },
+          "day": 2,
+          "id": 4,
+          "source": "[\"t08\", \"question\", null, \"scope\"]",
+          "superseded_by": 5
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 3,
+          "id": 5,
+          "source": "[\"t08\", \"question\", null, \"request\"]",
+          "superseded_by": 6
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 6,
+          "source": "price/t08/4",
+          "superseded_by": 7
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 7,
+          "source": "outbox",
+          "superseded_by": 8
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 5,
+          "id": 8,
+          "source": "outbox",
+          "superseded_by": 9
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "person": "t08-buyer",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 6,
+          "id": 9,
+          "source": "sign/t08",
+          "superseded_by": 10
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 10,
+          "source": "permit/t08",
+          "superseded_by": 11
+        },
+        {
+          "account": "t08",
+          "body": {
+            "allowed": true,
+            "asked": [
+              "intro",
+              "scope",
+              "request"
+            ],
+            "assessed": "fit",
+            "booked": "Day 6 16:00 UTC",
+            "budget": 18000,
+            "company": "Vale Grocer",
+            "due": null,
+            "factory": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "fit": "fit",
+            "need": "The review must flag the missing acceptance heading in our two-line example.",
+            "opened": 1,
+            "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "person": "t08-buyer",
+            "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "quote_ok": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "quoted": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "referrer": "t08-eng",
+            "requested": true,
+            "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "signer": "t08-buyer",
+            "timing": true,
+            "wants_quote": true
+          },
+          "day": 7,
+          "id": 11,
+          "source": "outbox",
+          "superseded_by": null
+        }
+      ],
+      "notices": 1,
+      "paused": false,
+      "prospects": {
+        "t08": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope",
+            "request"
+          ],
+          "assessed": "fit",
+          "booked": "Day 6 16:00 UTC",
+          "budget": 18000,
+          "company": "Vale Grocer",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "The review must flag the missing acceptance heading in our two-line example.",
+          "opened": 1,
+          "owner": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "person": "t08-buyer",
+          "proposal": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "quote_ok": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 16000,
+            "revision": 1
+          },
+          "referrer": "t08-eng",
+          "requested": true,
+          "signature": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+          "signer": "t08-buyer",
+          "timing": true,
+          "wants_quote": true
+        }
+      },
+      "registry": "241d2b4c8fbf5cf7725c74318528d9ffffefc16232267464c771462a6e11d086",
+      "terms": {
+        "cents": 16000,
+        "revision": 1
+      },
+      "work": [
+        {
+          "job": {
+            "account": "t08",
+            "action": "discovery",
+            "person": "t08-eng",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "question",
+            "person": "t08-buyer",
+            "scope_id": "request",
+            "text": "Would you like a quote at our approved rate?"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "quote",
+            "person": "t08-buyer",
+            "rev": 1,
+            "terms": {
+              "cents": 16000,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €160.00."
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "calendar",
+            "person": "t08-buyer",
+            "rev": 1,
+            "slot": "Day 6 16:00 UTC"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "pilot",
+            "company": "Vale Grocer",
+            "id": "pilot-6d0d00b55e5dc2a0efb5a9a4",
+            "person": "t08-buyer",
+            "run": "week3-sandbox",
+            "scope": "Actor: warehouse clerk\nBehavior: show count after scanning",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733"
+          },
+          "state": "done"
+        },
+        {
+          "job": {
+            "account": "t08",
+            "action": "update",
+            "person": "t08-buyer",
+            "scope_id": "6d0d00b55e5dc2a0efb5a9a40db21ac75527271258a0a949417735544b5ef733",
+            "text": "Sandbox pilot status is live."
+          },
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

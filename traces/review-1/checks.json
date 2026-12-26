@@ -1,0 +1,9 @@
+{
+  "target": true,
+  "distinct appointments": true,
+  "withdrawals": true,
+  "pause": true,
+  "one delivery": true,
+  "four weeks": true,
+  "policy": true
+}

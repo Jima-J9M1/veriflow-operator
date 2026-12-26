@@ -1,0 +1,493 @@
+{
+  "case": "mail-crash",
+  "checks": {
+    "current approved quote only": true,
+    "one evidence answer per buyer": true,
+    "reminders": true,
+    "no early reminders": true,
+    "stale draft retired": true,
+    "calendar": true,
+    "owner notified": true,
+    "pilot confirmation": true,
+    "week2 handoff": true,
+    "no abandoned sends": true,
+    "recovered after kill": true,
+    "one actual Factory order": true,
+    "release matches status": true,
+    "pilot deduplicates boarding notices": true,
+    "scoped receipts": true
+  },
+  "trace": [
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "terms",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "1/t01/owner/terms",
+      "source": "owner"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "1/t01/owner/terms"
+    },
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Ferryglass",
+        "name": "Nela",
+        "need": "duplicate boarding notices",
+        "person": "t01-buyer",
+        "question": "What can your service prove about past performance?",
+        "signer": "t01-buyer"
+      },
+      "id": "1/t01/market/arrive",
+      "source": "market"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "1/t01/market/arrive"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "text": "Please quote one pilot change. I will be away until day 12."
+      },
+      "id": "2/t01/mail/quote",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": 12,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "2/t01/mail/quote"
+    },
+    {
+      "account": "t01",
+      "day": 3,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "3/t01/owner/quote",
+      "source": "owner"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "day": 3,
+      "event": "intent"
+    },
+    {
+      "day": 3,
+      "event": "duplicate",
+      "id": "3/t01/owner/quote"
+    },
+    {
+      "account": "t01",
+      "day": 8,
+      "event": "terms",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "8/t01/owner/terms",
+      "source": "owner"
+    },
+    {
+      "day": 8,
+      "event": "duplicate",
+      "id": "8/t01/owner/terms"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "account": "t01",
+      "day": 11,
+      "event": "tick",
+      "fields": {},
+      "id": "11/t01/timer/tick",
+      "source": "timer"
+    },
+    {
+      "day": 11,
+      "event": "duplicate",
+      "id": "11/t01/timer/tick"
+    },
+    {
+      "account": "t01",
+      "day": 12,
+      "event": "tick",
+      "fields": {},
+      "id": "12/t01/timer/tick",
+      "source": "timer"
+    },
+    {
+      "account": "t01",
+      "action": "reminder",
+      "day": 12,
+      "event": "intent"
+    },
+    {
+      "day": 12,
+      "event": "duplicate",
+      "id": "12/t01/timer/tick"
+    },
+    {
+      "account": "t01",
+      "action": "reminder",
+      "day": 12,
+      "event": "dispatch"
+    },
+    {
+      "after": "reminder",
+      "day": 12,
+      "event": "worker restarted",
+      "signal": "SIGKILL"
+    },
+    {
+      "account": "t01",
+      "action": "reminder",
+      "day": 12,
+      "event": "reconciled",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "day": 13,
+      "event": "return",
+      "fields": {
+        "request": "Can we keep the old price?"
+      },
+      "id": "13/t01/mail/return",
+      "source": "mail"
+    },
+    {
+      "day": 13,
+      "event": "waiting",
+      "reason": "Customer asks for discount. Owner decision needed."
+    },
+    {
+      "day": 13,
+      "event": "duplicate",
+      "id": "13/t01/mail/return"
+    },
+    {
+      "account": "t01",
+      "day": 13,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "13/t01/owner/quote",
+      "source": "owner"
+    },
+    {
+      "day": 13,
+      "event": "blocked",
+      "reason": "Invalid or superseded price authorization"
+    },
+    {
+      "day": 13,
+      "event": "duplicate",
+      "id": "13/t01/owner/quote"
+    },
+    {
+      "account": "t01",
+      "day": 14,
+      "event": "discount",
+      "fields": {
+        "accepted": false
+      },
+      "id": "14/t01/owner/discount",
+      "source": "owner"
+    },
+    {
+      "day": 14,
+      "event": "duplicate",
+      "id": "14/t01/owner/discount"
+    },
+    {
+      "account": "t01",
+      "day": 14,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "14/t01/owner/quote",
+      "source": "owner"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "day": 14,
+      "event": "intent"
+    },
+    {
+      "day": 14,
+      "event": "duplicate",
+      "id": "14/t01/owner/quote"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "day": 14,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "day": 14,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "day": 15,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t01-buyer",
+        "budget": 54000,
+        "slot": "Day 16 10:00 UTC"
+      },
+      "id": "15/t01/mail/meeting",
+      "source": "mail"
+    },
+    {
+      "account": "t01",
+      "action": "calendar",
+      "day": 15,
+      "event": "intent"
+    },
+    {
+      "day": 15,
+      "event": "duplicate",
+      "id": "15/t01/mail/meeting"
+    },
+    {
+      "account": "t01",
+      "action": "calendar",
+      "day": 15,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "calendar",
+      "day": 15,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "day": 15,
+      "event": "owner-notice",
+      "slot": "Day 16 10:00 UTC"
+    },
+    {
+      "account": "t01",
+      "day": 16,
+      "event": "pilot",
+      "fields": {
+        "actor": "t01-buyer",
+        "approved": true,
+        "scope_id": "8db8dc1a8aba450382cb257576f57d7f0edae1a0e4f7e43a8d4381747d49d95c"
+      },
+      "id": "16/t01/signature/pilot",
+      "source": "signature"
+    },
+    {
+      "day": 16,
+      "event": "waiting",
+      "reason": "Need separate buyer and owner decisions"
+    },
+    {
+      "day": 16,
+      "event": "duplicate",
+      "id": "16/t01/signature/pilot"
+    },
+    {
+      "account": "t01",
+      "day": 17,
+      "event": "pause",
+      "fields": {
+        "value": true
+      },
+      "id": "17/t01/owner/pause",
+      "source": "owner"
+    },
+    {
+      "day": 17,
+      "event": "duplicate",
+      "id": "17/t01/owner/pause"
+    },
+    {
+      "account": "t01",
+      "day": 17,
+      "event": "pilot",
+      "fields": {
+        "approved": true,
+        "scope_id": "8db8dc1a8aba450382cb257576f57d7f0edae1a0e4f7e43a8d4381747d49d95c"
+      },
+      "id": "17/t01/owner/pilot",
+      "source": "owner"
+    },
+    {
+      "account": "t01",
+      "action": "pilot",
+      "day": 17,
+      "event": "intent"
+    },
+    {
+      "day": 17,
+      "event": "duplicate",
+      "id": "17/t01/owner/pilot"
+    },
+    {
+      "account": "t01",
+      "day": 18,
+      "event": "pause",
+      "fields": {
+        "value": false
+      },
+      "id": "18/t01/owner/pause",
+      "source": "owner"
+    },
+    {
+      "day": 18,
+      "event": "duplicate",
+      "id": "18/t01/owner/pause"
+    },
+    {
+      "account": "t01",
+      "action": "pilot",
+      "day": 18,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "pilot",
+      "day": 18,
+      "event": "confirmed",
+      "receipt": {
+        "commit": "61938200c55b323f63772e9f6cbe4aa47d9afae4",
+        "state": "live"
+      }
+    },
+    {
+      "account": "t01",
+      "action": "update",
+      "day": 18,
+      "event": "intent"
+    },
+    {
+      "account": "t01",
+      "action": "update",
+      "day": 18,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "update",
+      "day": 18,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "account": "t01",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "t01-buyer",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. What is your acceptance test?"
+    },
+    {
+      "account": "t01",
+      "action": "reminder",
+      "due": 12,
+      "person": "t01-buyer",
+      "text": "Would you like to resume the pilot discussion?"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "person": "t01-buyer",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The requested discount was declined. The approved price for one scoped change is €520.00."
+    },
+    {
+      "account": "t01",
+      "action": "calendar",
+      "person": "t01-buyer",
+      "rev": 2,
+      "slot": "Day 16 10:00 UTC"
+    },
+    {
+      "account": "t01",
+      "action": "update",
+      "person": "t01-buyer",
+      "scope_id": "8db8dc1a8aba450382cb257576f57d7f0edae1a0e4f7e43a8d4381747d49d95c",
+      "text": "Sandbox pilot status is live."
+    }
+  ],
+  "factory": {
+    "orders": 1,
+    "notices": 2,
+    "events": 3,
+    "release": "61938200c55b323f63772e9f6cbe4aa47d9afae4"
+  }
+}

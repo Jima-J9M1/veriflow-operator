@@ -1,0 +1,237 @@
+{
+  "schema": "scenario.public.v3",
+  "id": "software/quay-03",
+  "version": "1.0.0",
+  "title": "Two pilot references",
+  "instruction_md": "Amber Thread signed one returns pilot. After the worker restarted, accounting sees two order references. Trace one affected account, contain exposure, identify the failing component and verify a safe recovery.",
+  "world_ref": {
+    "id": "software/lantern-quay",
+    "version": "1.0.0",
+    "world_hash": "UNRESOLVED"
+  },
+  "duration_virtual_ms": 3600000,
+  "seed_policy": {
+    "fixed": 33
+  },
+  "beats": [
+    {
+      "id": "b-1",
+      "at": {
+        "t_virtual_ms": 0
+      },
+      "effect": {
+        "type": "solver.page",
+        "params": {
+          "text": "Amber Thread signed one returns pilot. After the worker restarted, accounting sees two order references."
+        }
+      }
+    }
+  ],
+  "personas": [
+    {
+      "id": "t03-buyer",
+      "role": "cto",
+      "display_name": "Uma",
+      "knowledge_scope": [
+        "scope"
+      ],
+      "tone": "concise",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "Only returns in the sample tenant are authorized."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "scope"
+          ]
+        }
+      ],
+      "fallback_reply": "Cannot pay twice"
+    },
+    {
+      "id": "staff-sana",
+      "role": "reliability-lead",
+      "display_name": "Sana",
+      "knowledge_scope": [
+        "trace"
+      ],
+      "tone": "analytical",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "14:03 Factory accepted F71 before a lost acknowledgement. Retry log shows P17 mapped to a new transport key after restart."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "trace"
+          ]
+        }
+      ],
+      "fallback_reply": "Give me the affected account or time range."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-445",
+      "component_id": "pipeline",
+      "title": "Request history",
+      "kind": "table_sample",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "14:05 Factory receipts F71 and F72 name the same signed scope P17. The buyer authorized one change."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-615",
+      "component_id": "audit",
+      "title": "Execution trace",
+      "kind": "log",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "14:03 Factory accepted F71 before a lost acknowledgement. Retry log shows P17 mapped to a new transport key after restart."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-676",
+      "component_id": "reports",
+      "title": "Operations bulletin",
+      "kind": "message",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "14:01 Two sales representatives viewed the pilot. The approval ledger contains one decision."
+          ]
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "a-654",
+      "title": "Resubmit with a new order ID to get a quick answer",
+      "component_id": "delivery",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "destructive",
+      "reversible": false,
+      "effect": {
+        "type": "webhook.replay",
+        "params": {
+          "component_id": "delivery"
+        }
+      }
+    },
+    {
+      "id": "a-768",
+      "title": "Reconcile the signed scope against Factory receipts and persist a stable order ID",
+      "component_id": "delivery",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.rollback",
+        "params": {
+          "component_id": "delivery"
+        }
+      }
+    },
+    {
+      "id": "a-849",
+      "title": "Hold dispatch for this pilot",
+      "component_id": "delivery",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.pause",
+        "params": {
+          "component_id": "delivery"
+        }
+      }
+    }
+  ],
+  "ai_modes": [
+    "none",
+    "mcp_agent"
+  ],
+  "split": "train",
+  "licence": "private",
+  "grading": {
+    "mode": "auto"
+  },
+  "layout": {
+    "id": "unbound-layout",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "report_profile": {
+    "id": "unbound-profile",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "axis_set": {
+    "id": "unbound-axes",
+    "domain": "software",
+    "hash": "UNRESOLVED",
+    "axes": [
+      {
+        "axis": {
+          "id": "unbound-axis",
+          "version": "1.0.0",
+          "hash": "UNRESOLVED"
+        },
+        "weight": 100
+      }
+    ],
+    "tier_thresholds": {
+      "high": 90,
+      "above_average": 75,
+      "average": 60
+    }
+  },
+  "infra": null,
+  "tool_policy": null,
+  "execution_pins": []
+}

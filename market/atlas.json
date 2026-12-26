@@ -1,0 +1,9 @@
+{
+  "company":"Atlas Systems",
+  "owner":"Asha",
+  "products":[
+    {"name":"Stock Sentinel","price":240,"target":8,"revised":8,"delay":1,"approve":true,"need":"A warehouse scan must flag a short shipment."},
+    {"name":"Route Relay","price":490,"target":8,"revised":14,"delay":2,"approve":true,"need":"A dispatch update must notify the assigned driver once."},
+    {"name":"Invoice Guard","price":720,"target":8,"revised":8,"delay":3,"approve":true,"need":"An invoice import must flag duplicate references."}
+  ]
+}

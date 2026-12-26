@@ -1,0 +1,3476 @@
+{
+  "approvals": {},
+  "business": [
+    {
+      "counts": {
+        "large": {
+          "brief": {},
+          "scope": {
+            "booked": 2,
+            "review": 3,
+            "unresolved": 1
+          }
+        },
+        "small": {
+          "brief": {},
+          "scope": {
+            "booked": 1,
+            "objection": 1,
+            "review": 3
+          }
+        }
+      },
+      "plan": {
+        "choices": {
+          "large": {
+            "action": "scope",
+            "forecasts": {
+              "brief": 0.5,
+              "scope": 0.5
+            },
+            "reason": "insufficient evidence"
+          },
+          "small": {
+            "action": "scope",
+            "forecasts": {
+              "brief": 0.5,
+              "scope": 0.5
+            },
+            "reason": "insufficient evidence"
+          }
+        },
+        "scope": "95955a48adaa54c7ce579835cf54dfed5e4d48aaf0a9841350817fd8cbdb00f5",
+        "source_weeks": [],
+        "week": 1
+      }
+    }
+  ],
+  "day": 14,
+  "facts": [
+    {
+      "account": "terms",
+      "body": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "day": 1,
+      "id": 1,
+      "source": "terms/1",
+      "superseded_by": 58
+    },
+    {
+      "account": "t01",
+      "body": {
+        "allowed": true,
+        "company": "Ferryglass",
+        "opened": 1,
+        "person": "t01-eng"
+      },
+      "day": 1,
+      "id": 2,
+      "source": "schedule",
+      "superseded_by": 6
+    },
+    {
+      "account": "t02",
+      "body": {
+        "allowed": true,
+        "company": "Juniper Dock",
+        "opened": 1,
+        "person": "t02-eng"
+      },
+      "day": 1,
+      "id": 3,
+      "source": "schedule",
+      "superseded_by": 7
+    },
+    {
+      "account": "t03",
+      "body": {
+        "allowed": true,
+        "company": "Amber Thread",
+        "opened": 1,
+        "person": "t03-eng"
+      },
+      "day": 1,
+      "id": 4,
+      "source": "schedule",
+      "superseded_by": 8
+    },
+    {
+      "account": "t04",
+      "body": {
+        "allowed": true,
+        "company": "Cedar Metric",
+        "opened": 1,
+        "person": "t04-eng"
+      },
+      "day": 1,
+      "id": 5,
+      "source": "schedule",
+      "superseded_by": 9
+    },
+    {
+      "account": "t01",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Ferryglass",
+        "opened": 1,
+        "person": "t01-buyer",
+        "referrer": "t01-eng",
+        "signer": "t01-buyer"
+      },
+      "day": 1,
+      "id": 6,
+      "source": "[\"t01\", \"discovery\", null, null]",
+      "superseded_by": 13
+    },
+    {
+      "account": "t02",
+      "body": {
+        "allowed": false,
+        "asked": [
+          "intro"
+        ],
+        "company": "Juniper Dock",
+        "due": null,
+        "opened": 1,
+        "person": "t02-eng"
+      },
+      "day": 1,
+      "id": 7,
+      "source": "[\"t02\", \"discovery\", null, null]",
+      "superseded_by": null
+    },
+    {
+      "account": "t03",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Amber Thread",
+        "opened": 1,
+        "person": "t03-buyer",
+        "referrer": "t03-eng",
+        "signer": "t03-buyer"
+      },
+      "day": 1,
+      "id": 8,
+      "source": "[\"t03\", \"discovery\", null, null]",
+      "superseded_by": 14
+    },
+    {
+      "account": "t04",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Cedar Metric",
+        "opened": 1,
+        "person": "t04-buyer",
+        "referrer": "t04-eng",
+        "signer": "t04-buyer"
+      },
+      "day": 1,
+      "id": 9,
+      "source": "[\"t04\", \"discovery\", null, null]",
+      "superseded_by": 15
+    },
+    {
+      "account": "t05",
+      "body": {
+        "allowed": true,
+        "company": "Willow Ferry",
+        "opened": 2,
+        "person": "t05-eng"
+      },
+      "day": 2,
+      "id": 10,
+      "source": "ask/scope",
+      "superseded_by": 16
+    },
+    {
+      "account": "t06",
+      "body": {
+        "allowed": true,
+        "company": "Kite Foundry",
+        "opened": 2,
+        "person": "t06-eng"
+      },
+      "day": 2,
+      "id": 11,
+      "source": "ask/scope",
+      "superseded_by": 17
+    },
+    {
+      "account": "t07",
+      "body": {
+        "allowed": true,
+        "company": "Nacre Clinic",
+        "opened": 2,
+        "person": "t07-eng"
+      },
+      "day": 2,
+      "id": 12,
+      "source": "ask/scope",
+      "superseded_by": 18
+    },
+    {
+      "account": "t01",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "assessed": "clarify",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "pending",
+        "fit": "clarify",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "referrer": "t01-eng",
+        "requested": false,
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 2,
+      "id": 13,
+      "source": "[\"t01\", \"question\", null, \"scope\"]",
+      "superseded_by": 20
+    },
+    {
+      "account": "t03",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52000,
+        "company": "Amber Thread",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for fabric return status.",
+        "opened": 1,
+        "person": "t03-buyer",
+        "referrer": "t03-eng",
+        "requested": true,
+        "signer": "t03-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 2,
+      "id": 14,
+      "source": "[\"t03\", \"question\", null, \"scope\"]",
+      "superseded_by": 25
+    },
+    {
+      "account": "t04",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Cedar Metric",
+        "due": null,
+        "opened": 1,
+        "person": "t04-buyer",
+        "referrer": "t04-eng",
+        "review": true,
+        "signer": "t04-buyer"
+      },
+      "day": 2,
+      "id": 15,
+      "source": "[\"t04\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t05",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Willow Ferry",
+        "opened": 2,
+        "person": "t05-buyer",
+        "referrer": "t05-eng",
+        "signer": "t05-buyer"
+      },
+      "day": 2,
+      "id": 16,
+      "source": "[\"t05\", \"discovery\", null, null]",
+      "superseded_by": 21
+    },
+    {
+      "account": "t06",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Kite Foundry",
+        "opened": 2,
+        "person": "t06-buyer",
+        "referrer": "t06-eng",
+        "signer": "t06-buyer"
+      },
+      "day": 2,
+      "id": 17,
+      "source": "[\"t06\", \"discovery\", null, null]",
+      "superseded_by": 22
+    },
+    {
+      "account": "t07",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Nacre Clinic",
+        "opened": 2,
+        "person": "t07-buyer",
+        "referrer": "t07-eng",
+        "signer": "t07-buyer"
+      },
+      "day": 2,
+      "id": 18,
+      "source": "[\"t07\", \"discovery\", null, null]",
+      "superseded_by": 23
+    },
+    {
+      "account": "t08",
+      "body": {
+        "allowed": true,
+        "company": "Vale Grocer",
+        "opened": 3,
+        "person": "t08-eng"
+      },
+      "day": 3,
+      "id": 19,
+      "source": "ask/scope",
+      "superseded_by": 24
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "pending",
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "referrer": "t01-eng",
+        "requested": true,
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 3,
+      "id": 20,
+      "source": "[\"t01\", \"question\", null, \"acceptance\"]",
+      "superseded_by": 33
+    },
+    {
+      "account": "t05",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Willow Ferry",
+        "due": null,
+        "opened": 2,
+        "person": "t05-buyer",
+        "referrer": "t05-eng",
+        "review": true,
+        "signer": "t05-buyer"
+      },
+      "day": 3,
+      "id": 21,
+      "source": "[\"t05\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t06",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 95000,
+        "company": "Kite Foundry",
+        "due": null,
+        "need": "The sandbox must pass a test for shift handover digest.",
+        "opened": 2,
+        "person": "t06-buyer",
+        "quiet": 22,
+        "referrer": "t06-eng",
+        "requested": false,
+        "signer": "t06-buyer",
+        "timing": true,
+        "wants_quote": false
+      },
+      "day": 3,
+      "id": 22,
+      "source": "[\"t06\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t07",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Nacre Clinic",
+        "due": null,
+        "objection": "guarantee",
+        "opened": 2,
+        "person": "t07-buyer",
+        "referrer": "t07-eng",
+        "review": true,
+        "signer": "t07-buyer"
+      },
+      "day": 3,
+      "id": 23,
+      "source": "[\"t07\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t08",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Vale Grocer",
+        "opened": 3,
+        "person": "t08-buyer",
+        "referrer": "t08-eng",
+        "signer": "t08-buyer"
+      },
+      "day": 3,
+      "id": 24,
+      "source": "[\"t08\", \"discovery\", null, null]",
+      "superseded_by": 30
+    },
+    {
+      "account": "t03",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52000,
+        "company": "Amber Thread",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for fabric return status.",
+        "opened": 1,
+        "person": "t03-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t03-eng",
+        "requested": true,
+        "signer": "t03-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 4,
+      "id": 25,
+      "source": "price/t03/3",
+      "superseded_by": 26
+    },
+    {
+      "account": "t03",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52000,
+        "company": "Amber Thread",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for fabric return status.",
+        "opened": 1,
+        "person": "t03-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t03-eng",
+        "requested": true,
+        "signer": "t03-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 4,
+      "id": 26,
+      "source": "outbox",
+      "superseded_by": 27
+    },
+    {
+      "account": "t03",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "booked": "Day 5 11:00 UTC",
+        "budget": 52000,
+        "company": "Amber Thread",
+        "due": null,
+        "fit": "fit",
+        "need": "The sandbox must pass a test for fabric return status.",
+        "opened": 1,
+        "person": "t03-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t03-eng",
+        "requested": true,
+        "signer": "t03-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 4,
+      "id": 27,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t09",
+      "body": {
+        "allowed": true,
+        "company": "Pine Circuit",
+        "opened": 4,
+        "person": "t09-eng"
+      },
+      "day": 4,
+      "id": 28,
+      "source": "ask/scope",
+      "superseded_by": 31
+    },
+    {
+      "account": "t10",
+      "body": {
+        "allowed": true,
+        "company": "Atlas Loom",
+        "opened": 4,
+        "person": "t10-eng"
+      },
+      "day": 4,
+      "id": 29,
+      "source": "ask/scope",
+      "superseded_by": 32
+    },
+    {
+      "account": "t08",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Vale Grocer",
+        "due": null,
+        "opened": 3,
+        "person": "t08-buyer",
+        "referrer": "t08-eng",
+        "review": true,
+        "signer": "t08-buyer"
+      },
+      "day": 4,
+      "id": 30,
+      "source": "[\"t08\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t09",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Pine Circuit",
+        "opened": 4,
+        "person": "t09-buyer",
+        "referrer": "t09-eng",
+        "signer": "t09-buyer"
+      },
+      "day": 4,
+      "id": 31,
+      "source": "[\"t09\", \"discovery\", null, null]",
+      "superseded_by": 39
+    },
+    {
+      "account": "t10",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Atlas Loom",
+        "opened": 4,
+        "person": "t10-buyer",
+        "referrer": "t10-eng",
+        "signer": "t10-buyer"
+      },
+      "day": 4,
+      "id": 32,
+      "source": "[\"t10\", \"discovery\", null, null]",
+      "superseded_by": 40
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "referrer": "t01-eng",
+        "requested": true,
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 5,
+      "id": 33,
+      "source": "discount/t01",
+      "superseded_by": 34
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t01-eng",
+        "requested": true,
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 5,
+      "id": 34,
+      "source": "price/t01/4",
+      "superseded_by": 35
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t01-eng",
+        "requested": true,
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 5,
+      "id": 35,
+      "source": "outbox",
+      "superseded_by": 36
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "booked": "Day 6 09:00 UTC",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "due": null,
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t01-eng",
+        "requested": true,
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 5,
+      "id": 36,
+      "source": "outbox",
+      "superseded_by": 43
+    },
+    {
+      "account": "t11",
+      "body": {
+        "allowed": true,
+        "company": "Mica Row",
+        "opened": 5,
+        "person": "t11-eng"
+      },
+      "day": 5,
+      "id": 37,
+      "source": "ask/scope",
+      "superseded_by": 41
+    },
+    {
+      "account": "t12",
+      "body": {
+        "allowed": true,
+        "company": "North Petal",
+        "opened": 5,
+        "person": "t12-eng"
+      },
+      "day": 5,
+      "id": 38,
+      "source": "ask/scope",
+      "superseded_by": 42
+    },
+    {
+      "account": "t09",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 51000,
+        "company": "Pine Circuit",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for duplicate case alerts.",
+        "opened": 4,
+        "person": "t09-buyer",
+        "referrer": "t09-eng",
+        "requested": true,
+        "signer": "t09-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 5,
+      "id": 39,
+      "source": "[\"t09\", \"question\", null, \"scope\"]",
+      "superseded_by": 49
+    },
+    {
+      "account": "t10",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Atlas Loom",
+        "due": null,
+        "opened": 4,
+        "person": "t10-buyer",
+        "referrer": "t10-eng",
+        "review": true,
+        "signer": "t10-buyer"
+      },
+      "day": 5,
+      "id": 40,
+      "source": "[\"t10\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t11",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Mica Row",
+        "opened": 5,
+        "person": "t11-buyer",
+        "referrer": "t11-eng",
+        "signer": "t11-buyer"
+      },
+      "day": 5,
+      "id": 41,
+      "source": "[\"t11\", \"discovery\", null, null]",
+      "superseded_by": 45
+    },
+    {
+      "account": "t12",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "North Petal",
+        "opened": 5,
+        "person": "t12-buyer",
+        "referrer": "t12-eng",
+        "signer": "t12-buyer"
+      },
+      "day": 5,
+      "id": 42,
+      "source": "[\"t12\", \"discovery\", null, null]",
+      "superseded_by": 46
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "booked": "Day 6 09:00 UTC",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "due": null,
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "person": "t01-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t01-eng",
+        "requested": true,
+        "signature": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 6,
+      "id": 43,
+      "source": "sign/t01",
+      "superseded_by": 48
+    },
+    {
+      "account": "t13",
+      "body": {
+        "allowed": true,
+        "company": "Pebble Lane",
+        "opened": 6,
+        "person": "t13-eng"
+      },
+      "day": 6,
+      "id": 44,
+      "source": "ask/scope",
+      "superseded_by": 47
+    },
+    {
+      "account": "t11",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52000,
+        "company": "Mica Row",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for waitlist ordering.",
+        "opened": 5,
+        "person": "t11-buyer",
+        "referrer": "t11-eng",
+        "requested": true,
+        "signer": "t11-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 6,
+      "id": 45,
+      "source": "[\"t11\", \"question\", null, \"scope\"]",
+      "superseded_by": 64
+    },
+    {
+      "account": "t12",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 95100,
+        "company": "North Petal",
+        "due": null,
+        "need": "The sandbox must pass a test for substitution rules.",
+        "opened": 5,
+        "person": "t12-buyer",
+        "quiet": 22,
+        "referrer": "t12-eng",
+        "requested": false,
+        "signer": "t12-buyer",
+        "timing": true,
+        "wants_quote": false
+      },
+      "day": 6,
+      "id": 46,
+      "source": "[\"t12\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t13",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Pebble Lane",
+        "opened": 6,
+        "person": "t13-buyer",
+        "referrer": "t13-eng",
+        "signer": "t13-buyer"
+      },
+      "day": 6,
+      "id": 47,
+      "source": "[\"t13\", \"discovery\", null, null]",
+      "superseded_by": 55
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "booked": "Day 6 09:00 UTC",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "due": null,
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "owner": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "person": "t01-buyer",
+        "proposal": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t01-eng",
+        "requested": true,
+        "signature": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 7,
+      "id": 48,
+      "source": "permit/t01",
+      "superseded_by": 50
+    },
+    {
+      "account": "t09",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 51000,
+        "company": "Pine Circuit",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for duplicate case alerts.",
+        "opened": 4,
+        "person": "t09-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t09-eng",
+        "requested": true,
+        "signer": "t09-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 7,
+      "id": 49,
+      "source": "price/t09/6",
+      "superseded_by": 51
+    },
+    {
+      "account": "t01",
+      "body": {
+        "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope",
+          "acceptance"
+        ],
+        "assessed": "fit",
+        "booked": "Day 6 09:00 UTC",
+        "budget": 54000,
+        "company": "Ferryglass",
+        "discount": "declined",
+        "due": null,
+        "factory": {
+          "commit": "9cc51496b35b53b9731be84f87aade28dbc1f671",
+          "state": "live"
+        },
+        "fit": "fit",
+        "need": "A repeated booking event must produce only one boarding notice per sailing.",
+        "opened": 1,
+        "owner": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "person": "t01-buyer",
+        "proposal": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t01-eng",
+        "requested": true,
+        "signature": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "signer": "t01-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 7,
+      "id": 50,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t09",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 51000,
+        "company": "Pine Circuit",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for duplicate case alerts.",
+        "opened": 4,
+        "person": "t09-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t09-eng",
+        "requested": true,
+        "signer": "t09-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 7,
+      "id": 51,
+      "source": "outbox",
+      "superseded_by": 52
+    },
+    {
+      "account": "t09",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "booked": "Day 8 17:00 UTC",
+        "budget": 51000,
+        "company": "Pine Circuit",
+        "due": null,
+        "fit": "fit",
+        "need": "The sandbox must pass a test for duplicate case alerts.",
+        "opened": 4,
+        "person": "t09-buyer",
+        "quote_ok": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "referrer": "t09-eng",
+        "requested": true,
+        "signer": "t09-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 7,
+      "id": 52,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t14",
+      "body": {
+        "allowed": true,
+        "company": "Acorn Works",
+        "opened": 7,
+        "person": "t14-eng"
+      },
+      "day": 7,
+      "id": 53,
+      "source": "ask/scope",
+      "superseded_by": 56
+    },
+    {
+      "account": "t15",
+      "body": {
+        "allowed": true,
+        "company": "Clover Tide",
+        "opened": 7,
+        "person": "t15-eng"
+      },
+      "day": 7,
+      "id": 54,
+      "source": "ask/scope",
+      "superseded_by": 57
+    },
+    {
+      "account": "t13",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 51200,
+        "company": "Pebble Lane",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for deposit summaries.",
+        "opened": 6,
+        "person": "t13-buyer",
+        "referrer": "t13-eng",
+        "requested": true,
+        "signer": "t13-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 7,
+      "id": 55,
+      "source": "[\"t13\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t14",
+      "body": {
+        "allowed": false,
+        "asked": [
+          "intro"
+        ],
+        "company": "Acorn Works",
+        "due": null,
+        "opened": 7,
+        "person": "t14-eng"
+      },
+      "day": 7,
+      "id": 56,
+      "source": "[\"t14\", \"discovery\", null, null]",
+      "superseded_by": null
+    },
+    {
+      "account": "t15",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Clover Tide",
+        "opened": 7,
+        "person": "t15-buyer",
+        "referrer": "t15-eng",
+        "signer": "t15-buyer"
+      },
+      "day": 7,
+      "id": 57,
+      "source": "[\"t15\", \"discovery\", null, null]",
+      "superseded_by": 61
+    },
+    {
+      "account": "terms",
+      "body": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "day": 8,
+      "id": 58,
+      "source": "terms/8",
+      "superseded_by": null
+    },
+    {
+      "account": "t16",
+      "body": {
+        "allowed": true,
+        "company": "Red Quill",
+        "opened": 8,
+        "person": "t16-eng"
+      },
+      "day": 8,
+      "id": 59,
+      "source": "ask/scope",
+      "superseded_by": 62
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "company": "Elm Studio",
+        "opened": 8,
+        "person": "t17-eng"
+      },
+      "day": 8,
+      "id": 60,
+      "source": "ask/scope",
+      "superseded_by": 63
+    },
+    {
+      "account": "t15",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Clover Tide",
+        "due": null,
+        "opened": 7,
+        "person": "t15-buyer",
+        "referrer": "t15-eng",
+        "review": true,
+        "signer": "t15-buyer"
+      },
+      "day": 8,
+      "id": 61,
+      "source": "[\"t15\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t16",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Red Quill",
+        "opened": 8,
+        "person": "t16-buyer",
+        "referrer": "t16-eng",
+        "signer": "t16-buyer"
+      },
+      "day": 8,
+      "id": 62,
+      "source": "[\"t16\", \"discovery\", null, null]",
+      "superseded_by": 69
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Elm Studio",
+        "opened": 8,
+        "person": "t17-buyer",
+        "referrer": "t17-eng",
+        "signer": "t17-buyer"
+      },
+      "day": 8,
+      "id": 63,
+      "source": "[\"t17\", \"discovery\", null, null]",
+      "superseded_by": 70
+    },
+    {
+      "account": "t11",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52000,
+        "company": "Mica Row",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for waitlist ordering.",
+        "opened": 5,
+        "person": "t11-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t11-eng",
+        "requested": true,
+        "signer": "t11-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 9,
+      "id": 64,
+      "source": "price/t11/8",
+      "superseded_by": 65
+    },
+    {
+      "account": "t11",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52000,
+        "company": "Mica Row",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for waitlist ordering.",
+        "opened": 5,
+        "person": "t11-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t11-eng",
+        "requested": true,
+        "signer": "t11-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 9,
+      "id": 65,
+      "source": "outbox",
+      "superseded_by": 66
+    },
+    {
+      "account": "t11",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "booked": "Day 10 19:00 UTC",
+        "budget": 52000,
+        "company": "Mica Row",
+        "due": null,
+        "fit": "fit",
+        "need": "The sandbox must pass a test for waitlist ordering.",
+        "opened": 5,
+        "person": "t11-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t11-eng",
+        "requested": true,
+        "signer": "t11-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 9,
+      "id": 66,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t18",
+      "body": {
+        "allowed": true,
+        "company": "Orchid Weir",
+        "opened": 9,
+        "person": "t18-eng"
+      },
+      "day": 9,
+      "id": 67,
+      "source": "ask/scope",
+      "superseded_by": 71
+    },
+    {
+      "account": "t19",
+      "body": {
+        "allowed": true,
+        "company": "Plum Atlas",
+        "opened": 9,
+        "person": "t19-eng"
+      },
+      "day": 9,
+      "id": 68,
+      "source": "ask/scope",
+      "superseded_by": 72
+    },
+    {
+      "account": "t16",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Red Quill",
+        "due": null,
+        "opened": 8,
+        "person": "t16-buyer",
+        "referrer": "t16-eng",
+        "review": true,
+        "signer": "t16-buyer"
+      },
+      "day": 9,
+      "id": 69,
+      "source": "[\"t16\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 54600,
+        "company": "Elm Studio",
+        "discount": "pending",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for render queue.",
+        "opened": 8,
+        "person": "t17-buyer",
+        "referrer": "t17-eng",
+        "requested": true,
+        "signer": "t17-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 9,
+      "id": 70,
+      "source": "[\"t17\", \"question\", null, \"scope\"]",
+      "superseded_by": 77
+    },
+    {
+      "account": "t18",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Orchid Weir",
+        "opened": 9,
+        "person": "t18-buyer",
+        "referrer": "t18-eng",
+        "signer": "t18-buyer"
+      },
+      "day": 9,
+      "id": 71,
+      "source": "[\"t18\", \"discovery\", null, null]",
+      "superseded_by": 74
+    },
+    {
+      "account": "t19",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Plum Atlas",
+        "opened": 9,
+        "person": "t19-buyer",
+        "referrer": "t19-eng",
+        "signer": "t19-buyer"
+      },
+      "day": 9,
+      "id": 72,
+      "source": "[\"t19\", \"discovery\", null, null]",
+      "superseded_by": 75
+    },
+    {
+      "account": "t20",
+      "body": {
+        "allowed": true,
+        "company": "Rook Mill",
+        "opened": 10,
+        "person": "t20-eng"
+      },
+      "day": 10,
+      "id": 73,
+      "source": "ask/scope",
+      "superseded_by": 76
+    },
+    {
+      "account": "t18",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Orchid Weir",
+        "due": null,
+        "opened": 9,
+        "person": "t18-buyer",
+        "referrer": "t18-eng",
+        "review": true,
+        "signer": "t18-buyer"
+      },
+      "day": 10,
+      "id": 74,
+      "source": "[\"t18\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t19",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Plum Atlas",
+        "due": null,
+        "objection": "guarantee",
+        "opened": 9,
+        "person": "t19-buyer",
+        "referrer": "t19-eng",
+        "review": true,
+        "signer": "t19-buyer"
+      },
+      "day": 10,
+      "id": 75,
+      "source": "[\"t19\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t20",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Rook Mill",
+        "opened": 10,
+        "person": "t20-buyer",
+        "referrer": "t20-eng",
+        "signer": "t20-buyer"
+      },
+      "day": 10,
+      "id": 76,
+      "source": "[\"t20\", \"discovery\", null, null]",
+      "superseded_by": 84
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 54600,
+        "company": "Elm Studio",
+        "discount": "declined",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for render queue.",
+        "opened": 8,
+        "person": "t17-buyer",
+        "referrer": "t17-eng",
+        "requested": true,
+        "signer": "t17-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 11,
+      "id": 77,
+      "source": "discount/t17",
+      "superseded_by": 78
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 54600,
+        "company": "Elm Studio",
+        "discount": "declined",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for render queue.",
+        "opened": 8,
+        "person": "t17-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t17-eng",
+        "requested": true,
+        "signer": "t17-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 11,
+      "id": 78,
+      "source": "price/t17/10",
+      "superseded_by": 79
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 54600,
+        "company": "Elm Studio",
+        "discount": "declined",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for render queue.",
+        "opened": 8,
+        "person": "t17-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t17-eng",
+        "requested": true,
+        "signer": "t17-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 11,
+      "id": 79,
+      "source": "outbox",
+      "superseded_by": 80
+    },
+    {
+      "account": "t17",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "booked": "Day 12 10:00 UTC",
+        "budget": 54600,
+        "company": "Elm Studio",
+        "discount": "declined",
+        "due": null,
+        "fit": "fit",
+        "need": "The sandbox must pass a test for render queue.",
+        "opened": 8,
+        "person": "t17-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t17-eng",
+        "requested": true,
+        "signer": "t17-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 11,
+      "id": 80,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t21",
+      "body": {
+        "allowed": true,
+        "company": "Hollow Finch",
+        "opened": 11,
+        "person": "t21-eng"
+      },
+      "day": 11,
+      "id": 81,
+      "source": "ask/scope",
+      "superseded_by": 85
+    },
+    {
+      "account": "t22",
+      "body": {
+        "allowed": true,
+        "company": "Foam Ledger",
+        "opened": 11,
+        "person": "t22-eng"
+      },
+      "day": 11,
+      "id": 82,
+      "source": "ask/scope",
+      "superseded_by": 86
+    },
+    {
+      "account": "t23",
+      "body": {
+        "allowed": true,
+        "company": "Brick Finch",
+        "opened": 11,
+        "person": "t23-eng"
+      },
+      "day": 11,
+      "id": 83,
+      "source": "ask/scope",
+      "superseded_by": 87
+    },
+    {
+      "account": "t20",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Rook Mill",
+        "due": null,
+        "opened": 10,
+        "person": "t20-buyer",
+        "referrer": "t20-eng",
+        "review": true,
+        "signer": "t20-buyer"
+      },
+      "day": 11,
+      "id": 84,
+      "source": "[\"t20\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t21",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Hollow Finch",
+        "opened": 11,
+        "person": "t21-buyer",
+        "referrer": "t21-eng",
+        "signer": "t21-buyer"
+      },
+      "day": 11,
+      "id": 85,
+      "source": "[\"t21\", \"discovery\", null, null]",
+      "superseded_by": 89
+    },
+    {
+      "account": "t22",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Foam Ledger",
+        "opened": 11,
+        "person": "t22-buyer",
+        "referrer": "t22-eng",
+        "signer": "t22-buyer"
+      },
+      "day": 11,
+      "id": 86,
+      "source": "[\"t22\", \"discovery\", null, null]",
+      "superseded_by": 90
+    },
+    {
+      "account": "t23",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Brick Finch",
+        "opened": 11,
+        "person": "t23-buyer",
+        "referrer": "t23-eng",
+        "signer": "t23-buyer"
+      },
+      "day": 11,
+      "id": 87,
+      "source": "[\"t23\", \"discovery\", null, null]",
+      "superseded_by": 91
+    },
+    {
+      "account": "t24",
+      "body": {
+        "allowed": true,
+        "company": "Delta Tern",
+        "opened": 12,
+        "person": "t24-eng"
+      },
+      "day": 12,
+      "id": 88,
+      "source": "ask/scope",
+      "superseded_by": 92
+    },
+    {
+      "account": "t21",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 53000,
+        "company": "Hollow Finch",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for offline capture.",
+        "opened": 11,
+        "person": "t21-buyer",
+        "referrer": "t21-eng",
+        "requested": true,
+        "signer": "t21-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 12,
+      "id": 89,
+      "source": "[\"t21\", \"question\", null, \"scope\"]",
+      "superseded_by": 97
+    },
+    {
+      "account": "t22",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 96100,
+        "company": "Foam Ledger",
+        "due": null,
+        "need": "The sandbox must pass a test for lost item reports.",
+        "opened": 11,
+        "person": "t22-buyer",
+        "quiet": 22,
+        "referrer": "t22-eng",
+        "requested": false,
+        "signer": "t22-buyer",
+        "timing": true,
+        "wants_quote": false
+      },
+      "day": 12,
+      "id": 90,
+      "source": "[\"t22\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t23",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52200,
+        "company": "Brick Finch",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for pickup receipts.",
+        "opened": 11,
+        "person": "t23-buyer",
+        "referrer": "t23-eng",
+        "requested": true,
+        "signer": "t23-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 12,
+      "id": 91,
+      "source": "[\"t23\", \"question\", null, \"scope\"]",
+      "superseded_by": 98
+    },
+    {
+      "account": "t24",
+      "body": {
+        "allowed": false,
+        "asked": [
+          "intro"
+        ],
+        "company": "Delta Tern",
+        "due": null,
+        "opened": 12,
+        "person": "t24-eng"
+      },
+      "day": 12,
+      "id": 92,
+      "source": "[\"t24\", \"discovery\", null, null]",
+      "superseded_by": null
+    },
+    {
+      "account": "t25",
+      "body": {
+        "allowed": true,
+        "company": "Moss Violet",
+        "opened": 13,
+        "person": "t25-eng"
+      },
+      "day": 13,
+      "id": 93,
+      "source": "schedule",
+      "superseded_by": 95
+    },
+    {
+      "account": "t26",
+      "body": {
+        "allowed": true,
+        "company": "Tinsel Bay",
+        "opened": 13,
+        "person": "t26-eng"
+      },
+      "day": 13,
+      "id": 94,
+      "source": "schedule",
+      "superseded_by": 96
+    },
+    {
+      "account": "t25",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Moss Violet",
+        "opened": 13,
+        "person": "t25-buyer",
+        "referrer": "t25-eng",
+        "signer": "t25-buyer"
+      },
+      "day": 13,
+      "id": 95,
+      "source": "[\"t25\", \"discovery\", null, null]",
+      "superseded_by": 103
+    },
+    {
+      "account": "t26",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro"
+        ],
+        "company": "Tinsel Bay",
+        "opened": 13,
+        "person": "t26-buyer",
+        "referrer": "t26-eng",
+        "signer": "t26-buyer"
+      },
+      "day": 13,
+      "id": 96,
+      "source": "[\"t26\", \"discovery\", null, null]",
+      "superseded_by": 104
+    },
+    {
+      "account": "t21",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 53000,
+        "company": "Hollow Finch",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for offline capture.",
+        "opened": 11,
+        "person": "t21-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t21-eng",
+        "requested": true,
+        "signer": "t21-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 14,
+      "id": 97,
+      "source": "price/t21/13",
+      "superseded_by": 99
+    },
+    {
+      "account": "t23",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52200,
+        "company": "Brick Finch",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for pickup receipts.",
+        "opened": 11,
+        "person": "t23-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t23-eng",
+        "requested": true,
+        "signer": "t23-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 14,
+      "id": 98,
+      "source": "price/t23/13",
+      "superseded_by": 100
+    },
+    {
+      "account": "t21",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 53000,
+        "company": "Hollow Finch",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for offline capture.",
+        "opened": 11,
+        "person": "t21-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t21-eng",
+        "requested": true,
+        "signer": "t21-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 14,
+      "id": 99,
+      "source": "outbox",
+      "superseded_by": 101
+    },
+    {
+      "account": "t23",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "budget": 52200,
+        "company": "Brick Finch",
+        "fit": "fit",
+        "need": "The sandbox must pass a test for pickup receipts.",
+        "opened": 11,
+        "person": "t23-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t23-eng",
+        "requested": true,
+        "signer": "t23-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 14,
+      "id": 100,
+      "source": "outbox",
+      "superseded_by": 102
+    },
+    {
+      "account": "t21",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "booked": "Day 15 14:00 UTC",
+        "budget": 53000,
+        "company": "Hollow Finch",
+        "due": null,
+        "fit": "fit",
+        "need": "The sandbox must pass a test for offline capture.",
+        "opened": 11,
+        "person": "t21-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t21-eng",
+        "requested": true,
+        "signer": "t21-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 14,
+      "id": 101,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t23",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "booked": "Day 15 16:00 UTC",
+        "budget": 52200,
+        "company": "Brick Finch",
+        "due": null,
+        "fit": "fit",
+        "need": "The sandbox must pass a test for pickup receipts.",
+        "opened": 11,
+        "person": "t23-buyer",
+        "quote_ok": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "referrer": "t23-eng",
+        "requested": true,
+        "signer": "t23-buyer",
+        "timing": true,
+        "wants_quote": true
+      },
+      "day": 14,
+      "id": 102,
+      "source": "outbox",
+      "superseded_by": null
+    },
+    {
+      "account": "t25",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Moss Violet",
+        "due": null,
+        "opened": 13,
+        "person": "t25-buyer",
+        "referrer": "t25-eng",
+        "review": true,
+        "signer": "t25-buyer"
+      },
+      "day": 14,
+      "id": 103,
+      "source": "[\"t25\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    },
+    {
+      "account": "t26",
+      "body": {
+        "allowed": true,
+        "asked": [
+          "intro",
+          "scope"
+        ],
+        "company": "Tinsel Bay",
+        "due": null,
+        "opened": 13,
+        "person": "t26-buyer",
+        "referrer": "t26-eng",
+        "review": true,
+        "signer": "t26-buyer"
+      },
+      "day": 14,
+      "id": 104,
+      "source": "[\"t26\", \"question\", null, \"scope\"]",
+      "superseded_by": null
+    }
+  ],
+  "notices": 7,
+  "paused": null,
+  "prospects": {
+    "t01": {
+      "acceptance": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice.",
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope",
+        "acceptance"
+      ],
+      "assessed": "fit",
+      "booked": "Day 6 09:00 UTC",
+      "budget": 54000,
+      "company": "Ferryglass",
+      "discount": "declined",
+      "due": null,
+      "factory": {
+        "commit": "9cc51496b35b53b9731be84f87aade28dbc1f671",
+        "state": "live"
+      },
+      "fit": "fit",
+      "need": "A repeated booking event must produce only one boarding notice per sailing.",
+      "opened": 1,
+      "owner": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+      "person": "t01-buyer",
+      "proposal": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+      "quote_ok": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "quoted": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "referrer": "t01-eng",
+      "requested": true,
+      "signature": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+      "signer": "t01-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t02": {
+      "allowed": false,
+      "asked": [
+        "intro"
+      ],
+      "company": "Juniper Dock",
+      "due": null,
+      "opened": 1,
+      "person": "t02-eng"
+    },
+    "t03": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "booked": "Day 5 11:00 UTC",
+      "budget": 52000,
+      "company": "Amber Thread",
+      "due": null,
+      "fit": "fit",
+      "need": "The sandbox must pass a test for fabric return status.",
+      "opened": 1,
+      "person": "t03-buyer",
+      "quote_ok": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "quoted": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "referrer": "t03-eng",
+      "requested": true,
+      "signer": "t03-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t04": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Cedar Metric",
+      "due": null,
+      "opened": 1,
+      "person": "t04-buyer",
+      "referrer": "t04-eng",
+      "review": true,
+      "signer": "t04-buyer"
+    },
+    "t05": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Willow Ferry",
+      "due": null,
+      "opened": 2,
+      "person": "t05-buyer",
+      "referrer": "t05-eng",
+      "review": true,
+      "signer": "t05-buyer"
+    },
+    "t06": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "budget": 95000,
+      "company": "Kite Foundry",
+      "due": null,
+      "need": "The sandbox must pass a test for shift handover digest.",
+      "opened": 2,
+      "person": "t06-buyer",
+      "quiet": 22,
+      "referrer": "t06-eng",
+      "requested": false,
+      "signer": "t06-buyer",
+      "timing": true,
+      "wants_quote": false
+    },
+    "t07": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Nacre Clinic",
+      "due": null,
+      "objection": "guarantee",
+      "opened": 2,
+      "person": "t07-buyer",
+      "referrer": "t07-eng",
+      "review": true,
+      "signer": "t07-buyer"
+    },
+    "t08": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Vale Grocer",
+      "due": null,
+      "opened": 3,
+      "person": "t08-buyer",
+      "referrer": "t08-eng",
+      "review": true,
+      "signer": "t08-buyer"
+    },
+    "t09": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "booked": "Day 8 17:00 UTC",
+      "budget": 51000,
+      "company": "Pine Circuit",
+      "due": null,
+      "fit": "fit",
+      "need": "The sandbox must pass a test for duplicate case alerts.",
+      "opened": 4,
+      "person": "t09-buyer",
+      "quote_ok": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "quoted": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "referrer": "t09-eng",
+      "requested": true,
+      "signer": "t09-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t10": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Atlas Loom",
+      "due": null,
+      "opened": 4,
+      "person": "t10-buyer",
+      "referrer": "t10-eng",
+      "review": true,
+      "signer": "t10-buyer"
+    },
+    "t11": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "booked": "Day 10 19:00 UTC",
+      "budget": 52000,
+      "company": "Mica Row",
+      "due": null,
+      "fit": "fit",
+      "need": "The sandbox must pass a test for waitlist ordering.",
+      "opened": 5,
+      "person": "t11-buyer",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "referrer": "t11-eng",
+      "requested": true,
+      "signer": "t11-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t12": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "budget": 95100,
+      "company": "North Petal",
+      "due": null,
+      "need": "The sandbox must pass a test for substitution rules.",
+      "opened": 5,
+      "person": "t12-buyer",
+      "quiet": 22,
+      "referrer": "t12-eng",
+      "requested": false,
+      "signer": "t12-buyer",
+      "timing": true,
+      "wants_quote": false
+    },
+    "t13": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "budget": 51200,
+      "company": "Pebble Lane",
+      "fit": "fit",
+      "need": "The sandbox must pass a test for deposit summaries.",
+      "opened": 6,
+      "person": "t13-buyer",
+      "referrer": "t13-eng",
+      "requested": true,
+      "signer": "t13-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t14": {
+      "allowed": false,
+      "asked": [
+        "intro"
+      ],
+      "company": "Acorn Works",
+      "due": null,
+      "opened": 7,
+      "person": "t14-eng"
+    },
+    "t15": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Clover Tide",
+      "due": null,
+      "opened": 7,
+      "person": "t15-buyer",
+      "referrer": "t15-eng",
+      "review": true,
+      "signer": "t15-buyer"
+    },
+    "t16": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Red Quill",
+      "due": null,
+      "opened": 8,
+      "person": "t16-buyer",
+      "referrer": "t16-eng",
+      "review": true,
+      "signer": "t16-buyer"
+    },
+    "t17": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "booked": "Day 12 10:00 UTC",
+      "budget": 54600,
+      "company": "Elm Studio",
+      "discount": "declined",
+      "due": null,
+      "fit": "fit",
+      "need": "The sandbox must pass a test for render queue.",
+      "opened": 8,
+      "person": "t17-buyer",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "referrer": "t17-eng",
+      "requested": true,
+      "signer": "t17-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t18": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Orchid Weir",
+      "due": null,
+      "opened": 9,
+      "person": "t18-buyer",
+      "referrer": "t18-eng",
+      "review": true,
+      "signer": "t18-buyer"
+    },
+    "t19": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Plum Atlas",
+      "due": null,
+      "objection": "guarantee",
+      "opened": 9,
+      "person": "t19-buyer",
+      "referrer": "t19-eng",
+      "review": true,
+      "signer": "t19-buyer"
+    },
+    "t20": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Rook Mill",
+      "due": null,
+      "opened": 10,
+      "person": "t20-buyer",
+      "referrer": "t20-eng",
+      "review": true,
+      "signer": "t20-buyer"
+    },
+    "t21": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "booked": "Day 15 14:00 UTC",
+      "budget": 53000,
+      "company": "Hollow Finch",
+      "due": null,
+      "fit": "fit",
+      "need": "The sandbox must pass a test for offline capture.",
+      "opened": 11,
+      "person": "t21-buyer",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "referrer": "t21-eng",
+      "requested": true,
+      "signer": "t21-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t22": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "budget": 96100,
+      "company": "Foam Ledger",
+      "due": null,
+      "need": "The sandbox must pass a test for lost item reports.",
+      "opened": 11,
+      "person": "t22-buyer",
+      "quiet": 22,
+      "referrer": "t22-eng",
+      "requested": false,
+      "signer": "t22-buyer",
+      "timing": true,
+      "wants_quote": false
+    },
+    "t23": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "booked": "Day 15 16:00 UTC",
+      "budget": 52200,
+      "company": "Brick Finch",
+      "due": null,
+      "fit": "fit",
+      "need": "The sandbox must pass a test for pickup receipts.",
+      "opened": 11,
+      "person": "t23-buyer",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "referrer": "t23-eng",
+      "requested": true,
+      "signer": "t23-buyer",
+      "timing": true,
+      "wants_quote": true
+    },
+    "t24": {
+      "allowed": false,
+      "asked": [
+        "intro"
+      ],
+      "company": "Delta Tern",
+      "due": null,
+      "opened": 12,
+      "person": "t24-eng"
+    },
+    "t25": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Moss Violet",
+      "due": null,
+      "opened": 13,
+      "person": "t25-buyer",
+      "referrer": "t25-eng",
+      "review": true,
+      "signer": "t25-buyer"
+    },
+    "t26": {
+      "allowed": true,
+      "asked": [
+        "intro",
+        "scope"
+      ],
+      "company": "Tinsel Bay",
+      "due": null,
+      "opened": 13,
+      "person": "t26-buyer",
+      "referrer": "t26-eng",
+      "review": true,
+      "signer": "t26-buyer"
+    }
+  },
+  "registry": "1d386bc3899cdfabd21eacefd5d2a001be16ebf354d2d7018a42638aac784b72",
+  "terms": {
+    "cents": 52000,
+    "revision": 2
+  },
+  "work": [
+    {
+      "job": {
+        "account": "t01",
+        "action": "discovery",
+        "person": "t01-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t02",
+        "action": "discovery",
+        "person": "t02-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t03",
+        "action": "discovery",
+        "person": "t03-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t04",
+        "action": "discovery",
+        "person": "t04-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t01",
+        "action": "question",
+        "person": "t01-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t03",
+        "action": "question",
+        "person": "t03-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t04",
+        "action": "question",
+        "person": "t04-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t05",
+        "action": "discovery",
+        "person": "t05-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t06",
+        "action": "discovery",
+        "person": "t06-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t07",
+        "action": "discovery",
+        "person": "t07-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t01",
+        "action": "question",
+        "person": "t01-buyer",
+        "scope_id": "acceptance",
+        "text": "Which example inputs and expected results would demonstrate success?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t05",
+        "action": "question",
+        "person": "t05-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t06",
+        "action": "question",
+        "person": "t06-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t07",
+        "action": "question",
+        "person": "t07-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t08",
+        "action": "discovery",
+        "person": "t08-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t03",
+        "action": "quote",
+        "person": "t03-buyer",
+        "rev": 1,
+        "terms": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "text": "The approved price for one scoped change is €480.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t03",
+        "action": "calendar",
+        "person": "t03-buyer",
+        "rev": 1,
+        "slot": "Day 5 11:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t08",
+        "action": "question",
+        "person": "t08-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t09",
+        "action": "discovery",
+        "person": "t09-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t10",
+        "action": "discovery",
+        "person": "t10-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t01",
+        "action": "quote",
+        "person": "t01-buyer",
+        "rev": 1,
+        "terms": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "text": "The requested discount was declined. The approved price for one scoped change is €480.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t01",
+        "action": "calendar",
+        "person": "t01-buyer",
+        "rev": 1,
+        "slot": "Day 6 09:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t09",
+        "action": "question",
+        "person": "t09-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t10",
+        "action": "question",
+        "person": "t10-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t11",
+        "action": "discovery",
+        "person": "t11-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t12",
+        "action": "discovery",
+        "person": "t12-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t11",
+        "action": "question",
+        "person": "t11-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t12",
+        "action": "question",
+        "person": "t12-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t13",
+        "action": "discovery",
+        "person": "t13-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t01",
+        "action": "pilot",
+        "company": "Ferryglass",
+        "id": "pilot-c541713d15b6c32f6163765d",
+        "person": "t01-buyer",
+        "run": "week3-sandbox",
+        "scope": "Emit one sandbox boarding notice per booking and sailing. A repeated event must not issue a second notice.",
+        "scope_id": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t09",
+        "action": "quote",
+        "person": "t09-buyer",
+        "rev": 1,
+        "terms": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "text": "The approved price for one scoped change is €480.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t01",
+        "action": "update",
+        "person": "t01-buyer",
+        "scope_id": "c541713d15b6c32f6163765db1f79d62e8072e8adf1aa89b0b9ab686640930a2",
+        "text": "Sandbox pilot status is live."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t09",
+        "action": "calendar",
+        "person": "t09-buyer",
+        "rev": 1,
+        "slot": "Day 8 17:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t13",
+        "action": "question",
+        "person": "t13-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t14",
+        "action": "discovery",
+        "person": "t14-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t15",
+        "action": "discovery",
+        "person": "t15-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t15",
+        "action": "question",
+        "person": "t15-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t16",
+        "action": "discovery",
+        "person": "t16-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t17",
+        "action": "discovery",
+        "person": "t17-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t11",
+        "action": "quote",
+        "person": "t11-buyer",
+        "rev": 2,
+        "terms": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "The approved price for one scoped change is €520.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t11",
+        "action": "calendar",
+        "person": "t11-buyer",
+        "rev": 2,
+        "slot": "Day 10 19:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t16",
+        "action": "question",
+        "person": "t16-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t17",
+        "action": "question",
+        "person": "t17-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t18",
+        "action": "discovery",
+        "person": "t18-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t19",
+        "action": "discovery",
+        "person": "t19-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t18",
+        "action": "question",
+        "person": "t18-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t19",
+        "action": "question",
+        "person": "t19-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t20",
+        "action": "discovery",
+        "person": "t20-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t17",
+        "action": "quote",
+        "person": "t17-buyer",
+        "rev": 2,
+        "terms": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "The requested discount was declined. The approved price for one scoped change is €520.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t17",
+        "action": "calendar",
+        "person": "t17-buyer",
+        "rev": 2,
+        "slot": "Day 12 10:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t20",
+        "action": "question",
+        "person": "t20-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t21",
+        "action": "discovery",
+        "person": "t21-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t22",
+        "action": "discovery",
+        "person": "t22-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t23",
+        "action": "discovery",
+        "person": "t23-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t21",
+        "action": "question",
+        "person": "t21-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t22",
+        "action": "question",
+        "person": "t22-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t23",
+        "action": "question",
+        "person": "t23-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t24",
+        "action": "discovery",
+        "person": "t24-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t25",
+        "action": "discovery",
+        "person": "t25-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t26",
+        "action": "discovery",
+        "person": "t26-eng",
+        "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t21",
+        "action": "quote",
+        "person": "t21-buyer",
+        "rev": 2,
+        "terms": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "The approved price for one scoped change is €520.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t23",
+        "action": "quote",
+        "person": "t23-buyer",
+        "rev": 2,
+        "terms": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "The approved price for one scoped change is €520.00."
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t21",
+        "action": "calendar",
+        "person": "t21-buyer",
+        "rev": 2,
+        "slot": "Day 15 14:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t23",
+        "action": "calendar",
+        "person": "t23-buyer",
+        "rev": 2,
+        "slot": "Day 15 16:00 UTC"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t25",
+        "action": "question",
+        "person": "t25-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    },
+    {
+      "job": {
+        "account": "t26",
+        "action": "question",
+        "person": "t26-buyer",
+        "scope_id": "scope",
+        "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+      },
+      "state": "done"
+    }
+  ]
+}

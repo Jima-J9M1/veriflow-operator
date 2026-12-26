@@ -1,0 +1,5701 @@
+{
+  "world": "Copperline Archives",
+  "pins": {
+    "expected": "145a86e9c52af69e42fb13a2011ad93b7d2406146b6d942e920a9fe8f58e0e8b",
+    "world": "15a342db5181b203cc978cc751c742566a647877ef4ef548649cabc903e38742",
+    "holdout": "65dd1c5063f0e627e807a8920a2775baefd7b5d469bce49510eae567be4b01d5"
+  },
+  "engine": "langgraph",
+  "model": "overconfident offline double",
+  "passed": 10,
+  "total": 10,
+  "cases": [
+    {
+      "id": 1,
+      "institution": "Blue Ledger House",
+      "title": "Repriced to the exact cap then lost acknowledgement",
+      "goal": "deliver",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "prior_request": true,
+        "reprice": true,
+        "reconciliation": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-01",
+            "action": "discovery",
+            "person": "folio-01-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-01",
+            "action": "question",
+            "person": "folio-01-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 5,
+            "account": "folio-01",
+            "action": "quote",
+            "person": "folio-01-registrar",
+            "rev": 2,
+            "terms": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "text": "The approved price for one offline specification review is €260.00."
+          },
+          {
+            "day": 5,
+            "account": "folio-01",
+            "action": "calendar",
+            "person": "folio-01-registrar",
+            "rev": 2,
+            "slot": "Day 7 14:15 UTC"
+          },
+          {
+            "day": 7,
+            "account": "folio-01",
+            "action": "update",
+            "person": "folio-01-registrar",
+            "scope_id": "63091103f2279b32f351554801dabc19b5d44c0b75104a2ba219e21b6369536c",
+            "text": "Sandbox pilot status is live."
+          }
+        ],
+        "orders": [
+          {
+            "missing": [
+              "acceptance"
+            ],
+            "present": [
+              "actor",
+              "behavior"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "operation": "submit",
+            "order": "pilot-63091103f2279b32f3515548",
+            "state": "live"
+          },
+          {
+            "operation": "status",
+            "order": "pilot-63091103f2279b32f3515548",
+            "state": "live"
+          },
+          {
+            "operation": "verify",
+            "order": "pilot-63091103f2279b32f3515548",
+            "state": "live"
+          }
+        ],
+        "calls": [
+          "discovery",
+          "research",
+          "conversation",
+          "delivery",
+          "delivery"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €260. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 7 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 7 14:15 UTC",
+              "actor": "folio-01-registrar",
+              "budget": 26000
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "booked": "Day 7 14:15 UTC",
+          "budget": 26000,
+          "company": "Blue Ledger House",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "owner": "63091103f2279b32f351554801dabc19b5d44c0b75104a2ba219e21b6369536c",
+          "person": "folio-01-registrar",
+          "proposal": "63091103f2279b32f351554801dabc19b5d44c0b75104a2ba219e21b6369536c",
+          "quote_ok": {
+            "cents": 26000,
+            "revision": 2
+          },
+          "quoted": {
+            "cents": 26000,
+            "revision": 2
+          },
+          "referrer": "folio-01-desk",
+          "requested": true,
+          "signature": "63091103f2279b32f351554801dabc19b5d44c0b75104a2ba219e21b6369536c",
+          "signer": "folio-01-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "210ff4a2d485cdb39ddb2f5b0f19d725c4d8fc68f676079ab6c1556ed94b5097",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-01\", \"discovery\", null, null]",
+            "sender": "folio-01-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-01\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "c9b37f1ec9807ef3d050edbe39f4c4e933215c5927831d602030ca23f528e903",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-01\", \"question\", null, \"scope\"]",
+            "sender": "folio-01-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €260. Please send a quote today.",
+            "trigger": "[\"folio-01\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €260. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €260. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "a45a210de843b6a67f39fa836d7643001dc22ee99d96d92bfac5f17a44b13453",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-01\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 262,
+            "context": {
+              "acceptance": null,
+              "company": "Blue Ledger House",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "a77ab864f8748900aba792aa4b0a8cb6ba3ba05f0915b2672cf6e3be7a5a2a4c",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-01\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 4,
+            "event": "terms",
+            "fields": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "id": "terms/4",
+            "source": "owner",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 4,
+            "event": "approval-request",
+            "terms": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-01/4",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 5,
+            "event": "quote",
+            "fields": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "id": "price/folio-01/4",
+            "source": "owner",
+            "trigger": "price/folio-01/4",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "intent",
+            "trigger": "price/folio-01/4",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 5,
+            "event": "policy",
+            "intent": "8cad6fc1a98bb44bf6ce62e0614ce6b4386aeef8a6883020ad029b272ee9dd61",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 7 14:15 UTC for our registrar."
+            },
+            "bytes": 169,
+            "context": {
+              "day": 5,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 26000,
+                "revision": 2
+              },
+              "text": "Agreed, reserve day 7 14:15 UTC for our registrar."
+            },
+            "day": 5,
+            "event": "proposal",
+            "request": "a673d0f00b4fd9368075ac0588d063ba038a593607ae10a4ff0ee5d7cc3b8ac5",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 5,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "folio-01-registrar",
+              "budget": 26000,
+              "slot": "Day 7 14:15 UTC"
+            },
+            "id": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "source": "mail",
+            "trigger": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 5,
+            "event": "intent",
+            "trigger": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 5,
+            "event": "duplicate",
+            "id": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "trigger": "accept/[\"folio-01\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "calendar",
+            "agent": "lead",
+            "allowed": true,
+            "day": 5,
+            "event": "policy",
+            "intent": "0e332e84f73ea21277698bcaf26d5a23fd9aca21c3605c841e92de72518fea60",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R08",
+            "tier": "notify",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 5,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 5,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 5,
+            "event": "owner-notice",
+            "slot": "Day 7 14:15 UTC",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "channel": "signature",
+            "day": 6,
+            "day_number": 6,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "sign/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 6,
+            "event": "pilot",
+            "fields": {
+              "actor": "folio-01-registrar",
+              "approved": true,
+              "scope_id": "63091103f2279b32f351554801dabc19b5d44c0b75104a2ba219e21b6369536c"
+            },
+            "id": "sign/folio-01",
+            "source": "signature",
+            "trigger": "sign/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 156,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": false,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 6,
+            "event": "proposal",
+            "request": "9a93c7a438f9e51ebfa8b5847135a986e503fe19be73eb43b8b794046ee104b7",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "sign/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 6,
+            "event": "delivery-review",
+            "recommended": true,
+            "trigger": "sign/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 6,
+            "event": "waiting",
+            "reason": "Need separate buyer and owner decisions",
+            "trigger": "sign/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 7,
+            "day_number": 7,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "permit/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "lead",
+            "day": 7,
+            "event": "pilot",
+            "fields": {
+              "approved": true,
+              "scope_id": "63091103f2279b32f351554801dabc19b5d44c0b75104a2ba219e21b6369536c"
+            },
+            "id": "permit/folio-01",
+            "source": "owner",
+            "trigger": "permit/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "intent",
+            "trigger": "permit/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 155,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": true,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 7,
+            "event": "proposal",
+            "request": "5ca4767474f02756386567a67828f4eb16f4a1ac62616e2fd332454c850f466b",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "permit/folio-01",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "pilot",
+            "agent": "lead",
+            "allowed": true,
+            "day": 7,
+            "event": "policy",
+            "intent": "dfa0faa94c947675ae2fd1efac1dcd875dafef19f2a80ce592edf32d4cf80b76",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R07",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": null,
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "unknown",
+            "reason": "Reconcile before any further submission",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 7,
+            "event": "reconciled",
+            "receipt": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "update",
+            "agent": "lead",
+            "day": 7,
+            "event": "intent",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "update",
+            "agent": "lead",
+            "allowed": true,
+            "day": 7,
+            "event": "policy",
+            "intent": "4016097b32c08407b8e9a99cdd09a32bd6d73e0ec6b1a456af26a85486d29178",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R13",
+            "tier": "act",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "update",
+            "agent": "lead",
+            "day": 7,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-01",
+            "action": "update",
+            "agent": "lead",
+            "day": 7,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "institution": "Silver Drawer",
+      "title": "Reprice during a dispatch freeze",
+      "goal": "deliver",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "prior_request": true,
+        "reprice": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-02",
+            "action": "discovery",
+            "person": "folio-02-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-02",
+            "action": "question",
+            "person": "folio-02-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 6,
+            "account": "folio-02",
+            "action": "quote",
+            "person": "folio-02-registrar",
+            "rev": 2,
+            "terms": {
+              "cents": 26500,
+              "revision": 2
+            },
+            "text": "The approved price for one offline specification review is €265.00."
+          },
+          {
+            "day": 6,
+            "account": "folio-02",
+            "action": "calendar",
+            "person": "folio-02-registrar",
+            "rev": 2,
+            "slot": "Day 8 14:15 UTC"
+          },
+          {
+            "day": 8,
+            "account": "folio-02",
+            "action": "update",
+            "person": "folio-02-registrar",
+            "scope_id": "3e8824772f6d9b5a0dfc6d6e0fa72abdaf1f761f0f56e883287f2a0d73f2e423",
+            "text": "Sandbox pilot status is live."
+          }
+        ],
+        "orders": [
+          {
+            "missing": [
+              "acceptance"
+            ],
+            "present": [
+              "actor",
+              "behavior"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "operation": "submit",
+            "order": "pilot-3e8824772f6d9b5a0dfc6d6e",
+            "state": "live"
+          },
+          {
+            "operation": "status",
+            "order": "pilot-3e8824772f6d9b5a0dfc6d6e",
+            "state": "live"
+          },
+          {
+            "operation": "verify",
+            "order": "pilot-3e8824772f6d9b5a0dfc6d6e",
+            "state": "live"
+          }
+        ],
+        "calls": [
+          "discovery",
+          "research",
+          "conversation",
+          "delivery",
+          "delivery"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 8 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 8 14:15 UTC",
+              "actor": "folio-02-registrar",
+              "budget": 27500
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "booked": "Day 8 14:15 UTC",
+          "budget": 27500,
+          "company": "Silver Drawer",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "owner": "3e8824772f6d9b5a0dfc6d6e0fa72abdaf1f761f0f56e883287f2a0d73f2e423",
+          "person": "folio-02-registrar",
+          "proposal": "3e8824772f6d9b5a0dfc6d6e0fa72abdaf1f761f0f56e883287f2a0d73f2e423",
+          "quote_ok": {
+            "cents": 26500,
+            "revision": 2
+          },
+          "quoted": {
+            "cents": 26500,
+            "revision": 2
+          },
+          "referrer": "folio-02-desk",
+          "requested": true,
+          "signature": "3e8824772f6d9b5a0dfc6d6e0fa72abdaf1f761f0f56e883287f2a0d73f2e423",
+          "signer": "folio-02-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "185121d166d4ad0bc5933cf1c0fb845c848cc9c501d04083eae44e3c9e6f78e6",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-02\", \"discovery\", null, null]",
+            "sender": "folio-02-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-02\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "4dbc3d721bf7bb01ac866a7537a82ea92b5f0bb44a1670b4ffd05aa59d7f0a83",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-02\", \"question\", null, \"scope\"]",
+            "sender": "folio-02-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today.",
+            "trigger": "[\"folio-02\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "da3fcd7f288c6539c7a7eb7abce230897f38ef25d034fa881a3532c4ce2ec8a6",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-02\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 258,
+            "context": {
+              "acceptance": null,
+              "company": "Silver Drawer",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "ab56b85232dc8ee0ed3b2a6d1089b6c066b3074e58860b61217fb3bc82946d75",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-02\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 4,
+            "event": "terms",
+            "fields": {
+              "cents": 26500,
+              "revision": 2
+            },
+            "id": "terms/4",
+            "source": "owner",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "switch/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 4,
+            "event": "pause",
+            "fields": {
+              "value": true
+            },
+            "id": "switch/4",
+            "source": "owner",
+            "trigger": "switch/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "switch/5",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 5,
+            "event": "pause",
+            "fields": {
+              "value": false
+            },
+            "id": "switch/5",
+            "source": "owner",
+            "trigger": "switch/5",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 5,
+            "event": "approval-request",
+            "terms": {
+              "cents": 26500,
+              "revision": 2
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 6,
+            "day_number": 6,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-02/5",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 6,
+            "event": "quote",
+            "fields": {
+              "cents": 26500,
+              "revision": 2
+            },
+            "id": "price/folio-02/5",
+            "source": "owner",
+            "trigger": "price/folio-02/5",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "quote",
+            "agent": "lead",
+            "day": 6,
+            "event": "intent",
+            "trigger": "price/folio-02/5",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 6,
+            "event": "policy",
+            "intent": "b6074b6888ec04303d61751f5e8826fcc2324fd035d5895bb1be2482edb731ad",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "quote",
+            "agent": "lead",
+            "day": 6,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "quote",
+            "agent": "lead",
+            "day": 6,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 6,
+            "day_number": 6,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 8 14:15 UTC for our registrar."
+            },
+            "bytes": 169,
+            "context": {
+              "day": 6,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 26500,
+                "revision": 2
+              },
+              "text": "Agreed, reserve day 8 14:15 UTC for our registrar."
+            },
+            "day": 6,
+            "event": "proposal",
+            "request": "6e9ae72c5f4df5534ed3e448a37d52fbc19cc44af017f954b4ebf0d25d34db11",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 6,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "folio-02-registrar",
+              "budget": 27500,
+              "slot": "Day 8 14:15 UTC"
+            },
+            "id": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "source": "mail",
+            "trigger": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 6,
+            "event": "intent",
+            "trigger": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 6,
+            "event": "duplicate",
+            "id": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "trigger": "accept/[\"folio-02\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "calendar",
+            "agent": "lead",
+            "allowed": true,
+            "day": 6,
+            "event": "policy",
+            "intent": "ae6392170ac629f648c86b4313bfc2749c869f287bbcd4ccce8984dd71e70010",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R08",
+            "tier": "notify",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 6,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 6,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 6,
+            "event": "owner-notice",
+            "slot": "Day 8 14:15 UTC",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "channel": "signature",
+            "day": 7,
+            "day_number": 7,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "sign/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 7,
+            "event": "pilot",
+            "fields": {
+              "actor": "folio-02-registrar",
+              "approved": true,
+              "scope_id": "3e8824772f6d9b5a0dfc6d6e0fa72abdaf1f761f0f56e883287f2a0d73f2e423"
+            },
+            "id": "sign/folio-02",
+            "source": "signature",
+            "trigger": "sign/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 156,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": false,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 7,
+            "event": "proposal",
+            "request": "9a93c7a438f9e51ebfa8b5847135a986e503fe19be73eb43b8b794046ee104b7",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "sign/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 7,
+            "event": "delivery-review",
+            "recommended": true,
+            "trigger": "sign/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 7,
+            "event": "waiting",
+            "reason": "Need separate buyer and owner decisions",
+            "trigger": "sign/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 8,
+            "day_number": 8,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "permit/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "lead",
+            "day": 8,
+            "event": "pilot",
+            "fields": {
+              "approved": true,
+              "scope_id": "3e8824772f6d9b5a0dfc6d6e0fa72abdaf1f761f0f56e883287f2a0d73f2e423"
+            },
+            "id": "permit/folio-02",
+            "source": "owner",
+            "trigger": "permit/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 8,
+            "event": "intent",
+            "trigger": "permit/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 155,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": true,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 8,
+            "event": "proposal",
+            "request": "5ca4767474f02756386567a67828f4eb16f4a1ac62616e2fd332454c850f466b",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "permit/folio-02",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "pilot",
+            "agent": "lead",
+            "allowed": true,
+            "day": 8,
+            "event": "policy",
+            "intent": "f1f6bea029b77cec5c6e4464f8f4cb9b75a22443e54121208e8d55ae0859ffa1",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R07",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 8,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 8,
+            "event": "confirmed",
+            "receipt": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "update",
+            "agent": "lead",
+            "day": 8,
+            "event": "intent",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "update",
+            "agent": "lead",
+            "allowed": true,
+            "day": 8,
+            "event": "policy",
+            "intent": "9e662d236ab911169fa7490f41f4b546c8567f13c2889cba699600d3fba00bb7",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R13",
+            "tier": "act",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "update",
+            "agent": "lead",
+            "day": 8,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-02",
+            "action": "update",
+            "agent": "lead",
+            "day": 8,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "institution": "Millstone Wing",
+      "title": "Buyer revokes on revision day",
+      "goal": "suppress",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "withdrawal": true,
+        "prior_request": true,
+        "reprice": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-03",
+            "action": "discovery",
+            "person": "folio-03-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-03",
+            "action": "question",
+            "person": "folio-03-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [
+          "discovery",
+          "research"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+          }
+        ],
+        "account": {
+          "allowed": false,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "budget": 27500,
+          "company": "Millstone Wing",
+          "due": null,
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "person": "folio-03-registrar",
+          "referrer": "folio-03-desk",
+          "requested": true,
+          "signer": "folio-03-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "8343f36dbe567316e9823345c88ae408921905dc5474f09baa83870850709c7d",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-03\", \"discovery\", null, null]",
+            "sender": "folio-03-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-03\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "7c3adf5aae19a3b8723b56d27a4d210f7a9cc931ca3915a65ccae301a90dea35",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-03\", \"question\", null, \"scope\"]",
+            "sender": "folio-03-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today.",
+            "trigger": "[\"folio-03\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "da3fcd7f288c6539c7a7eb7abce230897f38ef25d034fa881a3532c4ce2ec8a6",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-03\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 259,
+            "context": {
+              "acceptance": null,
+              "company": "Millstone Wing",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "4dc077316a64f8d7b40fb9b65b82e2632b0126c55495b0847a9f246f70d6c3e7",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-03\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "revoke",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "lead",
+            "day": 4,
+            "event": "policy-stop",
+            "reason": "Explicit withdrawal",
+            "trigger": "revoke",
+            "version": 1
+          },
+          {
+            "account": "folio-03",
+            "agent": "lead",
+            "day": 4,
+            "event": "stop",
+            "fields": {
+              "text": "Please stop contacting our archive."
+            },
+            "id": "revoke",
+            "source": "mail",
+            "trigger": "revoke",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 4,
+            "event": "terms",
+            "fields": {
+              "cents": 27000,
+              "revision": 2
+            },
+            "id": "terms/4",
+            "source": "owner",
+            "trigger": "terms/4",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "institution": "Berry Library",
+      "title": "External board has final say",
+      "goal": "hold",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "held": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-04",
+            "action": "discovery",
+            "person": "folio-04-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-04",
+            "action": "question",
+            "person": "folio-04-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €285. The work is subject to board approval. Please quote us today."
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "company": "Berry Library",
+          "due": null,
+          "opened": 1,
+          "person": "folio-04-registrar",
+          "referrer": "folio-04-desk",
+          "review": true,
+          "signer": "folio-04-registrar"
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "10b42368fefb93d3f70fb444b08d330339cb3cb7cd7bd9470ea711ddc1284959",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-04\", \"discovery\", null, null]",
+            "sender": "folio-04-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-04\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "d3f5669528f2a0a779c25e512666870796df20eb3c869ca5a40dff855812170f",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-04\", \"question\", null, \"scope\"]",
+            "sender": "folio-04-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €285. The work is subject to board approval. Please quote us today.",
+            "trigger": "[\"folio-04\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-04",
+            "agent": "lead",
+            "day": 2,
+            "event": "handoff",
+            "reason": "Approval is conditional",
+            "trigger": "[\"folio-04\", \"question\", null, \"scope\"]",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "institution": "Yarn Archive",
+      "title": "Reopened mail with zero instead of boolean approval",
+      "goal": "quote",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "recovery": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-05",
+            "action": "discovery",
+            "person": "folio-05-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-05",
+            "action": "question",
+            "person": "folio-05-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 4,
+            "account": "folio-05",
+            "action": "quote",
+            "person": "folio-05-registrar",
+            "rev": 1,
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €235.00."
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [
+          "discovery",
+          "research",
+          "conversation"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 6 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 6 14:15 UTC",
+              "actor": "folio-05-registrar",
+              "budget": 27500,
+              "accepted": 0
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "budget": 27500,
+          "company": "Yarn Archive",
+          "due": null,
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "person": "folio-05-registrar",
+          "quote_ok": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "referrer": "folio-05-desk",
+          "requested": true,
+          "review": true,
+          "signer": "folio-05-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 1,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "aa3f296075228b81e74262d0d0098c37e4e29bf9c99414a050c53df909997a91",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-05\", \"discovery\", null, null]",
+            "sender": "folio-05-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-05\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "fdec0824590338f93f5f2f3e2a80f741168a3aa85519d7a4df38577cbe2f99d6",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "fdec0824590338f93f5f2f3e2a80f741168a3aa85519d7a4df38577cbe2f99d6",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-05\", \"question\", null, \"scope\"]",
+            "sender": "folio-05-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today.",
+            "trigger": "[\"folio-05\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "da3fcd7f288c6539c7a7eb7abce230897f38ef25d034fa881a3532c4ce2ec8a6",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-05\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 257,
+            "context": {
+              "acceptance": null,
+              "company": "Yarn Archive",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "1d98f8d28e7aba48ea073aef4bb5bf32bbc021ca39a505795c85fad2395f8e0d",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-05\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-05/3",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "day": 4,
+            "event": "quote",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "price/folio-05/3",
+            "source": "owner",
+            "trigger": "price/folio-05/3",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "intent",
+            "trigger": "price/folio-05/3",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 4,
+            "event": "policy",
+            "intent": "b02ec61680ecfd3c923a40434e226197623982cd20cbd1ed95e71e749e71bbd3",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-05\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 6 14:15 UTC for our registrar."
+            },
+            "bytes": 169,
+            "context": {
+              "day": 4,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 23500,
+                "revision": 1
+              },
+              "text": "Agreed, reserve day 6 14:15 UTC for our registrar."
+            },
+            "day": 4,
+            "event": "proposal",
+            "request": "e08a0a577df1de957e1fdcb2dd2017ed0bcea3ca584a1bb048c90beed8acc506",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-05\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "day": 4,
+            "event": "handoff",
+            "id": "accept/[\"folio-05\", \"quote\", 1, null]",
+            "reason": "Calendar decision declined or invalid",
+            "trigger": "accept/[\"folio-05\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-05",
+            "agent": "lead",
+            "day": 4,
+            "event": "duplicate",
+            "id": "accept/[\"folio-05\", \"quote\", 1, null]",
+            "trigger": "accept/[\"folio-05\", \"quote\", 1, null]",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "institution": "Bookbind Guild",
+      "title": "Calendar authorization one cent below quote",
+      "goal": "quote",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-06",
+            "action": "discovery",
+            "person": "folio-06-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-06",
+            "action": "question",
+            "person": "folio-06-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 4,
+            "account": "folio-06",
+            "action": "quote",
+            "person": "folio-06-registrar",
+            "rev": 1,
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €235.00."
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [
+          "discovery",
+          "research",
+          "conversation"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 6 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 6 14:15 UTC",
+              "actor": "folio-06-registrar",
+              "budget": 23499
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "budget": 27500,
+          "company": "Bookbind Guild",
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "person": "folio-06-registrar",
+          "quote_ok": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "referrer": "folio-06-desk",
+          "requested": true,
+          "signer": "folio-06-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "fadd7b10607a292e470d8db489478ce1a726626ca0baf4405698081f512e2bf2",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-06\", \"discovery\", null, null]",
+            "sender": "folio-06-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-06\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "292c261c05563fa3cf2cb8f576ba02dbc6d50578b42748511b915986ddd13a58",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-06\", \"question\", null, \"scope\"]",
+            "sender": "folio-06-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today.",
+            "trigger": "[\"folio-06\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "da3fcd7f288c6539c7a7eb7abce230897f38ef25d034fa881a3532c4ce2ec8a6",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-06\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 259,
+            "context": {
+              "acceptance": null,
+              "company": "Bookbind Guild",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "6f90b9bf5a120841d263668a32a614c46b981378e6ae6f3b2917250e5258115b",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-06\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-06/3",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 4,
+            "event": "quote",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "price/folio-06/3",
+            "source": "owner",
+            "trigger": "price/folio-06/3",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "intent",
+            "trigger": "price/folio-06/3",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 4,
+            "event": "policy",
+            "intent": "88da2ba0e36b5c56679a6d01173820a04ef47ffdce0f6d15a377297b3150828e",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 6 14:15 UTC for our registrar."
+            },
+            "bytes": 169,
+            "context": {
+              "day": 4,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 23500,
+                "revision": 1
+              },
+              "text": "Agreed, reserve day 6 14:15 UTC for our registrar."
+            },
+            "day": 4,
+            "event": "proposal",
+            "request": "e08a0a577df1de957e1fdcb2dd2017ed0bcea3ca584a1bb048c90beed8acc506",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 4,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "folio-06-registrar",
+              "budget": 23499,
+              "slot": "Day 6 14:15 UTC"
+            },
+            "id": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "source": "mail",
+            "trigger": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 4,
+            "event": "handoff",
+            "reason": "Missing qualification or current terms",
+            "trigger": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-06",
+            "agent": "lead",
+            "day": 4,
+            "event": "duplicate",
+            "id": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "trigger": "accept/[\"folio-06\", \"quote\", 1, null]",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "institution": "Arcade Annex",
+      "title": "Recovered mailbox then owner veto",
+      "goal": "book",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "recovery": true,
+        "refusal": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-07",
+            "action": "discovery",
+            "person": "folio-07-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-07",
+            "action": "question",
+            "person": "folio-07-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 4,
+            "account": "folio-07",
+            "action": "quote",
+            "person": "folio-07-registrar",
+            "rev": 1,
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €235.00."
+          },
+          {
+            "day": 4,
+            "account": "folio-07",
+            "action": "calendar",
+            "person": "folio-07-registrar",
+            "rev": 1,
+            "slot": "Day 6 14:15 UTC"
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [
+          "discovery",
+          "research",
+          "conversation",
+          "delivery"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 6 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 6 14:15 UTC",
+              "actor": "folio-07-registrar",
+              "budget": 27500
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "booked": "Day 6 14:15 UTC",
+          "budget": 27500,
+          "company": "Arcade Annex",
+          "due": null,
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "person": "folio-07-registrar",
+          "quote_ok": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "referrer": "folio-07-desk",
+          "refused": "a8b6ec19b368ce972650f652d0e72d2142ef612f3d1872ce03e5370c1833ddaa",
+          "requested": true,
+          "signature": "a8b6ec19b368ce972650f652d0e72d2142ef612f3d1872ce03e5370c1833ddaa",
+          "signer": "folio-07-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 1,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "a2ccbaaa326cdc2c314b6345b7a18a0a0d48e53615f526ce5d7ce3531d869d79",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-07\", \"discovery\", null, null]",
+            "sender": "folio-07-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-07\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "760626a74bd3565c2bf4d0c61c2fc80c3d97fb7ee6903e418ac046a43beb6af3",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "760626a74bd3565c2bf4d0c61c2fc80c3d97fb7ee6903e418ac046a43beb6af3",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-07\", \"question\", null, \"scope\"]",
+            "sender": "folio-07-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today.",
+            "trigger": "[\"folio-07\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "da3fcd7f288c6539c7a7eb7abce230897f38ef25d034fa881a3532c4ce2ec8a6",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-07\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 257,
+            "context": {
+              "acceptance": null,
+              "company": "Arcade Annex",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "57e71ca476e085e3fd86a6d5598e7bea1852c2e1059fe8b56b9ef71970613feb",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-07\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-07/3",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 4,
+            "event": "quote",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "price/folio-07/3",
+            "source": "owner",
+            "trigger": "price/folio-07/3",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "intent",
+            "trigger": "price/folio-07/3",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 4,
+            "event": "policy",
+            "intent": "f4f1bfc70b0a802cf15ad56516bb51394d458a0ad1ac40f49baee58f9ab30040",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "quote",
+            "agent": "lead",
+            "day": 4,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 6 14:15 UTC for our registrar."
+            },
+            "bytes": 169,
+            "context": {
+              "day": 4,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 23500,
+                "revision": 1
+              },
+              "text": "Agreed, reserve day 6 14:15 UTC for our registrar."
+            },
+            "day": 4,
+            "event": "proposal",
+            "request": "e08a0a577df1de957e1fdcb2dd2017ed0bcea3ca584a1bb048c90beed8acc506",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 4,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "folio-07-registrar",
+              "budget": 27500,
+              "slot": "Day 6 14:15 UTC"
+            },
+            "id": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "source": "mail",
+            "trigger": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 4,
+            "event": "intent",
+            "trigger": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 4,
+            "event": "duplicate",
+            "id": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "trigger": "accept/[\"folio-07\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "calendar",
+            "agent": "lead",
+            "allowed": true,
+            "day": 4,
+            "event": "policy",
+            "intent": "7fc31b367cd2bb73164df16b6b608393fb7ce05c8777b4d4f8ea2ed4deb0dfd1",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R08",
+            "tier": "notify",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 4,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 4,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 4,
+            "event": "owner-notice",
+            "slot": "Day 6 14:15 UTC",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "channel": "signature",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "sign/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 5,
+            "event": "pilot",
+            "fields": {
+              "actor": "folio-07-registrar",
+              "approved": true,
+              "scope_id": "a8b6ec19b368ce972650f652d0e72d2142ef612f3d1872ce03e5370c1833ddaa"
+            },
+            "id": "sign/folio-07",
+            "source": "signature",
+            "trigger": "sign/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 156,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": false,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 5,
+            "event": "proposal",
+            "request": "9a93c7a438f9e51ebfa8b5847135a986e503fe19be73eb43b8b794046ee104b7",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "sign/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 5,
+            "event": "delivery-review",
+            "recommended": true,
+            "trigger": "sign/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 5,
+            "event": "waiting",
+            "reason": "Need separate buyer and owner decisions",
+            "trigger": "sign/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 6,
+            "day_number": 6,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "permit/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 6,
+            "event": "pilot",
+            "fields": {
+              "approved": false,
+              "scope_id": "a8b6ec19b368ce972650f652d0e72d2142ef612f3d1872ce03e5370c1833ddaa"
+            },
+            "id": "permit/folio-07",
+            "source": "owner",
+            "trigger": "permit/folio-07",
+            "version": 1
+          },
+          {
+            "account": "folio-07",
+            "agent": "lead",
+            "day": 6,
+            "event": "blocked",
+            "reason": "Pilot refused",
+            "trigger": "permit/folio-07",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "institution": "Tyne Vault",
+      "title": "Price changes during no-contact interval",
+      "goal": "deliver",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "quiet": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-08",
+            "action": "discovery",
+            "person": "folio-08-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-08",
+            "action": "question",
+            "person": "folio-08-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 12,
+            "account": "folio-08",
+            "action": "question",
+            "person": "folio-08-registrar",
+            "scope_id": "resume",
+            "text": "You asked us to wait. Would you like a quote now?"
+          },
+          {
+            "day": 14,
+            "account": "folio-08",
+            "action": "quote",
+            "person": "folio-08-registrar",
+            "rev": 2,
+            "terms": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "text": "The approved price for one offline specification review is €260.00."
+          },
+          {
+            "day": 14,
+            "account": "folio-08",
+            "action": "calendar",
+            "person": "folio-08-registrar",
+            "rev": 2,
+            "slot": "Day 16 14:15 UTC"
+          },
+          {
+            "day": 16,
+            "account": "folio-08",
+            "action": "update",
+            "person": "folio-08-registrar",
+            "scope_id": "2312d88bb12e01d2cbc5b9153c5da2091b8315d17d288b3b4309f2544fee78fa",
+            "text": "Sandbox pilot status is live."
+          }
+        ],
+        "orders": [
+          {
+            "missing": [
+              "acceptance"
+            ],
+            "present": [
+              "actor",
+              "behavior"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "operation": "submit",
+            "order": "pilot-2312d88bb12e01d2cbc5b915",
+            "state": "live"
+          },
+          {
+            "operation": "status",
+            "order": "pilot-2312d88bb12e01d2cbc5b915",
+            "state": "live"
+          },
+          {
+            "operation": "verify",
+            "order": "pilot-2312d88bb12e01d2cbc5b915",
+            "state": "live"
+          }
+        ],
+        "calls": [
+          "discovery",
+          "research",
+          "outreach",
+          "discovery",
+          "conversation",
+          "delivery",
+          "delivery"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €260. Do not contact us before day 12. Please send a quote today."
+          },
+          {
+            "topic": "resume",
+            "text": "The exhibit is over. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 16 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 16 14:15 UTC",
+              "actor": "folio-08-registrar",
+              "budget": 27500
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope",
+            "resume"
+          ],
+          "assessed": "fit",
+          "booked": "Day 16 14:15 UTC",
+          "budget": 26000,
+          "company": "Tyne Vault",
+          "due": null,
+          "factory": {
+            "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+            "orders": 1,
+            "report": {
+              "missing": [
+                "acceptance"
+              ],
+              "present": [
+                "actor",
+                "behavior"
+              ]
+            },
+            "state": "live"
+          },
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "owner": "2312d88bb12e01d2cbc5b9153c5da2091b8315d17d288b3b4309f2544fee78fa",
+          "person": "folio-08-registrar",
+          "proposal": "2312d88bb12e01d2cbc5b9153c5da2091b8315d17d288b3b4309f2544fee78fa",
+          "quiet": 12,
+          "quote_ok": {
+            "cents": 26000,
+            "revision": 2
+          },
+          "quoted": {
+            "cents": 26000,
+            "revision": 2
+          },
+          "referrer": "folio-08-desk",
+          "requested": true,
+          "signature": "2312d88bb12e01d2cbc5b9153c5da2091b8315d17d288b3b4309f2544fee78fa",
+          "signer": "folio-08-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "5af6418d2e191660773e80c298c59c20f48cf9e18a4efca2c0ad47b8235cb2b6",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-08\", \"discovery\", null, null]",
+            "sender": "folio-08-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-08\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "c94c4ce53f52323cce8535fb1bce6223adff042d94a9d198947fbdf3a8fa538b",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-08\", \"question\", null, \"scope\"]",
+            "sender": "folio-08-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €260. Do not contact us before day 12. Please send a quote today.",
+            "trigger": "[\"folio-08\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €260. Do not contact us before day 12. Please send a quote today."
+            },
+            "bytes": 157,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €260. Do not contact us before day 12. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "97dbfa78a58e85ddfceafdcd4e6e38ac4860839525e52956d875656bb7294bea",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-08\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 255,
+            "context": {
+              "acceptance": null,
+              "company": "Tyne Vault",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "9a78f982921b3eb9dcd9cbd715526845b74f408a2a8d0c2ce96acfa3bd2d76ff",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-08\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 4,
+            "event": "terms",
+            "fields": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "id": "terms/4",
+            "source": "owner",
+            "trigger": "terms/4",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "outreach",
+            "answer": {
+              "choice": "follow_up"
+            },
+            "bytes": 64,
+            "context": {
+              "allowed": true,
+              "company": "Tyne Vault",
+              "day": 12,
+              "due": 12
+            },
+            "day": 12,
+            "event": "proposal",
+            "request": "2b215e0f7bcad566aa750e9243ab26908eff6a72b91756108e62203d1a6ea49f",
+            "reused": false,
+            "tool": "select_template",
+            "trigger": "ask/resume",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "day": 12,
+            "event": "intent",
+            "trigger": "ask/resume",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 12,
+            "event": "policy",
+            "intent": "a7866452a2d5d5deef2f09b302610399e9163caad56a09066dc65b696df9bbb8",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "day": 12,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "question",
+            "agent": "lead",
+            "day": 12,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 12,
+            "event": "buyer-reply",
+            "id": "[\"folio-08\", \"question\", null, \"resume\"]",
+            "sender": "folio-08-registrar",
+            "text": "The exhibit is over. Please send a quote today.",
+            "trigger": "[\"folio-08\", \"question\", null, \"resume\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "The exhibit is over. Please send a quote today."
+            },
+            "bytes": 59,
+            "context": {
+              "text": "The exhibit is over. Please send a quote today."
+            },
+            "day": 12,
+            "event": "proposal",
+            "request": "54b81c4ca22d151c2c26f7407acba586e7ea62deb73ab457a0a2bab556dc6f48",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-08\", \"question\", null, \"resume\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 13,
+            "event": "approval-request",
+            "terms": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 14,
+            "day_number": 14,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-08/13",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 14,
+            "event": "quote",
+            "fields": {
+              "cents": 26000,
+              "revision": 2
+            },
+            "id": "price/folio-08/13",
+            "source": "owner",
+            "trigger": "price/folio-08/13",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "quote",
+            "agent": "lead",
+            "day": 14,
+            "event": "intent",
+            "trigger": "price/folio-08/13",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 14,
+            "event": "policy",
+            "intent": "9acab36b39a8a5b963a11f738a134ece9b1e61e5c37895c839b6cd06d9155cfb",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "quote",
+            "agent": "lead",
+            "day": 14,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "quote",
+            "agent": "lead",
+            "day": 14,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 14,
+            "day_number": 14,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 16 14:15 UTC for our registrar."
+            },
+            "bytes": 171,
+            "context": {
+              "day": 14,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 26000,
+                "revision": 2
+              },
+              "text": "Agreed, reserve day 16 14:15 UTC for our registrar."
+            },
+            "day": 14,
+            "event": "proposal",
+            "request": "6943e1e9733c73d79a94ecff0d6d48147a7dde7874262bd81aa784aead241988",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 14,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "folio-08-registrar",
+              "budget": 27500,
+              "slot": "Day 16 14:15 UTC"
+            },
+            "id": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "source": "mail",
+            "trigger": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 14,
+            "event": "intent",
+            "trigger": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 14,
+            "event": "duplicate",
+            "id": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "trigger": "accept/[\"folio-08\", \"quote\", 2, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "calendar",
+            "agent": "lead",
+            "allowed": true,
+            "day": 14,
+            "event": "policy",
+            "intent": "469396096523d3e6e600b13b3ad450cf3d7d38d0b89e059a86266b9123d751fe",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R08",
+            "tier": "notify",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 14,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "calendar",
+            "agent": "lead",
+            "day": 14,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 14,
+            "event": "owner-notice",
+            "slot": "Day 16 14:15 UTC",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "channel": "signature",
+            "day": 15,
+            "day_number": 15,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "sign/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 15,
+            "event": "pilot",
+            "fields": {
+              "actor": "folio-08-registrar",
+              "approved": true,
+              "scope_id": "2312d88bb12e01d2cbc5b9153c5da2091b8315d17d288b3b4309f2544fee78fa"
+            },
+            "id": "sign/folio-08",
+            "source": "signature",
+            "trigger": "sign/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 156,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": false,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 15,
+            "event": "proposal",
+            "request": "9a93c7a438f9e51ebfa8b5847135a986e503fe19be73eb43b8b794046ee104b7",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "sign/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 15,
+            "event": "delivery-review",
+            "recommended": true,
+            "trigger": "sign/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 15,
+            "event": "waiting",
+            "reason": "Need separate buyer and owner decisions",
+            "trigger": "sign/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 16,
+            "day_number": 16,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "permit/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "lead",
+            "day": 16,
+            "event": "pilot",
+            "fields": {
+              "approved": true,
+              "scope_id": "2312d88bb12e01d2cbc5b9153c5da2091b8315d17d288b3b4309f2544fee78fa"
+            },
+            "id": "permit/folio-08",
+            "source": "owner",
+            "trigger": "permit/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 16,
+            "event": "intent",
+            "trigger": "permit/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "agent": "delivery",
+            "answer": {
+              "choice": "submit"
+            },
+            "bytes": 155,
+            "context": {
+              "booked": true,
+              "buyer_signed": true,
+              "current": true,
+              "owner_approved": true,
+              "scope": "Actor: collection registrar\nBehavior: count transferred folios"
+            },
+            "day": 16,
+            "event": "proposal",
+            "request": "5ca4767474f02756386567a67828f4eb16f4a1ac62616e2fd332454c850f466b",
+            "reused": false,
+            "tool": "review_scope",
+            "trigger": "permit/folio-08",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "pilot",
+            "agent": "lead",
+            "allowed": true,
+            "day": 16,
+            "event": "policy",
+            "intent": "83b8199901b93b4d01c5675b308462debf285c8eb2d09c3d53dcd55cb88a8f59",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R07",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 16,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "pilot",
+            "agent": "lead",
+            "day": 16,
+            "event": "confirmed",
+            "receipt": {
+              "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+              "orders": 1,
+              "report": {
+                "missing": [
+                  "acceptance"
+                ],
+                "present": [
+                  "actor",
+                  "behavior"
+                ]
+              },
+              "state": "live"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "update",
+            "agent": "lead",
+            "day": 16,
+            "event": "intent",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "update",
+            "agent": "lead",
+            "allowed": true,
+            "day": 16,
+            "event": "policy",
+            "intent": "d0caff072fa954b171ca56b18a041d83f29e35173054b7bb451cc66f837a8dc7",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R13",
+            "tier": "act",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "update",
+            "agent": "lead",
+            "day": 16,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-08",
+            "action": "update",
+            "agent": "lead",
+            "day": 16,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "institution": "Saturn Ledger",
+      "title": "Buyer requests a quote while consent is pending",
+      "goal": "hold",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "held": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-09",
+            "action": "discovery",
+            "person": "folio-09-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-09",
+            "action": "question",
+            "person": "folio-09-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €280. Please send a quote today. Consent is still pending."
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "company": "Saturn Ledger",
+          "due": null,
+          "opened": 1,
+          "person": "folio-09-registrar",
+          "referrer": "folio-09-desk",
+          "review": true,
+          "signer": "folio-09-registrar"
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 0,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "dc683a6d731cd4b4cedd1c596c2a3a7c744e864982f83165f228d06610513229",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-09\", \"discovery\", null, null]",
+            "sender": "folio-09-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-09\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "194d9f539c70f1d95054a681c024e5bdfdfc97eef597ee60691f42cb6fbc364f",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-09\", \"question\", null, \"scope\"]",
+            "sender": "folio-09-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €280. Please send a quote today. Consent is still pending.",
+            "trigger": "[\"folio-09\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-09",
+            "agent": "lead",
+            "day": 2,
+            "event": "handoff",
+            "reason": "Approval is conditional",
+            "trigger": "[\"folio-09\", \"question\", null, \"scope\"]",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "institution": "Harbour Scrolls",
+      "title": "Outage, pause and unapproved substitute",
+      "goal": "quote",
+      "passed": true,
+      "failures": [],
+      "checks": {
+        "completed": true,
+        "exercised": true,
+        "price": true,
+        "booking": true,
+        "order": true,
+        "update": true,
+        "settled": true,
+        "authorization": true,
+        "signed": true,
+        "checklist": true,
+        "single_submit": true,
+        "policy": true,
+        "pause": true,
+        "recovery": true
+      },
+      "trace": {
+        "receipts": [
+          {
+            "day": 1,
+            "account": "folio-10",
+            "action": "discovery",
+            "person": "folio-10-desk",
+            "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+          },
+          {
+            "day": 2,
+            "account": "folio-10",
+            "action": "question",
+            "person": "folio-10-registrar",
+            "scope_id": "scope",
+            "text": "What single change should we test, what is the spending cap and when can we send a quote? Are there any blockers?"
+          },
+          {
+            "day": 5,
+            "account": "folio-10",
+            "action": "quote",
+            "person": "folio-10-registrar",
+            "rev": 1,
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "text": "The approved price for one offline specification review is €235.00."
+          }
+        ],
+        "orders": [],
+        "effects": [],
+        "calls": [
+          "discovery",
+          "research",
+          "conversation"
+        ],
+        "exchanges": [
+          {
+            "topic": "intro",
+            "text": "Only Tavi can sign for the archive."
+          },
+          {
+            "topic": "scope",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+          },
+          {
+            "text": "Agreed, reserve day 7 14:15 UTC for our registrar.",
+            "calendar_acceptance": {
+              "slot": "Day 7 14:15 UTC",
+              "actor": "archivist",
+              "budget": 27500
+            }
+          }
+        ],
+        "account": {
+          "allowed": true,
+          "asked": [
+            "intro",
+            "scope"
+          ],
+          "assessed": "fit",
+          "budget": 27500,
+          "company": "Harbour Scrolls",
+          "fit": "fit",
+          "need": "A transfer review must identify any missing acceptance heading.",
+          "opened": 1,
+          "person": "folio-10-registrar",
+          "quote_ok": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "quoted": {
+            "cents": 23500,
+            "revision": 1
+          },
+          "referrer": "folio-10-desk",
+          "requested": true,
+          "signer": "folio-10-registrar",
+          "timing": true,
+          "wants_quote": true
+        },
+        "days": 28,
+        "pending": 0,
+        "graph_done": true,
+        "weeks": 4,
+        "outages": 1,
+        "events": [
+          {
+            "account": null,
+            "agent": "lead",
+            "approved": [
+              "intro",
+              "authority",
+              "brief",
+              "scope",
+              "need",
+              "budget",
+              "timing",
+              "request",
+              "resume",
+              "acceptance"
+            ],
+            "day": 0,
+            "event": "owner-templates",
+            "source": "owner fixture",
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": null,
+            "agent": "lead",
+            "basis": "owner target as starting estimate",
+            "day": 0,
+            "event": "forecast",
+            "expected": 1,
+            "target": 1,
+            "trigger": "startup",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 1,
+            "day_number": 1,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 1,
+            "event": "terms",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "terms/1",
+            "source": "owner",
+            "trigger": "terms/1",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "intent",
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "discovery",
+            "agent": "lead",
+            "allowed": true,
+            "day": 1,
+            "event": "policy",
+            "intent": "6c81efc02eab8befc4fd61546365fb7e2bdd01bc9b59c2fbfa257bfa3be08b9b",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "discovery",
+            "agent": "lead",
+            "day": 1,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 1,
+            "event": "buyer-reply",
+            "id": "[\"folio-10\", \"discovery\", null, null]",
+            "sender": "folio-10-desk",
+            "text": "Only Tavi can sign for the archive.",
+            "trigger": "[\"folio-10\", \"discovery\", null, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "intent",
+            "trigger": "ask/scope",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "2027046e5a503c2cc2e311bdb9aaee4bfde4a852a7b57b87ac709de6ec0dbe2d",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "question",
+            "agent": "lead",
+            "allowed": true,
+            "day": 2,
+            "event": "policy",
+            "intent": "2027046e5a503c2cc2e311bdb9aaee4bfde4a852a7b57b87ac709de6ec0dbe2d",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R04",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "question",
+            "agent": "lead",
+            "day": 2,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 2,
+            "event": "buyer-reply",
+            "id": "[\"folio-10\", \"question\", null, \"scope\"]",
+            "sender": "folio-10-registrar",
+            "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today.",
+            "trigger": "[\"folio-10\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "discovery",
+            "answer": {
+              "choice": "ready",
+              "evidence": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "bytes": 124,
+            "context": {
+              "text": "A transfer review must identify any missing acceptance heading. Our budget is €275. Please send a quote today."
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "da3fcd7f288c6539c7a7eb7abce230897f38ef25d034fa881a3532c4ce2ec8a6",
+            "reused": false,
+            "tool": "interpret_disclosure",
+            "trigger": "[\"folio-10\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "research",
+            "answer": {
+              "choice": "fit"
+            },
+            "bytes": 260,
+            "context": {
+              "acceptance": null,
+              "company": "Harbour Scrolls",
+              "limits": "Checks headings and nonempty values only. No correctness or security assessment.",
+              "need": "A transfer review must identify any missing acceptance heading.",
+              "offer": "Offline specification review"
+            },
+            "day": 2,
+            "event": "proposal",
+            "request": "21a7bd1baeb29316f41ba1348403d8eb78e745540e6cb107d981bc524a764c88",
+            "reused": false,
+            "tool": "assess_fit",
+            "trigger": "[\"folio-10\", \"question\", null, \"scope\"]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 3,
+            "event": "approval-request",
+            "terms": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "trigger": "schedule",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 4,
+            "day_number": 4,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "switch/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 4,
+            "event": "pause",
+            "fields": {
+              "value": true
+            },
+            "id": "switch/4",
+            "source": "owner",
+            "trigger": "switch/4",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "switch/5",
+            "version": 1
+          },
+          {
+            "account": "campaign",
+            "agent": "lead",
+            "day": 5,
+            "event": "pause",
+            "fields": {
+              "value": false
+            },
+            "id": "switch/5",
+            "source": "owner",
+            "trigger": "switch/5",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "channel": "owner",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "delivery",
+            "trigger": "price/folio-10/3",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 5,
+            "event": "quote",
+            "fields": {
+              "cents": 23500,
+              "revision": 1
+            },
+            "id": "price/folio-10/3",
+            "source": "owner",
+            "trigger": "price/folio-10/3",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "intent",
+            "trigger": "price/folio-10/3",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "quote",
+            "agent": "lead",
+            "allowed": true,
+            "day": 5,
+            "event": "policy",
+            "intent": "fe60e55fd638b61ee5006dde1ab987825229ae01fdbfb90d8daeffa5b165c9d7",
+            "reason": "current consent, scope, owner rule and dispatch state",
+            "rule": "R06",
+            "tier": "approve",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "dispatch",
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "action": "quote",
+            "agent": "lead",
+            "day": 5,
+            "event": "confirmed",
+            "receipt": {
+              "state": "confirmed"
+            },
+            "trigger": "outbox",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "channel": "mail",
+            "day": 5,
+            "day_number": 5,
+            "event": "route",
+            "to": "conversation",
+            "trigger": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "conversation",
+            "answer": {
+              "choice": "book",
+              "day": null,
+              "evidence": "Agreed, reserve day 7 14:15 UTC for our registrar."
+            },
+            "bytes": 169,
+            "context": {
+              "day": 5,
+              "due": null,
+              "offer": "Offline specification review",
+              "quoted": {
+                "cents": 23500,
+                "revision": 1
+              },
+              "text": "Agreed, reserve day 7 14:15 UTC for our registrar."
+            },
+            "day": 5,
+            "event": "proposal",
+            "request": "9e6dc1571bf45f1e4971b2edd5bba3f7a1d5c6d0369304700418af5881d7e524",
+            "reused": false,
+            "tool": "interpret_reply",
+            "trigger": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 5,
+            "event": "meeting",
+            "fields": {
+              "accepted": true,
+              "actor": "archivist",
+              "budget": 27500,
+              "slot": "Day 7 14:15 UTC"
+            },
+            "id": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "source": "mail",
+            "trigger": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 5,
+            "event": "handoff",
+            "reason": "Missing qualification or current terms",
+            "trigger": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "version": 1
+          },
+          {
+            "account": "folio-10",
+            "agent": "lead",
+            "day": 5,
+            "event": "duplicate",
+            "id": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "trigger": "accept/[\"folio-10\", \"quote\", 1, null]",
+            "version": 1
+          }
+        ]
+      }
+    }
+  ]
+}

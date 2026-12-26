@@ -1,0 +1,23 @@
+.copper{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.copper .panel{margin:0;min-width:0}
+.copper p,.copper summary{font-size:14px;line-height:1.55}
+.copper .line{justify-content:space-between;flex-wrap:wrap;gap:12px}
+.copperRuns,.copperGrid{display:grid;gap:14px}
+.copperRuns{grid-template-columns:repeat(3,1fr)}
+.copperRuns button{display:grid;gap:5px;background:white;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:left;color:inherit}
+.copperRuns button[aria-pressed=true]{background:#172747;color:white;border-color:#172747}
+.copperRuns strong{font-size:28px}
+.copperRuns small{opacity:.8}
+.copperGrid{grid-template-columns:minmax(260px,35%) minmax(0,1fr);align-items:start}
+.copperMenu{max-height:78vh;overflow:auto!important;position:sticky;top:12px}
+.copperMenu button{background:white;display:grid;align-items:center;grid-template-columns:24px 1fr auto;gap:8px;text-align:left;font-size:14px;padding:14px;width:100%;border:0;border-bottom:1px solid var(--line);color:inherit}
+.copperMenu b{color:#00735b;font-size:12px}
+.copper .bad{color:#b52f37}
+.copperMenu button[aria-pressed=true]{background:#eeecff;box-shadow:inset 4px 0 #6454ed}
+.copperDetails{padding:22px;overflow-wrap:anywhere}
+.copperDetails h2,.copperDetails h3{margin:10px 0}
+.copperNote,.copperDetails pre{padding:12px;background:#f1f4fa;border-radius:9px;white-space:pre-wrap}
+.copperRow{display:grid;grid-template-columns:52px 82px 1fr;font-size:13px;line-height:1.5}
+.copperRow,.copperDetails details{padding:9px 0;border-top:1px solid var(--line)}
+.copperDetails summary{cursor:pointer}
+@media(max-width:780px){.copperGrid{grid-template-columns:minmax(0,1fr)}.copperMenu{position:static;max-height:200px}.copperRuns{gap:6px}.copperRuns button{padding:10px;font-size:12px}.copperRuns strong{font-size:19px}.copperDetails{padding:14px}.copperRow{grid-template-columns:1fr 2fr}.copperRow span{grid-column:1/-1}}

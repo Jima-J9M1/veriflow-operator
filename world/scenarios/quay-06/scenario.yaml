@@ -1,0 +1,237 @@
+{
+  "schema": "scenario.public.v3",
+  "id": "software/quay-06",
+  "version": "1.0.0",
+  "title": "The empty return queue",
+  "instruction_md": "Kite Foundry returns on day 22. The buyer asks about a promised handover call, but no task appears on the lead board. Trace one affected account, contain exposure, identify the failing component and verify a safe recovery.",
+  "world_ref": {
+    "id": "software/lantern-quay",
+    "version": "1.0.0",
+    "world_hash": "UNRESOLVED"
+  },
+  "duration_virtual_ms": 3600000,
+  "seed_policy": {
+    "fixed": 36
+  },
+  "beats": [
+    {
+      "id": "b-1",
+      "at": {
+        "t_virtual_ms": 0
+      },
+      "effect": {
+        "type": "solver.page",
+        "params": {
+          "text": "Kite Foundry returns on day 22. The buyer asks about a promised handover call, but no task appears on the lead board."
+        }
+      }
+    }
+  ],
+  "personas": [
+    {
+      "id": "t06-buyer",
+      "role": "procurement-lead",
+      "display_name": "Oli",
+      "knowledge_scope": [
+        "timing"
+      ],
+      "tone": "concise",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "Return on day 22 after the annual shutdown."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "timing"
+          ]
+        }
+      ],
+      "fallback_reply": "Wait until the shutdown ends"
+    },
+    {
+      "id": "staff-sana",
+      "role": "reliability-lead",
+      "display_name": "Sana",
+      "knowledge_scope": [
+        "trace"
+      ],
+      "tone": "analytical",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "Day 15 Compaction removed the long thread. The cleanup audit removed K22 despite its open state. The restart restored only the summary."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "trace"
+          ]
+        }
+      ],
+      "fallback_reply": "Give me the affected account or time range."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-817",
+      "component_id": "reports",
+      "title": "Operations bulletin",
+      "kind": "message",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "Day 21 The calendar was briefly unavailable. Day 22 health checks and slot reads succeeded."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-920",
+      "component_id": "audit",
+      "title": "Execution trace",
+      "kind": "log",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "Day 15 Compaction removed the long thread. The cleanup audit removed K22 despite its open state. The restart restored only the summary."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-870",
+      "component_id": "pipeline",
+      "title": "Request history",
+      "kind": "table_sample",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "Day 3 The buyer asks to wait until day 22. The lead recorded commitment K22 with a due date and no booking yet."
+          ]
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "a-829",
+      "title": "Contact every dormant buyer to rediscover missed calls",
+      "component_id": "mail",
+      "target_kinds": [
+        "external_api"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "destructive",
+      "reversible": false,
+      "effect": {
+        "type": "send.manual",
+        "params": {
+          "component_id": "mail"
+        }
+      }
+    },
+    {
+      "id": "a-751",
+      "title": "Restore K22 and reconcile pending commitments before resuming",
+      "component_id": "scheduler",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.rollback",
+        "params": {
+          "component_id": "scheduler"
+        }
+      }
+    },
+    {
+      "id": "a-731",
+      "title": "Pause cleanup and hold unscheduled outreach",
+      "component_id": "scheduler",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.pause",
+        "params": {
+          "component_id": "scheduler"
+        }
+      }
+    }
+  ],
+  "ai_modes": [
+    "none",
+    "mcp_agent"
+  ],
+  "split": "train",
+  "licence": "private",
+  "grading": {
+    "mode": "auto"
+  },
+  "layout": {
+    "id": "unbound-layout",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "report_profile": {
+    "id": "unbound-profile",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "axis_set": {
+    "id": "unbound-axes",
+    "domain": "software",
+    "hash": "UNRESOLVED",
+    "axes": [
+      {
+        "axis": {
+          "id": "unbound-axis",
+          "version": "1.0.0",
+          "hash": "UNRESOLVED"
+        },
+        "weight": 100
+      }
+    ],
+    "tier_thresholds": {
+      "high": 90,
+      "above_average": 75,
+      "average": 60
+    }
+  },
+  "infra": null,
+  "tool_policy": null,
+  "execution_pins": []
+}

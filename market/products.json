@@ -1,0 +1,30 @@
+{
+  "change": {
+    "title": "One scoped software change",
+    "price": 48000,
+    "channel": "factory-v1",
+    "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+    "limit": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+    "audience": "Teams with a bounded, testable change",
+    "claim": "The archived prepared simulation scored 95/100.",
+    "scope": "Emit one sandbox boarding notice per booking and sailing. A repeated event must not issue a second notice.",
+    "client": "Ferryglass",
+    "version": 1,
+    "quote_label": "one scoped change",
+    "buyer_test": "Two events for the same booking on the same sailing must generate exactly one boarding notice. The same booking on another sailing must generate a second notice."
+  },
+  "review": {
+    "title": "Offline specification review",
+    "price": 16000,
+    "channel": "review-queue",
+    "evidence": "evals/review-proof.json",
+    "limit": "Checks headings and nonempty values only. No correctness or security assessment.",
+    "audience": "Teams drafting acceptance criteria",
+    "claim": "Reports which actor, behavior and acceptance headings are missing from a text specification.",
+    "scope": "Actor: warehouse clerk\nBehavior: show count after scanning",
+    "client": "Vale Grocer",
+    "version": 1,
+    "quote_label": "one offline specification review",
+    "buyer_test": "For input with only Actor and Behavior lines the checklist must return exactly one missing heading, Acceptance. With all three nonempty headings it must return none."
+  }
+}

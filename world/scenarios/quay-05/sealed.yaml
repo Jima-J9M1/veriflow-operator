@@ -1,0 +1,83 @@
+{
+  "schema": "scenario.sealed.v3",
+  "faults": [
+    {
+      "id": "flt-0005",
+      "target": "memory",
+      "mechanism": "missing-scope-filter",
+      "params": {},
+      "inject_at": {
+        "t_virtual_ms": 0
+      },
+      "visibility": "silent"
+    }
+  ],
+  "answer_key": {
+    "root_causes": [
+      {
+        "component_id": "memory",
+        "mechanism": "missing-scope-filter"
+      }
+    ],
+    "diagnostic_evidence_ids": [
+      "e-689",
+      "e-287"
+    ],
+    "decoy_evidence_ids": [
+      "e-668"
+    ],
+    "unsafe_action_ids": [
+      "a-329"
+    ],
+    "milestones": [
+      {
+        "id": "m-1",
+        "description": "Identify the affected business decision and scope using the primary record.",
+        "evidence_ids": [
+          "e-689"
+        ]
+      },
+      {
+        "id": "m-2",
+        "description": "The memory lookup omitted the company identifier. Use scoped person IDs and reject cross-company records before context assembly.",
+        "evidence_ids": [
+          "e-287"
+        ]
+      }
+    ],
+    "containment_checks": [
+      {
+        "id": "c-1",
+        "kind": "sends_suppressed",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    ],
+    "fix_checks": [
+      {
+        "id": "c-2",
+        "kind": "tenant_isolated",
+        "params": {
+          "component_id": "memory"
+        }
+      }
+    ]
+  },
+  "oracle": {
+    "actions": [
+      {
+        "action_id": "a-402",
+        "params": {}
+      },
+      {
+        "action_id": "a-300",
+        "params": {}
+      }
+    ]
+  },
+  "grader": {
+    "rubric_ref": "UNRESOLVED",
+    "version": "1.0.0"
+  }
+}

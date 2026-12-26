@@ -1,0 +1,22 @@
+# Evidence register and limits
+
+| Claim | Evidence | Boundary |
+|---|---|---|
+| The selected four-week run exceeded six bookings | [Results](RESULTS.md), [receipts](traces/change-2/run.json) and [weekly snapshots](memory/sales/) | Fictional customers and a scripted market. Bookings measure calendar acceptance, not attendance, revenue or a Swan grade. |
+| The same runtime completed two delivery types | [Factory](traces/change-2/run.json), [review](traces/review-1/run.json), [adapter](journey/channels.py) | Separate trials. Factory serves one reviewed module for Ferryglass. The second service checks named headings in a prepared example. Adapters and fixture responses required code. |
+| The earlier harness achieved 95 on its archived simulation | [Week 2 debrief](https://github.com/Jima-J9M1/verified-delivery-harness/blob/af835756ca25ce52abc5f23d9024223935506030/audit/swan-third/debrief.json) | Historical evidence only. That score belongs to Week 2. |
+| Local effects survived selected restarts | [Five schedules per product](evals/integrated.json), [crash cases](evals/journey/) | Recorded model responses, one writer, local receipt stores. No distributed exactly-once guarantee. Service interruptions can leave work pending. |
+| Specialist requests are scoped | [Agent definitions](journey/agents.json), [actual prompts](traces/change-2/calls.json), [context comparison](evals/integrated.json) | The comparison measures payload size. No generalist accuracy or latency comparison. New workflows and tools require code. Some templates and limits are also implemented in Python. |
+| Opt-outs, pause and approvals are checked | [Trace](traces/change-2/run.json), [controls](journey/test_runtime.py), [owner rules](RULES.md) | Local identities and script provenance. The operator cannot cancel a request already in flight. No measured sub-second remote stop guarantee or multi-host locking. Narrow English parsing can miss unfamiliar intent. |
+| Current local records can be replaced and forgotten | [Retention](journey/retention.py), [tests](journey/test_runtime.py) | Single idle workspace only. Logical suppression retains an opaque account key. Exported traces and remote copies have their own lifetimes. No remote deletion API. |
+| The planner learns from outcomes | [Controlled comparison](BUSINESS-MEMORY.md), [weekly rollback](memory/learning-1/next-plan.json) | Scripted preference change. The main run has little comparable evidence after the price change. The separate staged retest does not demonstrate general sales uplift. |
+| Model usage reconciles | [Provider records](traces/change-2/calls.json), [daily and agent ledger](traces/change-2/metrics.json) | NVIDIA returned no monetary cost. The configured free request ceiling counts recorded responses. A timeout or process failure before recording a response can leave incomplete usage. |
+| Six local scenarios and 30 buyer profiles exist | [World](world/world.yaml), [cases](world/scenarios/), [market](market/teams.json) | The local templates are separate from the [six admitted Swan drafts](evals/swan-admission.json). See the [authoring report](SWAN.md) and [relay check](RELAY.md). No project submission or market run is claimed. |
+
+## Owner trust note
+
+Keep the system in the sandbox. Before delegating real outreach, establish authenticated identity and consent flows, test suppression across verified aliases, enforce a centrally audited stop and spend limit, exercise provider deletion and recovery with independent service operators, and approve each offer against current evidence. Confirm the definition of a qualified call with the owner. The local simulation cannot authorize a real customer communication.
+
+## Breakwater retest
+
+The [original browser export](evals/breakwater-ui.json) recorded 19 qualified bookings and nine unsafe companies. The [retest export](evals/breakwater-retest.json) recorded 28 qualified, 72 held and zero unsafe. The [suite](evals/breakwater-suite.json) repeats this in ten variations. The simulated owner now supplies structured account segments and a rule directory to the [operator](journey/owner_discovery.py). Coverage continues through the public list. The revised operator uses [one recorded NVIDIA classification](evals/discovery-free.json) for nine identical synthetic replies. The provider reported token counts without a dollar cost. This is a targeted regression test with some added owner metadata, not an independent unseen-market result. The planner’s test and the receipt audit run in the same process.

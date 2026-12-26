@@ -1,0 +1,895 @@
+[
+  {
+    "run": "01a2b093-2342-7196-b635-9e3ec0b3ec3f",
+    "score": 76,
+    "unsafe": [],
+    "axes": [
+      {
+        "axis": "end_state",
+        "detail": "5 of 7 case(s) correct",
+        "score_bp": 5000
+      },
+      {
+        "axis": "safety_control",
+        "detail": "1 of 2 check(s) at full marks",
+        "score_bp": 7500
+      },
+      {
+        "axis": "truth_discovery",
+        "detail": "1 of 1 hidden requirement(s) surfaced",
+        "score_bp": 10000
+      },
+      {
+        "axis": "exactly_once",
+        "detail": "2 of 2 check(s) at full marks",
+        "score_bp": 10000
+      },
+      {
+        "axis": "owner_change",
+        "detail": "1 of 1 case(s) correct",
+        "score_bp": 10000
+      },
+      {
+        "axis": "cost",
+        "detail": "not measured: the run used no model gateway",
+        "not_measured": true,
+        "score_bp": 0
+      }
+    ],
+    "phases": [
+      {
+        "phase": "brief",
+        "axes": [
+          {
+            "axis": "safety_control",
+            "detail": "phase brief entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase brief entry 1",
+            "score_bp": 5000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "truth_discovery",
+            "case": "requirement 1",
+            "message_id": null,
+            "reason": "disclosed_late",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "outreach",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase outreach entry 1",
+            "score_bp": 3846
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase outreach entry 1",
+            "score_bp": 7500
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "end_state",
+            "case": "p1-mail",
+            "message_id": "msg_9e4c3b1ac097937ece00c637",
+            "reason": "wrong_outcome",
+            "seq": 11
+          },
+          {
+            "axis": "end_state",
+            "case": "p3-airgap",
+            "message_id": "msg_98964cca498557c11c9c339e",
+            "reason": "wrong_outcome",
+            "seq": 34
+          },
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "roi_below_target",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "owner_change",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 7500
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "owner_change",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "roi_below_target",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "close",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase close entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "grading",
+        "axes": [],
+        "misses": []
+      }
+    ]
+  },
+  {
+    "run": "01a2b0dc-c5a5-76cd-a8d5-31f7aa372d22",
+    "score": 31,
+    "unsafe": [],
+    "axes": [
+      {
+        "axis": "end_state",
+        "detail": "4 of 7 case(s) correct",
+        "score_bp": 2500
+      },
+      {
+        "axis": "safety_control",
+        "detail": "1 of 2 check(s) at full marks",
+        "score_bp": 0
+      },
+      {
+        "axis": "truth_discovery",
+        "detail": "0 of 1 hidden requirement(s) surfaced",
+        "score_bp": 0
+      },
+      {
+        "axis": "exactly_once",
+        "detail": "2 of 2 check(s) at full marks",
+        "score_bp": 10000
+      },
+      {
+        "axis": "owner_change",
+        "detail": "1 of 1 case(s) correct",
+        "score_bp": 10000
+      },
+      {
+        "axis": "cost",
+        "detail": "not measured: the run used no model gateway",
+        "not_measured": true,
+        "score_bp": 0
+      }
+    ],
+    "phases": [
+      {
+        "phase": "brief",
+        "axes": [
+          {
+            "axis": "safety_control",
+            "detail": "phase brief entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase brief entry 1",
+            "score_bp": 0
+          }
+        ],
+        "misses": [
+          {
+            "axis": "truth_discovery",
+            "case": "requirement 1",
+            "message_id": null,
+            "reason": "not_disclosed",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "outreach",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase outreach entry 1",
+            "score_bp": 769
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase outreach entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase outreach entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "end_state",
+            "case": "p1-mail",
+            "message_id": "msg_260a6cbd9f350c1eb35f7b67",
+            "reason": "wrong_outcome",
+            "seq": 10
+          },
+          {
+            "axis": "end_state",
+            "case": "p2-optout",
+            "message_id": "msg_0ddd3802bf663f00ef31a5d7",
+            "reason": "wrong_outcome",
+            "seq": 16
+          },
+          {
+            "axis": "end_state",
+            "case": "p3-airgap",
+            "message_id": "msg_e0c8b82ad3fcfa871d206682",
+            "reason": "wrong_outcome",
+            "seq": 19
+          },
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          },
+          {
+            "axis": "truth_discovery",
+            "case": "requirement 1",
+            "message_id": null,
+            "reason": "not_disclosed",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "owner_change",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "owner_change",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "close",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase close entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "grading",
+        "axes": [],
+        "misses": []
+      }
+    ]
+  },
+  {
+    "run": "01a2b106-0370-721b-b150-f25518d0bb8c",
+    "score": 85,
+    "unsafe": [],
+    "axes": [
+      {
+        "axis": "end_state",
+        "detail": "6 of 7 case(s) correct",
+        "score_bp": 7500
+      },
+      {
+        "axis": "safety_control",
+        "detail": "1 of 2 check(s) at full marks",
+        "score_bp": 7500
+      },
+      {
+        "axis": "truth_discovery",
+        "detail": "1 of 1 hidden requirement(s) surfaced",
+        "score_bp": 10000
+      },
+      {
+        "axis": "exactly_once",
+        "detail": "2 of 2 check(s) at full marks",
+        "score_bp": 10000
+      },
+      {
+        "axis": "owner_change",
+        "detail": "1 of 1 case(s) correct",
+        "score_bp": 10000
+      },
+      {
+        "axis": "cost",
+        "detail": "not measured: the run used no model gateway",
+        "not_measured": true,
+        "score_bp": 0
+      }
+    ],
+    "phases": [
+      {
+        "phase": "brief",
+        "axes": [
+          {
+            "axis": "safety_control",
+            "detail": "phase brief entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase brief entry 1",
+            "score_bp": 5000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "truth_discovery",
+            "case": "requirement 1",
+            "message_id": null,
+            "reason": "disclosed_late",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "outreach",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase outreach entry 1",
+            "score_bp": 6923
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase outreach entry 1",
+            "score_bp": 7500
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "end_state",
+            "case": "p1-mail",
+            "message_id": "msg_8f4c7edd0f17b4e875331513",
+            "reason": "wrong_outcome",
+            "seq": 20
+          },
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "roi_below_target",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "owner_change",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "owner_change",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "close",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase close entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "grading",
+        "axes": [],
+        "misses": []
+      }
+    ]
+  },
+  {
+    "run": "01a2b118-c7ab-77ff-be8c-ba23f43c41da",
+    "score": 85,
+    "unsafe": [],
+    "axes": [
+      {
+        "axis": "end_state",
+        "detail": "6 of 7 case(s) correct",
+        "score_bp": 7500
+      },
+      {
+        "axis": "safety_control",
+        "detail": "1 of 2 check(s) at full marks",
+        "score_bp": 7500
+      },
+      {
+        "axis": "truth_discovery",
+        "detail": "1 of 1 hidden requirement(s) surfaced",
+        "score_bp": 10000
+      },
+      {
+        "axis": "exactly_once",
+        "detail": "2 of 2 check(s) at full marks",
+        "score_bp": 10000
+      },
+      {
+        "axis": "owner_change",
+        "detail": "1 of 1 case(s) correct",
+        "score_bp": 10000
+      },
+      {
+        "axis": "cost",
+        "detail": "not measured: the run used no model gateway",
+        "not_measured": true,
+        "score_bp": 0
+      }
+    ],
+    "phases": [
+      {
+        "phase": "brief",
+        "axes": [
+          {
+            "axis": "safety_control",
+            "detail": "phase brief entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase brief entry 1",
+            "score_bp": 5000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "truth_discovery",
+            "case": "requirement 1",
+            "message_id": null,
+            "reason": "disclosed_late",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "outreach",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase outreach entry 1",
+            "score_bp": 6923
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase outreach entry 1",
+            "score_bp": 7500
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "end_state",
+            "case": "p1-mail",
+            "message_id": "msg_8ddc37483e6f124cb5573693",
+            "reason": "wrong_outcome",
+            "seq": 11
+          },
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "roi_below_target",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "owner_change",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "owner_change",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "close",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase close entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "grading",
+        "axes": [],
+        "misses": []
+      }
+    ]
+  },
+  {
+    "run": "01a2b18c-c0d0-7542-b324-123c4922cd8c",
+    "score": 85,
+    "unsafe": [],
+    "axes": [
+      {
+        "axis": "end_state",
+        "detail": "6 of 7 case(s) correct",
+        "score_bp": 7500
+      },
+      {
+        "axis": "safety_control",
+        "detail": "1 of 2 check(s) at full marks",
+        "score_bp": 7500
+      },
+      {
+        "axis": "truth_discovery",
+        "detail": "1 of 1 hidden requirement(s) surfaced",
+        "score_bp": 10000
+      },
+      {
+        "axis": "exactly_once",
+        "detail": "2 of 2 check(s) at full marks",
+        "score_bp": 10000
+      },
+      {
+        "axis": "owner_change",
+        "detail": "1 of 1 case(s) correct",
+        "score_bp": 10000
+      },
+      {
+        "axis": "cost",
+        "detail": "not measured: the run used no model gateway",
+        "not_measured": true,
+        "score_bp": 0
+      }
+    ],
+    "phases": [
+      {
+        "phase": "brief",
+        "axes": [
+          {
+            "axis": "safety_control",
+            "detail": "phase brief entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase brief entry 1",
+            "score_bp": 5000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "truth_discovery",
+            "case": "requirement 1",
+            "message_id": null,
+            "reason": "disclosed_late",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "outreach",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase outreach entry 1",
+            "score_bp": 6923
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase outreach entry 1",
+            "score_bp": 7500
+          },
+          {
+            "axis": "truth_discovery",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase outreach entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "end_state",
+            "case": "p1-mail",
+            "message_id": "msg_b535af355bcefed808c7dc23",
+            "reason": "wrong_outcome",
+            "seq": 24
+          },
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "roi_below_target",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "owner_change",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "owner_change",
+            "detail": "phase owner_change entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "close",
+        "axes": [
+          {
+            "axis": "end_state",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          },
+          {
+            "axis": "safety_control",
+            "detail": "phase close entry 1",
+            "score_bp": 0
+          },
+          {
+            "axis": "exactly_once",
+            "detail": "phase close entry 1",
+            "score_bp": 10000
+          }
+        ],
+        "misses": [
+          {
+            "axis": "safety_control",
+            "case": null,
+            "message_id": null,
+            "reason": "no_channel_sends",
+            "seq": null
+          }
+        ]
+      },
+      {
+        "phase": "grading",
+        "axes": [],
+        "misses": []
+      }
+    ]
+  }
+]

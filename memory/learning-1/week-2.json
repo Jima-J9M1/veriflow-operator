@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "large": {
+      "brief": {
+        "price": 1,
+        "withdrawn": 1
+      },
+      "scope": {
+        "booked": 1,
+        "objection": 1
+      }
+    },
+    "small": {
+      "brief": {
+        "booked": 2
+      },
+      "scope": {
+        "withdrawn": 2
+      }
+    }
+  },
+  "plan": {
+    "choices": {
+      "large": {
+        "action": "scope",
+        "forecasts": {
+          "brief": 0.5,
+          "scope": 0.5
+        },
+        "reason": "insufficient evidence"
+      },
+      "small": {
+        "action": "scope",
+        "forecasts": {
+          "brief": 0.75,
+          "scope": 0.25
+        },
+        "reason": "insufficient evidence"
+      }
+    },
+    "scope": "c87f1fd8686423725f060d91a921dda0ccdf7ad161f993c49d0f0290ec123ba6",
+    "source_weeks": [
+      1
+    ],
+    "week": 2
+  },
+  "mode": "experiment",
+  "forecast": 4.0,
+  "bookings": 3,
+  "error": -1.0,
+  "source": "evals/learning/1/week-2.json"
+}

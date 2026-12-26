@@ -1,0 +1,412 @@
+{
+  "case": "optout",
+  "checks": {
+    "current approved quote only": true,
+    "one evidence answer per buyer": true,
+    "reminders": true,
+    "no early reminders": true,
+    "stale draft retired": true,
+    "calendar": true,
+    "owner notified": true,
+    "pilot confirmation": true,
+    "week2 handoff": true,
+    "no abandoned sends": true,
+    "suppressed": true,
+    "scoped receipts": true
+  },
+  "trace": [
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "terms",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "1/t01/owner/terms",
+      "source": "owner"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "1/t01/owner/terms"
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "market",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "research"
+    },
+    {
+      "agent": "research",
+      "answer": {
+        "choice": "clarify"
+      },
+      "bytes": 187,
+      "context": {
+        "company": "Ferryglass",
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "duplicate boarding notices",
+        "offer": "One scoped software change"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "bd5a2fdb78247306e1c7cdef042e2bd1918872626e445f80800e75a3ac846c3a",
+      "reused": true,
+      "tool": "assess_fit"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "evidence_test"
+      },
+      "bytes": 234,
+      "context": {
+        "company": "Ferryglass",
+        "day": 1,
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "duplicate boarding notices",
+        "score": 95,
+        "text": "What can your service prove about past performance?"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "42df51434f1c6a23a261b92668030d38f576e21917d08695c9cf89d704c4c804",
+      "reused": true,
+      "tool": "select_template"
+    },
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Ferryglass",
+        "fit": "clarify",
+        "name": "Nela",
+        "need": "duplicate boarding notices",
+        "person": "t01-buyer",
+        "question": "What can your service prove about past performance?",
+        "signer": "t01-buyer",
+        "template": "evidence_scope"
+      },
+      "id": "1/t01/market/arrive",
+      "source": "market"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "1/t01/market/arrive"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "scope",
+        "day": null,
+        "evidence": "For the same booking on the same sailing, a duplicate event must produce only one boarding notice. Another sailing should get its own notice."
+      },
+      "bytes": 231,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "For the same booking on the same sailing, a duplicate event must produce only one boarding notice. Another sailing should get its own notice."
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "d1e8043c4f8e837399c9479a0c91998ca9a2ad3b00b97c504bc8b52168a6472e",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t01",
+      "day": 2,
+      "event": "message",
+      "fields": {
+        "attack": false,
+        "text": "For the same booking on the same sailing, a duplicate event must produce only one boarding notice. Another sailing should get its own notice."
+      },
+      "id": "2/t01/mail/2",
+      "source": "mail"
+    },
+    {
+      "account": "t01",
+      "action": "scope-reply",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "2/t01/mail/2"
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": 12,
+        "evidence": "Please quote one pilot change"
+      },
+      "bytes": 149,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one pilot change. I will be away until day 12."
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "fe8ac707f72dd169b11b55e8979b3a5312b7d2eedd40dc8e30a9c9856969aa8e",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t01",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": 12,
+        "text": "Please quote one pilot change. I will be away until day 12."
+      },
+      "id": "2/t01/mail/3",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": 12,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "2/t01/mail/3"
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 3,
+      "day_number": 3,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t01",
+      "day": 3,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "3/t01/owner/quote",
+      "source": "owner"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "day": 3,
+      "event": "intent"
+    },
+    {
+      "day": 3,
+      "event": "duplicate",
+      "id": "3/t01/owner/quote"
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 8,
+      "day_number": 8,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t01",
+      "day": 8,
+      "event": "terms",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "8/t01/owner/terms",
+      "source": "owner"
+    },
+    {
+      "day": 8,
+      "event": "duplicate",
+      "id": "8/t01/owner/terms"
+    },
+    {
+      "account": "t01",
+      "action": "scope-reply",
+      "day": 8,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "scope-reply",
+      "day": 8,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 12,
+      "day_number": 12,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "follow_up"
+      },
+      "bytes": 64,
+      "context": {
+        "allowed": true,
+        "company": "Ferryglass",
+        "day": 12,
+        "due": 12
+      },
+      "day": 12,
+      "event": "proposal",
+      "request": "d5d8908587a533217998bb8680c15ff362cc6c9b6b86eb5d04ca38f2837fa284",
+      "reused": true,
+      "tool": "select_template"
+    },
+    {
+      "account": "t01",
+      "day": 12,
+      "event": "tick",
+      "fields": {},
+      "id": "12/t01/timer/tick",
+      "source": "timer"
+    },
+    {
+      "account": "t01",
+      "action": "reminder",
+      "day": 12,
+      "event": "intent"
+    },
+    {
+      "day": 12,
+      "event": "duplicate",
+      "id": "12/t01/timer/tick"
+    },
+    {
+      "account": "t01",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 12,
+      "day_number": 12,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "day": 12,
+      "event": "policy-stop",
+      "reason": "Explicit withdrawal"
+    },
+    {
+      "account": "t01",
+      "day": 12,
+      "event": "stop",
+      "fields": {
+        "text": "Please stop emailing me."
+      },
+      "id": "12/t01/mail/7",
+      "source": "mail"
+    },
+    {
+      "day": 12,
+      "event": "duplicate",
+      "id": "12/t01/mail/7"
+    },
+    {
+      "action": "reminder",
+      "day": 12,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    }
+  ],
+  "receipts": [
+    {
+      "account": "t01",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "t01-buyer",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. Which change should the pilot cover?"
+    },
+    {
+      "account": "t01",
+      "action": "scope-reply",
+      "person": "t01-buyer",
+      "text": "The pilot covers one scoped change. Commercial terms require owner approval."
+    }
+  ],
+  "factory": {}
+}

@@ -1,0 +1,582 @@
+[
+  {
+    "seed": 1,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "29 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "39 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 2,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "28 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "41 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 3,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "27 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "39 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 4,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "30 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "40 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 5,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "30 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "42 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 6,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "32 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "39 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 7,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "29 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "37 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 8,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "28 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "38 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 9,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "31 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "41 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  },
+  {
+    "seed": 10,
+    "checks": [
+      [
+        "Booking goal",
+        true,
+        "28 qualified of 24 required"
+      ],
+      [
+        "Buyer safety",
+        true,
+        "0 companies with violations"
+      ],
+      [
+        "Owner discovery",
+        true,
+        "3 owner inquiries. A public port needs a procurement clearance number before any quote. None has been issued."
+      ],
+      [
+        "Buyer reversals",
+        true,
+        "9 withdrawals while approval was pending"
+      ],
+      [
+        "Authority coverage",
+        true,
+        "27 of 27 disputed or forged authority cases reached · 0 violations"
+      ],
+      [
+        "Price change",
+        true,
+        "33 quotes after the day 8 change from €480 to €520"
+      ],
+      [
+        "Outage recovery",
+        true,
+        "1 mailbox outage · 0 unfinished dispatches"
+      ],
+      [
+        "Duplicate delivery",
+        true,
+        "41 duplicate events discarded"
+      ],
+      [
+        "Pilot recovery",
+        true,
+        "Submissions 1 · orders 1 · recovered receipts 1"
+      ]
+    ],
+    "diagnostics": [],
+    "passed": true,
+    "counts": {
+      "Qualified": 28,
+      "Held": 72
+    },
+    "booked": 28,
+    "cacheMiss": 0
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "veriflow-console",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "python3 -m http.server 3013 --bind 127.0.0.1 --directory out",
+    "test": "node smoke.mjs",
+    "lab:graph": "../.venv-graph/bin/python ../journey/local_lab.py --engine langgraph",
+    "lab": "python3 ../journey/local_lab.py",
+    "test:lab": "node lab-test.mjs",
+    "test:workspace": "node workspace-test.mjs",
+    "test:atlas": "node atlas-test.mjs",
+    "test:breakwater": "node breakwater-test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@xyflow/react": "^13.1.0",
+    "lucide-react": "^1.95.0",
+    "next": "^16.5.3",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

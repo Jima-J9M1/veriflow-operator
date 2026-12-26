@@ -1,0 +1,33 @@
+.workspace .panel{padding:22px}
+.workspace p{margin:9px 0 14px;line-height:1.55}
+.workspace .pagehead h1,.workspace h3{overflow-wrap:anywhere}
+.workspace .setupGrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(290px,1fr);gap:18px}
+.workspace .pair{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.workspace label{display:grid;gap:5px;font-weight:550;margin-top:13px;min-width:0}
+.workspace input,.workspace select,.offerChoice,.workspace .refuse{width:100%;min-width:0;background:white;border:1px solid #cfd6e4;border-radius:8px;padding:10px;font-weight:450}
+.workspace .refuse{width:auto;color:#943c31}
+.offerChoice{justify-content:space-between;text-align:left;font-weight:550}
+.offerChoice[aria-pressed=true]{background:#eeedff;border-color:var(--accent);color:#4636b9}
+.workspace .evidenceBox{padding:16px;border-radius:10px;background:#f0f5fc;margin-top:16px}
+.workspace summary{cursor:pointer;font-weight:550;padding:10px 0}
+.workspace .launchCard{position:sticky;top:78px}
+.launchCard h3{margin-top:20px}
+.launchCard strong{font-size:19px;color:var(--accent)}
+.launchCard .line{margin:13px 0}
+.launchCard .line svg{color:#148370}
+.launchCard button,.workspace .evidenceBox button{margin:10px 0;width:100%;justify-content:center}
+.workspace button:disabled{opacity:.55;cursor:wait}
+.workspace .track{height:7px;border-radius:8px;background:#edecff;margin:16px 0}
+.workspace .track i{display:block;background:var(--accent);height:100%;border-radius:8px}
+.ownerCounts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ownerCounts strong{display:block;font:750 25px var(--display)}
+.workspace .pendingBox{border-left:4px solid var(--accent)}
+.workspace .pendingBox h2{margin-top:8px}
+.workspaceTools,.workspace .flex{flex-wrap:wrap}
+.workspaceTools{margin:18px 0}
+.workspace .tabs{margin:14px 0}
+.workspace .ledger{border-top:1px solid var(--line)}
+.workspace pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5fb;padding:12px}
+.ownerScreen .pagehead button{margin-top:14px}
+@media(max-width:1040px){.workspace .setupGrid{grid-template-columns:100%;gap:0}}
+@media(max-width:650px){.workspace .panel{padding:16px}.workspace .pair{grid-template-columns:100%;gap:7px}.ownerCounts{grid-template-columns:1fr 1fr}.workspace .pagehead h1{font-size:26px}}

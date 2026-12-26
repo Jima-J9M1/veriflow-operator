@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "test",
+    "scope": "Actor: warehouse clerk\nBehavior: show count after scanning"
+  },
+  "result": {
+    "state": "live",
+    "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+    "report": {
+      "missing": [
+        "acceptance"
+      ],
+      "present": [
+        "actor",
+        "behavior"
+      ]
+    },
+    "orders": 1
+  },
+  "replay": {
+    "state": "live",
+    "commit": "9c69f7943d3c2c051b2ac04e7c3b681ad55ff8d3cd69cae9490d3da832ff8059",
+    "report": {
+      "missing": [
+        "acceptance"
+      ],
+      "present": [
+        "actor",
+        "behavior"
+      ]
+    },
+    "orders": 1
+  }
+}

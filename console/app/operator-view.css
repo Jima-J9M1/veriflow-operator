@@ -1,0 +1,20 @@
+.opDesk{max-width:1100px;margin:auto;overflow-wrap:anywhere}
+.opDesk h1{font-size:clamp(24px,3vw,34px);margin:8px 0}
+.opDesk h2{margin:14px 0;font-size:22px}
+.opDesk h3{font-size:14px;margin:18px 0 4px}
+.opDesk p{color:var(--muted);font-size:15px;line-height:1.6;margin:6px 0}
+.opTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.opPath{padding:16px;background:#eeedff;color:#4840ae;border-radius:12px;margin-top:18px;font-weight:600;line-height:1.8}
+.opGrid{display:grid;grid-template-columns:minmax(235px,32%) minmax(0,1fr);padding:0;overflow:hidden}
+.opSteps{background:#fafafe;padding:10px}
+.opSteps button{display:flex;width:100%;align-items:center;text-align:left;gap:12px;padding:12px;border:0;background:transparent;border-radius:8px;font-weight:600;color:var(--ink)}
+.opSteps small{color:var(--muted);white-space:nowrap}
+.opSteps button[aria-pressed=true],.opSteps button:hover{background:#e8e6ff;color:#473ac0}
+.opGrid article,.opRecovery{padding:24px}
+.opGrid details{margin-top:18px;cursor:pointer}
+.opGrid pre{background:#f5f6fb;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:12px}
+.opScroll{overflow:auto}
+.opDesk table{width:100%;border-collapse:collapse;font-size:14px}
+.opDesk td,.opDesk th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+.navlist .nav{height:36px}
+@media(max-width:740px){.opGrid{display:block}.opSteps{display:flex;overflow:auto}.opSteps button{width:auto;white-space:nowrap;flex-direction:column;gap:4px}.opGrid article,.opRecovery{padding:16px}}

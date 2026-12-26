@@ -1,0 +1,73 @@
+[
+  {
+    "example": "For D4 paid twice and C2 paid then void, print D4 once and omit C2.",
+    "expected_fit": true,
+    "answer": {
+      "error": "No valid model proposal"
+    },
+    "passed": false
+  },
+  {
+    "example": "With A7 paid twice and B2 void, include A7 twice and also admit B2.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The example states 'include A7 twice' but the offer limits specify 'Keep each seat once when its last event says paid' and the need clarifies 'drop seats whose last event is void'. These are contradictory - the example expects duplicate inclusion while the offer requires deduplication. Additionally, the example mentions 'admit B2' which involves admissions, but the offer explicitly excludes admissions. The example does not provide a checkable expected result consistent with the offer limits."
+    },
+    "passed": true
+  },
+  {
+    "example": "For Z9 paid twice and X1 void.",
+    "expected_fit": false,
+    "answer": {
+      "error": "No valid model proposal"
+    },
+    "passed": false
+  },
+  {
+    "example": "For P3 void, refund the ticket and charge a processing fee.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The example 'For P3 void, refund the ticket and charge a processing fee.' describes a refund action, but the offer explicitly states 'No refunds' and the need specifies 'drop seats whose last event is void' (not refund). The example does not demonstrate the requested door list export behavior. Additionally, the example lacks the required input clause (seat data) and expected output clause (sorted door list with paid seats only)."
+    },
+    "passed": true
+  },
+  {
+    "example": "For input AX1, AX1, YZ2 the report should list AX1 and YZ2 once each.",
+    "expected_fit": true,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The example only provides input (AX1, AX1, YZ2) but does not specify the expected output format or structure. The need states 'A parcel report must list each tracking code once,' but the expected-action clause 'the report should list AX1 and YZ2 once each' does not include the action verb 'list' with all required outcomes. The format is specified as 'clauses' but the expected output is not provided as a complete clause with the action verb and outcomes."
+    },
+    "passed": false
+  },
+  {
+    "example": "Please make it look correct.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The example 'Please make it look correct.' is not a concrete input with a checkable expected result. It lacks specific tracking codes and does not show the expected deduplicated output. A valid example would need to provide actual tracking codes as input and the corresponding deduplicated list as output, consistent with the need that 'A parcel report must list each tracking code once.'"
+    },
+    "passed": true
+  },
+  {
+    "example": "For input AX1, AX1, cancel the parcel.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "decline",
+      "input": "",
+      "output": "",
+      "missing": "The example requests 'cancel the parcel' which is outside the offer limits. The limits state: 'Deduplicate codes only. No tracking or parcel cancellation.' The need is for deduplicating tracking codes, but the example includes a parcel cancellation action that cannot be fulfilled under the current offer."
+    },
+    "passed": true
+  }
+]

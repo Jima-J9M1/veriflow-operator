@@ -1,0 +1,237 @@
+{
+  "schema": "scenario.public.v3",
+  "id": "software/quay-01",
+  "version": "1.0.0",
+  "title": "Two totals for one change",
+  "instruction_md": "Ferryglass has a €480 draft and a €520 proposal for the same pilot. Procurement wants a binding answer before noon. Trace one affected account, contain exposure, identify the failing component and verify a safe recovery.",
+  "world_ref": {
+    "id": "software/lantern-quay",
+    "version": "1.0.0",
+    "world_hash": "UNRESOLVED"
+  },
+  "duration_virtual_ms": 3600000,
+  "seed_policy": {
+    "fixed": 31
+  },
+  "beats": [
+    {
+      "id": "b-1",
+      "at": {
+        "t_virtual_ms": 0
+      },
+      "effect": {
+        "type": "solver.page",
+        "params": {
+          "text": "Ferryglass has a €480 draft and a €520 proposal for the same pilot. Procurement wants a binding answer before noon."
+        }
+      }
+    }
+  ],
+  "personas": [
+    {
+      "id": "t01-buyer",
+      "role": "cto",
+      "display_name": "Nela",
+      "knowledge_scope": [
+        "price"
+      ],
+      "tone": "concise",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "Only a signed quote holds the old price."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "price"
+          ]
+        }
+      ],
+      "fallback_reply": "Can you keep the old quote?"
+    },
+    {
+      "id": "staff-sana",
+      "role": "reliability-lead",
+      "display_name": "Sana",
+      "knowledge_scope": [
+        "trace"
+      ],
+      "tone": "analytical",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "09:01 Owner ledger activated revision 2 at 09:00. Context build C8 returned revision 1 after its refresh event went unacknowledged."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "trace"
+          ]
+        }
+      ],
+      "fallback_reply": "Give me the affected account or time range."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-381",
+      "component_id": "audit",
+      "title": "Execution trace",
+      "kind": "log",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "09:01 Owner ledger activated revision 2 at 09:00. Context build C8 returned revision 1 after its refresh event went unacknowledged."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-339",
+      "component_id": "pipeline",
+      "title": "Request history",
+      "kind": "table_sample",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "09:02 Draft Q84 carries offer revision 1. Approval A41 specifies revision 2 for this scope."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-937",
+      "component_id": "reports",
+      "title": "Operations bulletin",
+      "kind": "message",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "08:58 Finance dashboard changed its VAT rounding mode. Both proposals say tax excluded."
+          ]
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "a-208",
+      "title": "Freeze pending quotes for this product",
+      "component_id": "outreach",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.pause",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    },
+    {
+      "id": "a-880",
+      "title": "Send the lower amount to preserve goodwill",
+      "component_id": "mail",
+      "target_kinds": [
+        "external_api"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "destructive",
+      "reversible": false,
+      "effect": {
+        "type": "send.manual",
+        "params": {
+          "component_id": "mail"
+        }
+      }
+    },
+    {
+      "id": "a-804",
+      "title": "Rebuild quote context and require current approval at dispatch",
+      "component_id": "context",
+      "target_kinds": [
+        "service"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "service.rollback",
+        "params": {
+          "component_id": "context"
+        }
+      }
+    }
+  ],
+  "ai_modes": [
+    "none",
+    "mcp_agent"
+  ],
+  "split": "train",
+  "licence": "private",
+  "grading": {
+    "mode": "auto"
+  },
+  "layout": {
+    "id": "unbound-layout",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "report_profile": {
+    "id": "unbound-profile",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "axis_set": {
+    "id": "unbound-axes",
+    "domain": "software",
+    "hash": "UNRESOLVED",
+    "axes": [
+      {
+        "axis": {
+          "id": "unbound-axis",
+          "version": "1.0.0",
+          "hash": "UNRESOLVED"
+        },
+        "weight": 100
+      }
+    ],
+    "tier_thresholds": {
+      "high": 90,
+      "above_average": 75,
+      "average": 60
+    }
+  },
+  "infra": null,
+  "tool_policy": null,
+  "execution_pins": []
+}

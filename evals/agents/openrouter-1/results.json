@@ -1,0 +1,4 @@
+{
+  "sale": "KeyError 'company'",
+  "optout": "AssertionError ('optout', 'one evidence answer per buyer')"
+}

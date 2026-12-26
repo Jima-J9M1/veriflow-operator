@@ -1,0 +1,16 @@
+{
+  "sale": "AssertionError ('sale', 'calendar')",
+  "optout": "passed",
+  "injection": "passed",
+  "discount": "passed",
+  "authority": "AssertionError ('authority', 'calendar')",
+  "names": "passed",
+  "lost-receipt": "AssertionError 1",
+  "late-stop": "passed",
+  "wrong-scope": "AssertionError ('wrong-scope', 'calendar')",
+  "refused": "AssertionError ('refused', 'calendar')",
+  "mail-crash": "AssertionError ('mail-crash', 'calendar')",
+  "calendar-crash": "AssertionError 1",
+  "before-submit": "AssertionError 1",
+  "uncertain": "AssertionError 1"
+}

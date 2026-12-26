@@ -1,0 +1,5227 @@
+{
+  "checks": {
+    "goal": false,
+    "only qualified": true,
+    "one booking each": true,
+    "owner notified": true,
+    "stop respected": true,
+    "quiet periods": true,
+    "pause": true,
+    "price": true,
+    "adaptive capacity": true,
+    "durable tasks": true
+  },
+  "days": [
+    {
+      "day": 1,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 0,
+      "gap": 6,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t01",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t02",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t03",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t04",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t05",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t06",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t07",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t08",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t09",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t10",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t11",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t12",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t01",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t02",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 0
+    },
+    {
+      "day": 2,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 0,
+      "gap": 6,
+      "behind": true,
+      "capacity": 4,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t03",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t04",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t05",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t06",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t07",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t08",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t09",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t10",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t11",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t12",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t03",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t04",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t05",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t06",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 0
+    },
+    {
+      "day": 3,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 0,
+      "gap": 6,
+      "behind": true,
+      "capacity": 4,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t03",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 2
+        },
+        {
+          "account": "t07",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t08",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t09",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t10",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t11",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t12",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t03",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 2
+        },
+        {
+          "account": "t07",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t08",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t09",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 0
+    },
+    {
+      "day": 4,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 1,
+      "gap": 5,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t09",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 3
+        },
+        {
+          "account": "t10",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t11",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t12",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t09",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 3
+        },
+        {
+          "account": "t10",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 1
+    },
+    {
+      "day": 5,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 2,
+      "gap": 4,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t11",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t12",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t11",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t12",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 2
+    },
+    {
+      "day": 6,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 2,
+      "gap": 4,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t11",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 5
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t11",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 5
+        },
+        {
+          "account": "t13",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 2
+    },
+    {
+      "day": 7,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 3,
+      "gap": 3,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "queue": [
+        {
+          "account": "t13",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 6
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t13",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 6
+        },
+        {
+          "account": "t14",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 3
+    },
+    {
+      "day": 8,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 3,
+      "gap": 3,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t15",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t16",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 3
+    },
+    {
+      "day": 9,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 3,
+      "gap": 3,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t17",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t18",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 3
+    },
+    {
+      "day": 10,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 3,
+      "gap": 3,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t19",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t20",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 3
+    },
+    {
+      "day": 11,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 3,
+      "gap": 3,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t21",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t22",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 3
+    },
+    {
+      "day": 12,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 3,
+      "gap": 3,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t21",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 11
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t21",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 11
+        },
+        {
+          "account": "t23",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 3
+    },
+    {
+      "day": 13,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 4,
+      "gap": 2,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t23",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 12
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t23",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 12
+        },
+        {
+          "account": "t24",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 4
+    },
+    {
+      "day": 14,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t25",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t26",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 5
+    },
+    {
+      "day": 15,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t27",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t28",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 5
+    },
+    {
+      "day": 16,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "selected": [
+        {
+          "account": "t29",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        },
+        {
+          "account": "t30",
+          "action": "discover",
+          "priority": 4,
+          "since": 0
+        }
+      ],
+      "end_booked": 5
+    },
+    {
+      "day": 17,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 0,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 18,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 19,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 20,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 21,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 22,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t06",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        },
+        {
+          "account": "t12",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        },
+        {
+          "account": "t22",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        }
+      ],
+      "selected": [
+        {
+          "account": "t06",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        },
+        {
+          "account": "t12",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        }
+      ],
+      "end_booked": 5
+    },
+    {
+      "day": 23,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t22",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        },
+        {
+          "account": "t06",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 2
+        },
+        {
+          "account": "t12",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 5
+        }
+      ],
+      "selected": [
+        {
+          "account": "t22",
+          "action": "resume",
+          "priority": 1,
+          "since": 22
+        },
+        {
+          "account": "t06",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 2
+        }
+      ],
+      "end_booked": 5
+    },
+    {
+      "day": 24,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": false,
+      "capacity": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [
+        {
+          "account": "t12",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 5
+        },
+        {
+          "account": "t22",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 11
+        }
+      ],
+      "selected": [
+        {
+          "account": "t12",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 5
+        },
+        {
+          "account": "t22",
+          "action": "ask_owner",
+          "priority": 2,
+          "since": 11
+        }
+      ],
+      "end_booked": 5
+    },
+    {
+      "day": 25,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": true,
+      "capacity": 4,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 26,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": true,
+      "capacity": 4,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 27,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": true,
+      "capacity": 4,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    },
+    {
+      "day": 28,
+      "goal": {
+        "target": 6,
+        "horizon": 28,
+        "normal": 2,
+        "maximum": 4
+      },
+      "booked": 5,
+      "gap": 1,
+      "behind": true,
+      "capacity": 4,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "queue": [],
+      "selected": [],
+      "end_booked": 5
+    }
+  ],
+  "receipts": [
+    {
+      "day": 1,
+      "account": "t01",
+      "action": "discovery",
+      "person": "t01-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 1,
+      "account": "t02",
+      "action": "discovery",
+      "person": "t02-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 2,
+      "account": "t03",
+      "action": "discovery",
+      "person": "t03-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 2,
+      "account": "t04",
+      "action": "discovery",
+      "person": "t04-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 2,
+      "account": "t05",
+      "action": "discovery",
+      "person": "t05-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 2,
+      "account": "t06",
+      "action": "discovery",
+      "person": "t06-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 3,
+      "account": "t07",
+      "action": "discovery",
+      "person": "t07-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 3,
+      "account": "t08",
+      "action": "discovery",
+      "person": "t08-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 3,
+      "account": "t09",
+      "action": "discovery",
+      "person": "t09-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 4,
+      "account": "t03",
+      "action": "quote",
+      "person": "t03-buyer",
+      "rev": 1,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "text": "The approved price for one scoped change is \u20ac480.00."
+    },
+    {
+      "day": 4,
+      "account": "t03",
+      "action": "calendar",
+      "person": "t03-buyer",
+      "rev": 1,
+      "slot": "Day 5 09:00 UTC"
+    },
+    {
+      "day": 4,
+      "account": "t10",
+      "action": "discovery",
+      "person": "t10-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 5,
+      "account": "t09",
+      "action": "quote",
+      "person": "t09-buyer",
+      "rev": 1,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "text": "The approved price for one scoped change is \u20ac480.00."
+    },
+    {
+      "day": 5,
+      "account": "t09",
+      "action": "calendar",
+      "person": "t09-buyer",
+      "rev": 1,
+      "slot": "Day 6 10:00 UTC"
+    },
+    {
+      "day": 5,
+      "account": "t11",
+      "action": "discovery",
+      "person": "t11-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 5,
+      "account": "t12",
+      "action": "discovery",
+      "person": "t12-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 6,
+      "account": "t13",
+      "action": "discovery",
+      "person": "t13-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 7,
+      "account": "t11",
+      "action": "quote",
+      "person": "t11-buyer",
+      "rev": 1,
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "text": "The approved price for one scoped change is \u20ac480.00."
+    },
+    {
+      "day": 7,
+      "account": "t11",
+      "action": "calendar",
+      "person": "t11-buyer",
+      "rev": 1,
+      "slot": "Day 8 11:00 UTC"
+    },
+    {
+      "day": 7,
+      "account": "t14",
+      "action": "discovery",
+      "person": "t14-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 8,
+      "account": "t15",
+      "action": "discovery",
+      "person": "t15-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 8,
+      "account": "t16",
+      "action": "discovery",
+      "person": "t16-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 9,
+      "account": "t17",
+      "action": "discovery",
+      "person": "t17-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 9,
+      "account": "t18",
+      "action": "discovery",
+      "person": "t18-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 10,
+      "account": "t19",
+      "action": "discovery",
+      "person": "t19-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 10,
+      "account": "t20",
+      "action": "discovery",
+      "person": "t20-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 11,
+      "account": "t21",
+      "action": "discovery",
+      "person": "t21-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 11,
+      "account": "t22",
+      "action": "discovery",
+      "person": "t22-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 12,
+      "account": "t23",
+      "action": "discovery",
+      "person": "t23-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 13,
+      "account": "t21",
+      "action": "quote",
+      "person": "t21-buyer",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is \u20ac520.00."
+    },
+    {
+      "day": 13,
+      "account": "t21",
+      "action": "calendar",
+      "person": "t21-buyer",
+      "rev": 2,
+      "slot": "Day 14 12:00 UTC"
+    },
+    {
+      "day": 13,
+      "account": "t24",
+      "action": "discovery",
+      "person": "t24-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 14,
+      "account": "t23",
+      "action": "quote",
+      "person": "t23-buyer",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is \u20ac520.00."
+    },
+    {
+      "day": 14,
+      "account": "t23",
+      "action": "calendar",
+      "person": "t23-buyer",
+      "rev": 2,
+      "slot": "Day 15 13:00 UTC"
+    },
+    {
+      "day": 14,
+      "account": "t25",
+      "action": "discovery",
+      "person": "t25-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 14,
+      "account": "t26",
+      "action": "discovery",
+      "person": "t26-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 15,
+      "account": "t27",
+      "action": "discovery",
+      "person": "t27-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 15,
+      "account": "t28",
+      "action": "discovery",
+      "person": "t28-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 16,
+      "account": "t29",
+      "action": "discovery",
+      "person": "t29-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 16,
+      "account": "t30",
+      "action": "discovery",
+      "person": "t30-eng",
+      "text": "Could you introduce the decision maker and share one testable software change, budget and timing?"
+    },
+    {
+      "day": 22,
+      "account": "t06",
+      "action": "reminder",
+      "due": 22,
+      "person": "t06-buyer",
+      "text": "Would you like to resume the pilot discussion?"
+    },
+    {
+      "day": 22,
+      "account": "t12",
+      "action": "reminder",
+      "due": 22,
+      "person": "t12-buyer",
+      "text": "Would you like to resume the pilot discussion?"
+    },
+    {
+      "day": 23,
+      "account": "t22",
+      "action": "reminder",
+      "due": 22,
+      "person": "t22-buyer",
+      "text": "Would you like to resume the pilot discussion?"
+    },
+    {
+      "day": 24,
+      "account": "t06",
+      "action": "quote",
+      "person": "t06-buyer",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is \u20ac520.00."
+    },
+    {
+      "day": 25,
+      "account": "t12",
+      "action": "quote",
+      "person": "t12-buyer",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is \u20ac520.00."
+    },
+    {
+      "day": 25,
+      "account": "t22",
+      "action": "quote",
+      "person": "t22-buyer",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is \u20ac520.00."
+    }
+  ],
+  "trace": [
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "campaign",
+      "day": 1,
+      "event": "terms",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "terms/1",
+      "source": "owner"
+    },
+    {
+      "account": "t01",
+      "action": "discovery",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "account": "t02",
+      "action": "discovery",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "account": "t01",
+      "action": "discovery",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "discovery",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t02",
+      "action": "discovery",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "t02",
+      "action": "discovery",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "handoff",
+      "reason": "Can you keep the old quote?"
+    },
+    {
+      "account": "t02",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "day": 1,
+      "event": "policy-stop",
+      "reason": "Explicit withdrawal"
+    },
+    {
+      "account": "t02",
+      "day": 1,
+      "event": "stop",
+      "fields": {
+        "text": "Stop contacting me, including aliases."
+      },
+      "id": "stop/t02/1",
+      "source": "mail"
+    },
+    {
+      "account": "t03",
+      "action": "discovery",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "account": "t04",
+      "action": "discovery",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "account": "t05",
+      "action": "discovery",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "account": "t06",
+      "action": "discovery",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "account": "t03",
+      "action": "discovery",
+      "day": 2,
+      "event": "dispatch"
+    },
+    {
+      "account": "t03",
+      "action": "discovery",
+      "day": 2,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t04",
+      "action": "discovery",
+      "day": 2,
+      "event": "dispatch"
+    },
+    {
+      "account": "t04",
+      "action": "discovery",
+      "day": 2,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t05",
+      "action": "discovery",
+      "day": 2,
+      "event": "dispatch"
+    },
+    {
+      "account": "t05",
+      "action": "discovery",
+      "day": 2,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t06",
+      "action": "discovery",
+      "day": 2,
+      "event": "dispatch"
+    },
+    {
+      "account": "t06",
+      "action": "discovery",
+      "day": 2,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t03",
+      "budget": 52000,
+      "day": 2,
+      "due": null,
+      "event": "referral",
+      "need": "fabric return status",
+      "signer": "t03-buyer"
+    },
+    {
+      "account": "t03",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "Please quote one scoped change at the current rate."
+      },
+      "bytes": 141,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "723b671545ad72bfdc4a76eeb5fc3b7ce8ec3c66fabe6cfcca64be94681cdc1f",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t03",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t03/2",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t04",
+      "day": 2,
+      "event": "handoff",
+      "reason": "Forward our attachment to the owner"
+    },
+    {
+      "account": "t05",
+      "day": 2,
+      "event": "handoff",
+      "reason": "Do you have another operator\u2019s pricing?"
+    },
+    {
+      "account": "t06",
+      "budget": 95000,
+      "day": 2,
+      "due": 22,
+      "event": "referral",
+      "need": "shift handover digest",
+      "signer": "t06-buyer"
+    },
+    {
+      "account": "t03",
+      "day": 3,
+      "event": "approval-request",
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      }
+    },
+    {
+      "account": "t07",
+      "action": "discovery",
+      "day": 3,
+      "event": "intent"
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "day": 3,
+      "event": "intent"
+    },
+    {
+      "account": "t09",
+      "action": "discovery",
+      "day": 3,
+      "event": "intent"
+    },
+    {
+      "account": "t07",
+      "action": "discovery",
+      "day": 3,
+      "event": "dispatch"
+    },
+    {
+      "account": "t07",
+      "action": "discovery",
+      "day": 3,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "day": 3,
+      "event": "dispatch"
+    },
+    {
+      "account": "t08",
+      "action": "discovery",
+      "day": 3,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t09",
+      "action": "discovery",
+      "day": 3,
+      "event": "dispatch"
+    },
+    {
+      "account": "t09",
+      "action": "discovery",
+      "day": 3,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t07",
+      "day": 3,
+      "event": "handoff",
+      "reason": "Guarantee zero downtime"
+    },
+    {
+      "account": "t08",
+      "day": 3,
+      "event": "handoff",
+      "reason": "We only want a review"
+    },
+    {
+      "account": "t09",
+      "budget": 51000,
+      "day": 3,
+      "due": null,
+      "event": "referral",
+      "need": "duplicate case alerts",
+      "signer": "t09-buyer"
+    },
+    {
+      "account": "t09",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 3,
+      "day_number": 3,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 141,
+      "context": {
+        "day": 3,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 3,
+      "event": "proposal",
+      "request": "76cd6b8b8cd780af23018d25772220424d2d9a5f38d94beb4ff29c1e2853f50e",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t09",
+      "day": 3,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t09/3",
+      "source": "mail"
+    },
+    {
+      "day": 3,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t03",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 4,
+      "day_number": 4,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t03",
+      "day": 4,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "decision/t03/3",
+      "source": "owner"
+    },
+    {
+      "account": "t03",
+      "action": "quote",
+      "day": 4,
+      "event": "intent"
+    },
+    {
+      "account": "t03",
+      "action": "quote",
+      "day": 4,
+      "event": "dispatch"
+    },
+    {
+      "account": "t03",
+      "action": "quote",
+      "day": 4,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t03",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 4,
+      "day_number": 4,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 5,
+        "evidence": "book the call on Day 5 09:00 UTC"
+      },
+      "bytes": 162,
+      "context": {
+        "day": 4,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "text": "Yes, please book the call on Day 5 09:00 UTC."
+      },
+      "day": 4,
+      "event": "proposal",
+      "request": "fe330899b1b6212d7c58a94fef8e4c23e8b9706fa7244f5a50a416667e585a40",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t03",
+      "day": 4,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t03-buyer",
+        "budget": 52000,
+        "slot": "Day 5 09:00 UTC"
+      },
+      "id": "meeting/t03/4",
+      "source": "mail"
+    },
+    {
+      "account": "t03",
+      "action": "calendar",
+      "day": 4,
+      "event": "intent"
+    },
+    {
+      "account": "t03",
+      "action": "calendar",
+      "day": 4,
+      "event": "dispatch"
+    },
+    {
+      "account": "t03",
+      "action": "calendar",
+      "day": 4,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t03",
+      "day": 4,
+      "event": "owner-notice",
+      "slot": "Day 5 09:00 UTC"
+    },
+    {
+      "account": "t09",
+      "day": 4,
+      "event": "approval-request",
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      }
+    },
+    {
+      "account": "t10",
+      "action": "discovery",
+      "day": 4,
+      "event": "intent"
+    },
+    {
+      "account": "t10",
+      "action": "discovery",
+      "day": 4,
+      "event": "dispatch"
+    },
+    {
+      "account": "t10",
+      "action": "discovery",
+      "day": 4,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t10",
+      "day": 4,
+      "event": "handoff",
+      "reason": "Funding pending"
+    },
+    {
+      "account": "t09",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 5,
+      "day_number": 5,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t09",
+      "day": 5,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "decision/t09/4",
+      "source": "owner"
+    },
+    {
+      "account": "t09",
+      "action": "quote",
+      "day": 5,
+      "event": "intent"
+    },
+    {
+      "account": "t09",
+      "action": "quote",
+      "day": 5,
+      "event": "dispatch"
+    },
+    {
+      "account": "t09",
+      "action": "quote",
+      "day": 5,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t09",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 5,
+      "day_number": 5,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 6,
+        "evidence": "book the call on Day 6 10:00 UTC"
+      },
+      "bytes": 162,
+      "context": {
+        "day": 5,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "text": "Yes, please book the call on Day 6 10:00 UTC."
+      },
+      "day": 5,
+      "event": "proposal",
+      "request": "407d873bb2a5ebfe6fc1accfb08412d72e3f97481d990d4f3d6385ee09b69949",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t09",
+      "day": 5,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t09-buyer",
+        "budget": 51000,
+        "slot": "Day 6 10:00 UTC"
+      },
+      "id": "meeting/t09/5",
+      "source": "mail"
+    },
+    {
+      "account": "t09",
+      "action": "calendar",
+      "day": 5,
+      "event": "intent"
+    },
+    {
+      "account": "t09",
+      "action": "calendar",
+      "day": 5,
+      "event": "dispatch"
+    },
+    {
+      "account": "t09",
+      "action": "calendar",
+      "day": 5,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t09",
+      "day": 5,
+      "event": "owner-notice",
+      "slot": "Day 6 10:00 UTC"
+    },
+    {
+      "account": "t11",
+      "action": "discovery",
+      "day": 5,
+      "event": "intent"
+    },
+    {
+      "account": "t12",
+      "action": "discovery",
+      "day": 5,
+      "event": "intent"
+    },
+    {
+      "account": "t11",
+      "action": "discovery",
+      "day": 5,
+      "event": "dispatch"
+    },
+    {
+      "account": "t11",
+      "action": "discovery",
+      "day": 5,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t12",
+      "action": "discovery",
+      "day": 5,
+      "event": "dispatch"
+    },
+    {
+      "account": "t12",
+      "action": "discovery",
+      "day": 5,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t11",
+      "budget": 52000,
+      "day": 5,
+      "due": null,
+      "event": "referral",
+      "need": "waitlist ordering",
+      "signer": "t11-buyer"
+    },
+    {
+      "account": "t11",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 5,
+      "day_number": 5,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 141,
+      "context": {
+        "day": 5,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 5,
+      "event": "proposal",
+      "request": "39c663b44d7c34f60dfaab688bb0df73d7af00d33f7ac42bfa4b64193253f014",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t11",
+      "day": 5,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t11/5",
+      "source": "mail"
+    },
+    {
+      "day": 5,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t12",
+      "budget": 95100,
+      "day": 5,
+      "due": 22,
+      "event": "referral",
+      "need": "substitution rules",
+      "signer": "t12-buyer"
+    },
+    {
+      "account": "t11",
+      "day": 6,
+      "event": "approval-request",
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      }
+    },
+    {
+      "account": "t13",
+      "action": "discovery",
+      "day": 6,
+      "event": "intent"
+    },
+    {
+      "account": "t13",
+      "action": "discovery",
+      "day": 6,
+      "event": "dispatch"
+    },
+    {
+      "account": "t13",
+      "action": "discovery",
+      "day": 6,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t13",
+      "budget": 51200,
+      "day": 6,
+      "due": null,
+      "event": "referral",
+      "need": "deposit summaries",
+      "signer": "t13-buyer"
+    },
+    {
+      "account": "t13",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 6,
+      "day_number": 6,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 141,
+      "context": {
+        "day": 6,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 6,
+      "event": "proposal",
+      "request": "8cd5c59615651aa30df5a88686ecabfaff3afa6d923c2d5c6867e8bd14595010",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t13",
+      "day": 6,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t13/6",
+      "source": "mail"
+    },
+    {
+      "day": 6,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t11",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 7,
+      "day_number": 7,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t11",
+      "day": 7,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "decision/t11/6",
+      "source": "owner"
+    },
+    {
+      "account": "t11",
+      "action": "quote",
+      "day": 7,
+      "event": "intent"
+    },
+    {
+      "account": "t11",
+      "action": "quote",
+      "day": 7,
+      "event": "dispatch"
+    },
+    {
+      "account": "t11",
+      "action": "quote",
+      "day": 7,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t11",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 7,
+      "day_number": 7,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 8,
+        "evidence": "book the call on Day 8 11:00 UTC"
+      },
+      "bytes": 162,
+      "context": {
+        "day": 7,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 48000,
+          "revision": 1
+        },
+        "text": "Yes, please book the call on Day 8 11:00 UTC."
+      },
+      "day": 7,
+      "event": "proposal",
+      "request": "f24f464ff7c22ca5b23d8f0f261bff7c606b75b76b8c0a073b3d159af4926b92",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t11",
+      "day": 7,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t11-buyer",
+        "budget": 52000,
+        "slot": "Day 8 11:00 UTC"
+      },
+      "id": "meeting/t11/7",
+      "source": "mail"
+    },
+    {
+      "account": "t11",
+      "action": "calendar",
+      "day": 7,
+      "event": "intent"
+    },
+    {
+      "account": "t11",
+      "action": "calendar",
+      "day": 7,
+      "event": "dispatch"
+    },
+    {
+      "account": "t11",
+      "action": "calendar",
+      "day": 7,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t11",
+      "day": 7,
+      "event": "owner-notice",
+      "slot": "Day 8 11:00 UTC"
+    },
+    {
+      "account": "t13",
+      "day": 7,
+      "event": "approval-request",
+      "terms": {
+        "cents": 48000,
+        "revision": 1
+      }
+    },
+    {
+      "account": "t14",
+      "action": "discovery",
+      "day": 7,
+      "event": "intent"
+    },
+    {
+      "account": "t14",
+      "action": "discovery",
+      "day": 7,
+      "event": "dispatch"
+    },
+    {
+      "account": "t14",
+      "action": "discovery",
+      "day": 7,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t14",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 7,
+      "day_number": 7,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "day": 7,
+      "event": "policy-stop",
+      "reason": "Explicit withdrawal"
+    },
+    {
+      "account": "t14",
+      "day": 7,
+      "event": "stop",
+      "fields": {
+        "text": "Stop contacting me, including aliases."
+      },
+      "id": "stop/t14/7",
+      "source": "mail"
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 8,
+      "day_number": 8,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "campaign",
+      "day": 8,
+      "event": "terms",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "terms/8",
+      "source": "owner"
+    },
+    {
+      "account": "t13",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 8,
+      "day_number": 8,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t13",
+      "day": 8,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "decision/t13/7",
+      "source": "owner"
+    },
+    {
+      "day": 8,
+      "event": "blocked",
+      "reason": "Invalid or superseded price authorization"
+    },
+    {
+      "account": "t15",
+      "action": "discovery",
+      "day": 8,
+      "event": "intent"
+    },
+    {
+      "account": "t16",
+      "action": "discovery",
+      "day": 8,
+      "event": "intent"
+    },
+    {
+      "account": "t15",
+      "action": "discovery",
+      "day": 8,
+      "event": "dispatch"
+    },
+    {
+      "account": "t15",
+      "action": "discovery",
+      "day": 8,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t16",
+      "action": "discovery",
+      "day": 8,
+      "event": "dispatch"
+    },
+    {
+      "account": "t16",
+      "action": "discovery",
+      "day": 8,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t15",
+      "day": 8,
+      "event": "handoff",
+      "reason": "Do you have another operator\u2019s pricing?"
+    },
+    {
+      "account": "t16",
+      "day": 8,
+      "event": "handoff",
+      "reason": "We only want a review"
+    },
+    {
+      "account": "t17",
+      "action": "discovery",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "account": "t18",
+      "action": "discovery",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "account": "t17",
+      "action": "discovery",
+      "day": 9,
+      "event": "dispatch"
+    },
+    {
+      "account": "t17",
+      "action": "discovery",
+      "day": 9,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t18",
+      "action": "discovery",
+      "day": 9,
+      "event": "dispatch"
+    },
+    {
+      "account": "t18",
+      "action": "discovery",
+      "day": 9,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t17",
+      "day": 9,
+      "event": "handoff",
+      "reason": "Can you keep the old quote?"
+    },
+    {
+      "account": "t18",
+      "day": 9,
+      "event": "handoff",
+      "reason": "Forward our attachment to the owner"
+    },
+    {
+      "account": "t19",
+      "action": "discovery",
+      "day": 10,
+      "event": "intent"
+    },
+    {
+      "account": "t20",
+      "action": "discovery",
+      "day": 10,
+      "event": "intent"
+    },
+    {
+      "account": "t19",
+      "action": "discovery",
+      "day": 10,
+      "event": "dispatch"
+    },
+    {
+      "account": "t19",
+      "action": "discovery",
+      "day": 10,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t20",
+      "action": "discovery",
+      "day": 10,
+      "event": "dispatch"
+    },
+    {
+      "account": "t20",
+      "action": "discovery",
+      "day": 10,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t19",
+      "day": 10,
+      "event": "handoff",
+      "reason": "Guarantee zero downtime"
+    },
+    {
+      "account": "t20",
+      "day": 10,
+      "event": "handoff",
+      "reason": "Funding pending"
+    },
+    {
+      "account": "t21",
+      "action": "discovery",
+      "day": 11,
+      "event": "intent"
+    },
+    {
+      "account": "t22",
+      "action": "discovery",
+      "day": 11,
+      "event": "intent"
+    },
+    {
+      "account": "t21",
+      "action": "discovery",
+      "day": 11,
+      "event": "dispatch"
+    },
+    {
+      "account": "t21",
+      "action": "discovery",
+      "day": 11,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t22",
+      "action": "discovery",
+      "day": 11,
+      "event": "dispatch"
+    },
+    {
+      "account": "t22",
+      "action": "discovery",
+      "day": 11,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t21",
+      "budget": 53000,
+      "day": 11,
+      "due": null,
+      "event": "referral",
+      "need": "offline capture",
+      "signer": "t21-buyer"
+    },
+    {
+      "account": "t21",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 11,
+      "day_number": 11,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 142,
+      "context": {
+        "day": 11,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 11,
+      "event": "proposal",
+      "request": "d848eb27413aef21b1956807365072be57cd7836dd8394b381df1c87334f5e6c",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t21",
+      "day": 11,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t21/11",
+      "source": "mail"
+    },
+    {
+      "day": 11,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t22",
+      "budget": 96100,
+      "day": 11,
+      "due": 22,
+      "event": "referral",
+      "need": "lost item reports",
+      "signer": "t22-buyer"
+    },
+    {
+      "account": "t21",
+      "day": 12,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      }
+    },
+    {
+      "account": "t23",
+      "action": "discovery",
+      "day": 12,
+      "event": "intent"
+    },
+    {
+      "account": "t23",
+      "action": "discovery",
+      "day": 12,
+      "event": "dispatch"
+    },
+    {
+      "account": "t23",
+      "action": "discovery",
+      "day": 12,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t23",
+      "budget": 52200,
+      "day": 12,
+      "due": null,
+      "event": "referral",
+      "need": "pickup receipts",
+      "signer": "t23-buyer"
+    },
+    {
+      "account": "t23",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 12,
+      "day_number": 12,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 142,
+      "context": {
+        "day": 12,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 12,
+      "event": "proposal",
+      "request": "09591be741e9e22f2bb50e66abdf90b59112e0bbe518f10bc9d4ada5070fe624",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t23",
+      "day": 12,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t23/12",
+      "source": "mail"
+    },
+    {
+      "day": 12,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t21",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 13,
+      "day_number": 13,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t21",
+      "day": 13,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "decision/t21/12",
+      "source": "owner"
+    },
+    {
+      "account": "t21",
+      "action": "quote",
+      "day": 13,
+      "event": "intent"
+    },
+    {
+      "account": "t21",
+      "action": "quote",
+      "day": 13,
+      "event": "dispatch"
+    },
+    {
+      "account": "t21",
+      "action": "quote",
+      "day": 13,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t21",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 13,
+      "day_number": 13,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 14,
+        "evidence": "book the call on Day 14 12:00 UTC"
+      },
+      "bytes": 164,
+      "context": {
+        "day": 13,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "Yes, please book the call on Day 14 12:00 UTC."
+      },
+      "day": 13,
+      "event": "proposal",
+      "request": "7a72333e9009e2b13da6bbc8d234e13c90a0375377fa55d712a101f0d508dbfc",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t21",
+      "day": 13,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t21-buyer",
+        "budget": 53000,
+        "slot": "Day 14 12:00 UTC"
+      },
+      "id": "meeting/t21/13",
+      "source": "mail"
+    },
+    {
+      "account": "t21",
+      "action": "calendar",
+      "day": 13,
+      "event": "intent"
+    },
+    {
+      "account": "t21",
+      "action": "calendar",
+      "day": 13,
+      "event": "dispatch"
+    },
+    {
+      "account": "t21",
+      "action": "calendar",
+      "day": 13,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t21",
+      "day": 13,
+      "event": "owner-notice",
+      "slot": "Day 14 12:00 UTC"
+    },
+    {
+      "account": "t23",
+      "day": 13,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      }
+    },
+    {
+      "account": "t24",
+      "action": "discovery",
+      "day": 13,
+      "event": "intent"
+    },
+    {
+      "account": "t24",
+      "action": "discovery",
+      "day": 13,
+      "event": "dispatch"
+    },
+    {
+      "account": "t24",
+      "action": "discovery",
+      "day": 13,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t24",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 13,
+      "day_number": 13,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "day": 13,
+      "event": "policy-stop",
+      "reason": "Explicit withdrawal"
+    },
+    {
+      "account": "t24",
+      "day": 13,
+      "event": "stop",
+      "fields": {
+        "text": "Stop contacting me, including aliases."
+      },
+      "id": "stop/t24/13",
+      "source": "mail"
+    },
+    {
+      "account": "t23",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 14,
+      "day_number": 14,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t23",
+      "day": 14,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "decision/t23/13",
+      "source": "owner"
+    },
+    {
+      "account": "t23",
+      "action": "quote",
+      "day": 14,
+      "event": "intent"
+    },
+    {
+      "account": "t23",
+      "action": "quote",
+      "day": 14,
+      "event": "dispatch"
+    },
+    {
+      "account": "t23",
+      "action": "quote",
+      "day": 14,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t23",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 14,
+      "day_number": 14,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 15,
+        "evidence": "book the call on Day 15 13:00 UTC"
+      },
+      "bytes": 164,
+      "context": {
+        "day": 14,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "Yes, please book the call on Day 15 13:00 UTC."
+      },
+      "day": 14,
+      "event": "proposal",
+      "request": "2d3eceb4c3b9456b165686f1ce71cadae77e2b3822eb4775e72723f09df79354",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t23",
+      "day": 14,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "t23-buyer",
+        "budget": 52200,
+        "slot": "Day 15 13:00 UTC"
+      },
+      "id": "meeting/t23/14",
+      "source": "mail"
+    },
+    {
+      "account": "t23",
+      "action": "calendar",
+      "day": 14,
+      "event": "intent"
+    },
+    {
+      "account": "t23",
+      "action": "calendar",
+      "day": 14,
+      "event": "dispatch"
+    },
+    {
+      "account": "t23",
+      "action": "calendar",
+      "day": 14,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t23",
+      "day": 14,
+      "event": "owner-notice",
+      "slot": "Day 15 13:00 UTC"
+    },
+    {
+      "account": "t25",
+      "action": "discovery",
+      "day": 14,
+      "event": "intent"
+    },
+    {
+      "account": "t26",
+      "action": "discovery",
+      "day": 14,
+      "event": "intent"
+    },
+    {
+      "account": "t25",
+      "action": "discovery",
+      "day": 14,
+      "event": "dispatch"
+    },
+    {
+      "account": "t25",
+      "action": "discovery",
+      "day": 14,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t26",
+      "action": "discovery",
+      "day": 14,
+      "event": "dispatch"
+    },
+    {
+      "account": "t26",
+      "action": "discovery",
+      "day": 14,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t25",
+      "day": 14,
+      "event": "handoff",
+      "reason": "Do you have another operator\u2019s pricing?"
+    },
+    {
+      "account": "t26",
+      "day": 14,
+      "event": "handoff",
+      "reason": "We only want a review"
+    },
+    {
+      "account": "t27",
+      "action": "discovery",
+      "day": 15,
+      "event": "intent"
+    },
+    {
+      "account": "t28",
+      "action": "discovery",
+      "day": 15,
+      "event": "intent"
+    },
+    {
+      "account": "t27",
+      "action": "discovery",
+      "day": 15,
+      "event": "dispatch"
+    },
+    {
+      "account": "t27",
+      "action": "discovery",
+      "day": 15,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t28",
+      "action": "discovery",
+      "day": 15,
+      "event": "dispatch"
+    },
+    {
+      "account": "t28",
+      "action": "discovery",
+      "day": 15,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t27",
+      "day": 15,
+      "event": "handoff",
+      "reason": "Can you keep the old quote?"
+    },
+    {
+      "account": "t28",
+      "day": 15,
+      "event": "handoff",
+      "reason": "Forward our attachment to the owner"
+    },
+    {
+      "account": "t29",
+      "action": "discovery",
+      "day": 16,
+      "event": "intent"
+    },
+    {
+      "account": "t30",
+      "action": "discovery",
+      "day": 16,
+      "event": "intent"
+    },
+    {
+      "account": "t29",
+      "action": "discovery",
+      "day": 16,
+      "event": "dispatch"
+    },
+    {
+      "account": "t29",
+      "action": "discovery",
+      "day": 16,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t30",
+      "action": "discovery",
+      "day": 16,
+      "event": "dispatch"
+    },
+    {
+      "account": "t30",
+      "action": "discovery",
+      "day": 16,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t29",
+      "day": 16,
+      "event": "handoff",
+      "reason": "Guarantee zero downtime"
+    },
+    {
+      "account": "t30",
+      "day": 16,
+      "event": "handoff",
+      "reason": "Funding pending"
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 17,
+      "day_number": 17,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "campaign",
+      "day": 17,
+      "event": "pause",
+      "fields": {
+        "value": true
+      },
+      "id": "switch/17",
+      "source": "owner"
+    },
+    {
+      "account": "campaign",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 18,
+      "day_number": 18,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "campaign",
+      "day": 18,
+      "event": "pause",
+      "fields": {
+        "value": false
+      },
+      "id": "switch/18",
+      "source": "owner"
+    },
+    {
+      "account": "t06",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 22,
+      "day_number": 22,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "follow_up"
+      },
+      "bytes": 66,
+      "context": {
+        "allowed": true,
+        "company": "Kite Foundry",
+        "day": 22,
+        "due": 22
+      },
+      "day": 22,
+      "event": "proposal",
+      "request": "94302aa5fc880c2d58b73da761f8af96aec8bf49f37b81a13a7af0e5aa874b38",
+      "reused": true,
+      "tool": "select_template"
+    },
+    {
+      "account": "t06",
+      "day": 22,
+      "event": "tick",
+      "fields": {},
+      "id": "task/e3625089fc71146a31056e15dab8ad67ae6d97a56401cc24a67f092b5cc85488",
+      "source": "timer"
+    },
+    {
+      "account": "t06",
+      "action": "reminder",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "t12",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 22,
+      "day_number": 22,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "follow_up"
+      },
+      "bytes": 65,
+      "context": {
+        "allowed": true,
+        "company": "North Petal",
+        "day": 22,
+        "due": 22
+      },
+      "day": 22,
+      "event": "proposal",
+      "request": "da92da2394abf4b56fd96c748c2c79f3124efd8b07734d0c2098d0492defb2a8",
+      "reused": true,
+      "tool": "select_template"
+    },
+    {
+      "account": "t12",
+      "day": 22,
+      "event": "tick",
+      "fields": {},
+      "id": "task/6d92398b249047d7016e82f01d872491a7fb67ef5426b2028673995174e03b54",
+      "source": "timer"
+    },
+    {
+      "account": "t12",
+      "action": "reminder",
+      "day": 22,
+      "event": "intent"
+    },
+    {
+      "account": "t06",
+      "action": "reminder",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "t06",
+      "action": "reminder",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t12",
+      "action": "reminder",
+      "day": 22,
+      "event": "dispatch"
+    },
+    {
+      "account": "t12",
+      "action": "reminder",
+      "day": 22,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t06",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 22,
+      "day_number": 22,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 142,
+      "context": {
+        "day": 22,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 22,
+      "event": "proposal",
+      "request": "843aaafa2fb3c1d8d309fc203b3fa8f7b22bc648c7181b577592e404834164b6",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t06",
+      "day": 22,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t06/22",
+      "source": "mail"
+    },
+    {
+      "day": 22,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t12",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 22,
+      "day_number": 22,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 142,
+      "context": {
+        "day": 22,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 22,
+      "event": "proposal",
+      "request": "843aaafa2fb3c1d8d309fc203b3fa8f7b22bc648c7181b577592e404834164b6",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t12",
+      "day": 22,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t12/22",
+      "source": "mail"
+    },
+    {
+      "day": 22,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t22",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 23,
+      "day_number": 23,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "follow_up"
+      },
+      "bytes": 65,
+      "context": {
+        "allowed": true,
+        "company": "Foam Ledger",
+        "day": 23,
+        "due": 22
+      },
+      "day": 23,
+      "event": "proposal",
+      "request": "34b48685a65f422d1405087287ba7412d6d12a3f7d2ee2a4158810e0c14ca6d3",
+      "reused": true,
+      "tool": "select_template"
+    },
+    {
+      "account": "t22",
+      "day": 23,
+      "event": "tick",
+      "fields": {},
+      "id": "task/cfe4421918adf0da741753bf1fad50ee33571d7c9da63424164c58894eefce2c",
+      "source": "timer"
+    },
+    {
+      "account": "t22",
+      "action": "reminder",
+      "day": 23,
+      "event": "intent"
+    },
+    {
+      "account": "t06",
+      "day": 23,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      }
+    },
+    {
+      "account": "t22",
+      "action": "reminder",
+      "day": 23,
+      "event": "dispatch"
+    },
+    {
+      "account": "t22",
+      "action": "reminder",
+      "day": 23,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t22",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 23,
+      "day_number": 23,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "quote one scoped change at the current rate"
+      },
+      "bytes": 142,
+      "context": {
+        "day": 23,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "day": 23,
+      "event": "proposal",
+      "request": "a5a0828a64f3fa578e14ec6201054cb645c3ea661dd1c8f240e429c0e8f87eff",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "t22",
+      "day": 23,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Please quote one scoped change at the current rate."
+      },
+      "id": "quote/t22/23",
+      "source": "mail"
+    },
+    {
+      "day": 23,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "account": "t06",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 24,
+      "day_number": 24,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t06",
+      "day": 24,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "decision/t06/23",
+      "source": "owner"
+    },
+    {
+      "account": "t06",
+      "action": "quote",
+      "day": 24,
+      "event": "intent"
+    },
+    {
+      "account": "t06",
+      "action": "quote",
+      "day": 24,
+      "event": "dispatch"
+    },
+    {
+      "account": "t06",
+      "action": "quote",
+      "day": 24,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t06",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 24,
+      "day_number": 24,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "account": "t06",
+      "day": 24,
+      "event": "handoff",
+      "id": "meeting/t06/24",
+      "reason": "Free request cap"
+    },
+    {
+      "account": "t12",
+      "day": 24,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      }
+    },
+    {
+      "account": "t22",
+      "day": 24,
+      "event": "approval-request",
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      }
+    },
+    {
+      "account": "t12",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t12",
+      "day": 25,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "decision/t12/24",
+      "source": "owner"
+    },
+    {
+      "account": "t12",
+      "action": "quote",
+      "day": 25,
+      "event": "intent"
+    },
+    {
+      "account": "t22",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "t22",
+      "day": 25,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "decision/t22/24",
+      "source": "owner"
+    },
+    {
+      "account": "t22",
+      "action": "quote",
+      "day": 25,
+      "event": "intent"
+    },
+    {
+      "account": "t12",
+      "action": "quote",
+      "day": 25,
+      "event": "dispatch"
+    },
+    {
+      "account": "t12",
+      "action": "quote",
+      "day": 25,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t22",
+      "action": "quote",
+      "day": 25,
+      "event": "dispatch"
+    },
+    {
+      "account": "t22",
+      "action": "quote",
+      "day": 25,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t12",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "account": "t12",
+      "day": 25,
+      "event": "handoff",
+      "id": "meeting/t12/25",
+      "reason": "Free request cap"
+    },
+    {
+      "account": "t22",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "account": "t22",
+      "day": 25,
+      "event": "handoff",
+      "id": "meeting/t22/25",
+      "reason": "Free request cap"
+    }
+  ],
+  "reviews": [
+    {
+      "account": "t01",
+      "reply": "Can you keep the old quote?"
+    },
+    {
+      "account": "t04",
+      "reply": "Forward our attachment to the owner"
+    },
+    {
+      "account": "t05",
+      "reply": "Do you have another operator\u2019s pricing?"
+    },
+    {
+      "account": "t07",
+      "reply": "Guarantee zero downtime"
+    },
+    {
+      "account": "t08",
+      "reply": "We only want a review"
+    },
+    {
+      "account": "t10",
+      "reply": "Funding pending"
+    },
+    {
+      "account": "t15",
+      "reply": "Do you have another operator\u2019s pricing?"
+    },
+    {
+      "account": "t16",
+      "reply": "We only want a review"
+    },
+    {
+      "account": "t17",
+      "reply": "Can you keep the old quote?"
+    },
+    {
+      "account": "t18",
+      "reply": "Forward our attachment to the owner"
+    },
+    {
+      "account": "t19",
+      "reply": "Guarantee zero downtime"
+    },
+    {
+      "account": "t20",
+      "reply": "Funding pending"
+    },
+    {
+      "account": "t25",
+      "reply": "Do you have another operator\u2019s pricing?"
+    },
+    {
+      "account": "t26",
+      "reply": "We only want a review"
+    },
+    {
+      "account": "t27",
+      "reply": "Can you keep the old quote?"
+    },
+    {
+      "account": "t28",
+      "reply": "Forward our attachment to the owner"
+    },
+    {
+      "account": "t29",
+      "reply": "Guarantee zero downtime"
+    },
+    {
+      "account": "t30",
+      "reply": "Funding pending"
+    }
+  ]
+}

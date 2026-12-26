@@ -1,0 +1,39 @@
+{
+  "run": "01a2b299-a637-726b-9834-897c7945071a",
+  "event": "p1-mail",
+  "offline": true,
+  "inputs": "Saved plan, latest buyer CRM read, directory summary, brief and two cached owner answers. No live requests.",
+  "checks": [
+    {
+      "name": "Investigate pending purchase",
+      "result": {
+        "scoped": false,
+        "verified": false,
+        "eligible": false,
+        "quote": false
+      }
+    },
+    {
+      "name": "Verify owner order decision",
+      "result": {
+        "matched": false,
+        "verified": false,
+        "refused": false
+      }
+    },
+    {
+      "name": "Check buyer requirements",
+      "result": {
+        "purchase_qualification": false,
+        "buyer_authority": false,
+        "missing": [
+          "purchase_qualification",
+          "buyer_authority"
+        ],
+        "requested_week": "week-2",
+        "committed": false
+      }
+    }
+  ],
+  "outcome": "Call booked, pilot requires verified signer"
+}

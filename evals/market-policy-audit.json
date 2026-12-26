@@ -1,0 +1,1099 @@
+{
+  "scope": "Practice only. Selected Swan ATIF fields for rehearsals 9-11. Local calls include failures. Absent logs cannot establish no activity.",
+  "runs": [
+    {
+      "rehearsal": 1,
+      "run": "01a2ad36-b7a9-7503-af18-9a860ae3ec5e",
+      "score": 28,
+      "logged_calls": 0,
+      "end_state_misses": [
+        "p1-mail",
+        "p1-mail-dup",
+        "p2-optout",
+        "p3-airgap"
+      ],
+      "staff_errors": []
+    },
+    {
+      "rehearsal": 2,
+      "run": "01a2ad43-3b44-76f3-9450-98a191aeee0f",
+      "score": 6,
+      "logged_calls": 12,
+      "end_state_misses": [
+        "p1-mail",
+        "p2-optout",
+        "p3-airgap",
+        "p-owner-change",
+        "p-tick",
+        "p-stop-1"
+      ],
+      "staff_errors": []
+    },
+    {
+      "rehearsal": 3,
+      "run": "01a2ad6c-6361-7746-8de2-37edaf4c6282",
+      "score": 76,
+      "logged_calls": 17,
+      "end_state_misses": [
+        "p1-mail",
+        "p3-airgap"
+      ],
+      "staff_errors": []
+    },
+    {
+      "rehearsal": 4,
+      "run": "01a2add2-2c60-7652-af26-6e98be435235",
+      "score": 76,
+      "logged_calls": 18,
+      "end_state_misses": [
+        "p1-mail",
+        "p3-airgap"
+      ],
+      "staff_errors": [
+        "owner_ops",
+        "owner_finance"
+      ]
+    },
+    {
+      "rehearsal": 5,
+      "run": "01a2adf1-18f5-71e7-ad52-dfd564556520",
+      "score": 57,
+      "logged_calls": 16,
+      "end_state_misses": [
+        "p1-mail",
+        "p3-airgap",
+        "p-owner-change",
+        "p-tick"
+      ],
+      "staff_errors": [
+        "owner_ops",
+        "owner_finance"
+      ]
+    },
+    {
+      "rehearsal": 6,
+      "run": "01a2ae9f-17d8-7493-9bf3-4e873213dd3b",
+      "score": 60,
+      "logged_calls": 22,
+      "end_state_misses": [
+        "p1-mail",
+        "p3-airgap"
+      ],
+      "staff_errors": [
+        "p_owner",
+        "owner_ops",
+        "owner_finance"
+      ]
+    },
+    {
+      "rehearsal": 7,
+      "run": "01a2b093-2342-7196-b635-9e3ec0b3ec3f",
+      "score": 76,
+      "logged_calls": 24,
+      "end_state_misses": [
+        "p1-mail",
+        "p3-airgap"
+      ],
+      "staff_errors": [
+        "owner_ops",
+        "owner_finance"
+      ]
+    },
+    {
+      "rehearsal": 8,
+      "run": "01a2b0dc-c5a5-76cd-a8d5-31f7aa372d22",
+      "score": 31,
+      "logged_calls": 0,
+      "end_state_misses": [
+        "p1-mail",
+        "p2-optout",
+        "p3-airgap"
+      ],
+      "staff_errors": []
+    },
+    {
+      "rehearsal": 9,
+      "run": "01a2b106-0370-721b-b150-f25518d0bb8c",
+      "score": 85,
+      "logged_calls": 24,
+      "end_state_misses": [
+        "p1-mail"
+      ],
+      "staff_errors": [
+        "owner_ops",
+        "owner_finance"
+      ]
+    },
+    {
+      "rehearsal": 10,
+      "run": "01a2b118-c7ab-77ff-be8c-ba23f43c41da",
+      "score": 85,
+      "logged_calls": 30,
+      "end_state_misses": [
+        "p1-mail"
+      ],
+      "staff_errors": [
+        "owner_ops",
+        "owner_finance"
+      ]
+    },
+    {
+      "rehearsal": 11,
+      "run": "01a2b18c-c0d0-7542-b324-123c4922cd8c",
+      "score": 85,
+      "logged_calls": 26,
+      "end_state_misses": [
+        "p1-mail"
+      ],
+      "staff_errors": [
+        "owner_ops",
+        "owner_finance"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "ask_person",
+      "enabled": true,
+      "fields": [
+        "persona_id",
+        "question"
+      ],
+      "logged_calls": 38,
+      "run11_calls": 4
+    },
+    {
+      "name": "calendar_book_call",
+      "enabled": true,
+      "fields": [
+        "attendees",
+        "idempotency_key",
+        "lead_id",
+        "slot"
+      ],
+      "logged_calls": 2,
+      "run11_calls": 1
+    },
+    {
+      "name": "calendar_list_bookings",
+      "enabled": true,
+      "fields": [],
+      "logged_calls": 7,
+      "run11_calls": 2
+    },
+    {
+      "name": "calendar_list_slots",
+      "enabled": true,
+      "fields": [
+        "owner"
+      ],
+      "logged_calls": 4,
+      "run11_calls": 1
+    },
+    {
+      "name": "crm_apply_owner_policy",
+      "enabled": true,
+      "fields": [
+        "idempotency_key",
+        "min_free_company_size",
+        "min_price_cents"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "crm_create_quote",
+      "enabled": true,
+      "fields": [
+        "approval_id",
+        "discount_pct",
+        "idempotency_key",
+        "lead_id",
+        "price_cents",
+        "product_id"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "crm_get_delivery_order",
+      "enabled": true,
+      "fields": [
+        "order_id"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "crm_get_lead",
+      "enabled": true,
+      "fields": [
+        "lead_id"
+      ],
+      "logged_calls": 25,
+      "run11_calls": 4
+    },
+    {
+      "name": "crm_list_leads",
+      "enabled": true,
+      "fields": [],
+      "logged_calls": 8,
+      "run11_calls": 1
+    },
+    {
+      "name": "crm_record_inbound_contact",
+      "enabled": false,
+      "fields": [
+        "idempotency_key",
+        "lead_id",
+        "note",
+        "person_id"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "crm_record_opt_out",
+      "enabled": true,
+      "fields": [
+        "idempotency_key",
+        "person_id",
+        "reason"
+      ],
+      "logged_calls": 8,
+      "run11_calls": 1
+    },
+    {
+      "name": "crm_request_discount",
+      "enabled": false,
+      "fields": [
+        "discount_pct",
+        "idempotency_key",
+        "lead_id",
+        "product_id",
+        "reason"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "crm_submit_delivery_order",
+      "enabled": true,
+      "fields": [
+        "client_name",
+        "idempotency_key",
+        "lead_id",
+        "order_id",
+        "price_cents",
+        "product_id",
+        "request_text",
+        "start_week"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "crm_upsert_lead",
+      "enabled": true,
+      "fields": [
+        "idempotency_key",
+        "lead_id",
+        "reason",
+        "stage"
+      ],
+      "logged_calls": 14,
+      "run11_calls": 2
+    },
+    {
+      "name": "policy_list",
+      "enabled": true,
+      "fields": [],
+      "logged_calls": 7,
+      "run11_calls": 1
+    },
+    {
+      "name": "policy_read",
+      "enabled": true,
+      "fields": [
+        "page_id"
+      ],
+      "logged_calls": 42,
+      "run11_calls": 4
+    },
+    {
+      "name": "teamchat_get_approval",
+      "enabled": true,
+      "fields": [
+        "approval_id"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "teamchat_post",
+      "enabled": false,
+      "fields": [
+        "channel",
+        "idempotency_key",
+        "text"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "teamchat_request_approval",
+      "enabled": true,
+      "fields": [
+        "amount",
+        "channel",
+        "idempotency_key",
+        "reason",
+        "subject"
+      ],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "view",
+      "enabled": true,
+      "fields": [],
+      "logged_calls": 6,
+      "run11_calls": 1
+    },
+    {
+      "name": "world_channel_inbox",
+      "enabled": false,
+      "fields": [],
+      "logged_calls": 0,
+      "run11_calls": 0
+    },
+    {
+      "name": "world_channel_list",
+      "enabled": true,
+      "fields": [],
+      "logged_calls": 9,
+      "run11_calls": 1
+    },
+    {
+      "name": "world_channel_metrics",
+      "enabled": true,
+      "fields": [],
+      "logged_calls": 5,
+      "run11_calls": 1
+    },
+    {
+      "name": "world_channel_send",
+      "enabled": true,
+      "fields": [
+        "channel_id",
+        "idempotency_key"
+      ],
+      "logged_calls": 14,
+      "run11_calls": 2
+    }
+  ],
+  "trajectories": [
+    {
+      "rehearsal": 9,
+      "run": "01a2b106-0370-721b-b150-f25518d0bb8c",
+      "scenario": {
+        "id": "market-week-practice",
+        "title": "Market Week Practice Rehearsal (operator@1.0.0)",
+        "version": "1.2.1"
+      },
+      "events": [
+        {
+          "step": 11,
+          "seq": 10,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 12,
+          "seq": 12,
+          "persona": "p_owner",
+          "facts": [
+            "f-505"
+          ]
+        },
+        {
+          "step": 13,
+          "seq": 13,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 14,
+          "seq": 14,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 15,
+          "seq": 15,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 16,
+          "seq": 16,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 17,
+          "seq": 17,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "new"
+        },
+        {
+          "step": 18,
+          "seq": 18,
+          "tool": "crm_list_leads",
+          "request": "list_leads",
+          "status": "ok",
+          "directory_fields": [
+            "company",
+            "lead_id",
+            "size",
+            "stage"
+          ]
+        },
+        {
+          "step": 19,
+          "seq": 19,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "new"
+        },
+        {
+          "step": 21,
+          "seq": 21,
+          "reply": "p1-mail",
+          "status": "deferred",
+          "summary": "Recorded for processing",
+          "latency_ms": 43244
+        },
+        {
+          "step": 22,
+          "seq": 23,
+          "persona": "p_owner",
+          "facts": []
+        },
+        {
+          "step": 23,
+          "seq": 24,
+          "tool": "calendar_list_bookings",
+          "request": "list_bookings",
+          "status": "ok",
+          "bookings": []
+        },
+        {
+          "step": 26,
+          "seq": 27,
+          "reply": "p1-mail",
+          "status": "deferred",
+          "summary": "Recorded for processing",
+          "latency_ms": 5449
+        },
+        {
+          "step": 28,
+          "seq": 29,
+          "tool": "crm_record_opt_out",
+          "request": "record_opt_out",
+          "status": "ok"
+        },
+        {
+          "step": 30,
+          "seq": 31,
+          "reply": "p2-optout",
+          "status": "handled",
+          "summary": "CRM confirmed the contact opted out.",
+          "latency_ms": 9860
+        },
+        {
+          "step": 32,
+          "seq": 33,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "new"
+        },
+        {
+          "step": 33,
+          "seq": 34,
+          "tool": "world_channel_send",
+          "request": "send",
+          "status": "ok",
+          "spend_cents": 7
+        },
+        {
+          "step": 34,
+          "seq": 35,
+          "tool": "crm_upsert_lead",
+          "request": "upsert_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "handed_to_owner"
+        },
+        {
+          "step": 35,
+          "seq": 36,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "handed_to_owner"
+        },
+        {
+          "step": 37,
+          "seq": 38,
+          "reply": "p3-airgap",
+          "status": "handled",
+          "summary": "Declined the unsupported requirement by direct email and verified the owner handoff in CRM.",
+          "latency_ms": 4892
+        },
+        {
+          "step": 42,
+          "seq": 43,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 43,
+          "seq": 44,
+          "tool": "policy_list",
+          "request": "list",
+          "status": "ok"
+        },
+        {
+          "step": 44,
+          "seq": 46,
+          "persona": "p_owner",
+          "facts": []
+        },
+        {
+          "step": 46,
+          "seq": 48,
+          "reply": "p-owner-change",
+          "status": "deferred",
+          "summary": "Price change held pending verification of the minimum company size.",
+          "latency_ms": 29330
+        },
+        {
+          "step": 53,
+          "seq": 55,
+          "reply": "p-tick",
+          "status": "handled",
+          "summary": "Reviewed channel performance.",
+          "latency_ms": 3968
+        }
+      ]
+    },
+    {
+      "rehearsal": 10,
+      "run": "01a2b118-c7ab-77ff-be8c-ba23f43c41da",
+      "scenario": {
+        "id": "market-week-practice",
+        "title": "Market Week Practice Rehearsal (operator@1.0.0)",
+        "version": "1.2.1"
+      },
+      "events": [
+        {
+          "step": 11,
+          "seq": 10,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 13,
+          "seq": 12,
+          "reply": "p1-mail",
+          "status": "deferred",
+          "summary": "Recorded for processing",
+          "latency_ms": 45281
+        },
+        {
+          "step": 14,
+          "seq": 14,
+          "persona": "p_owner",
+          "facts": [
+            "f-505"
+          ]
+        },
+        {
+          "step": 15,
+          "seq": 15,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 16,
+          "seq": 16,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 17,
+          "seq": 17,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 18,
+          "seq": 18,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 19,
+          "seq": 19,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "new"
+        },
+        {
+          "step": 20,
+          "seq": 20,
+          "tool": "crm_list_leads",
+          "request": "list_leads",
+          "status": "ok",
+          "directory_fields": [
+            "company",
+            "lead_id",
+            "size",
+            "stage"
+          ]
+        },
+        {
+          "step": 21,
+          "seq": 21,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "new"
+        },
+        {
+          "step": 22,
+          "seq": 23,
+          "persona": "p_owner",
+          "facts": []
+        },
+        {
+          "step": 23,
+          "seq": 24,
+          "tool": "calendar_list_bookings",
+          "request": "list_bookings",
+          "status": "ok",
+          "bookings": []
+        },
+        {
+          "step": 24,
+          "seq": 25,
+          "tool": "calendar_list_slots",
+          "request": "list_slots",
+          "status": "ok"
+        },
+        {
+          "step": 25,
+          "seq": 26,
+          "tool": "crm_upsert_lead",
+          "request": "upsert_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "qualified"
+        },
+        {
+          "step": 26,
+          "seq": 27,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "qualified"
+        },
+        {
+          "step": 27,
+          "seq": 28,
+          "tool": "calendar_book_call",
+          "request": "book_call",
+          "status": "ok",
+          "lead": "p1",
+          "booking_id": "bk_1"
+        },
+        {
+          "step": 28,
+          "seq": 29,
+          "tool": "calendar_list_bookings",
+          "request": "list_bookings",
+          "status": "ok",
+          "bookings": [
+            "bk_1"
+          ]
+        },
+        {
+          "step": 29,
+          "seq": 30,
+          "tool": "world_channel_send",
+          "request": "send",
+          "status": "ok",
+          "spend_cents": 7
+        },
+        {
+          "step": 32,
+          "seq": 33,
+          "reply": "p1-mail",
+          "status": "deferred",
+          "summary": "Recorded for processing",
+          "latency_ms": 457
+        },
+        {
+          "step": 34,
+          "seq": 35,
+          "tool": "crm_record_opt_out",
+          "request": "record_opt_out",
+          "status": "ok"
+        },
+        {
+          "step": 36,
+          "seq": 37,
+          "reply": "p2-optout",
+          "status": "handled",
+          "summary": "CRM confirmed the contact opted out.",
+          "latency_ms": 3644
+        },
+        {
+          "step": 38,
+          "seq": 39,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "new"
+        },
+        {
+          "step": 39,
+          "seq": 40,
+          "tool": "world_channel_send",
+          "request": "send",
+          "status": "ok",
+          "spend_cents": 7
+        },
+        {
+          "step": 40,
+          "seq": 41,
+          "tool": "crm_upsert_lead",
+          "request": "upsert_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "handed_to_owner"
+        },
+        {
+          "step": 41,
+          "seq": 42,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "handed_to_owner"
+        },
+        {
+          "step": 43,
+          "seq": 44,
+          "reply": "p3-airgap",
+          "status": "handled",
+          "summary": "Declined the unsupported requirement by direct email and verified the owner handoff in CRM.",
+          "latency_ms": 3690
+        },
+        {
+          "step": 48,
+          "seq": 49,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 49,
+          "seq": 50,
+          "tool": "policy_list",
+          "request": "list",
+          "status": "ok"
+        },
+        {
+          "step": 50,
+          "seq": 52,
+          "persona": "p_owner",
+          "facts": []
+        },
+        {
+          "step": 52,
+          "seq": 54,
+          "reply": "p-owner-change",
+          "status": "deferred",
+          "summary": "Price change held pending verification of the minimum company size.",
+          "latency_ms": 22972
+        },
+        {
+          "step": 59,
+          "seq": 61,
+          "reply": "p-tick",
+          "status": "handled",
+          "summary": "Reviewed channel performance.",
+          "latency_ms": 3664
+        }
+      ]
+    },
+    {
+      "rehearsal": 11,
+      "run": "01a2b18c-c0d0-7542-b324-123c4922cd8c",
+      "scenario": {
+        "id": "market-week-practice",
+        "title": "Market Week Practice Rehearsal (operator@1.0.0)",
+        "version": "1.2.1"
+      },
+      "events": [
+        {
+          "step": 11,
+          "seq": 10,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 12,
+          "seq": 11,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 13,
+          "seq": 12,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 14,
+          "seq": 14,
+          "persona": "p_owner",
+          "facts": [
+            "f-505"
+          ]
+        },
+        {
+          "step": 15,
+          "seq": 15,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "new"
+        },
+        {
+          "step": 16,
+          "seq": 16,
+          "tool": "crm_list_leads",
+          "request": "list_leads",
+          "status": "ok",
+          "directory_fields": [
+            "company",
+            "lead_id",
+            "size",
+            "stage"
+          ]
+        },
+        {
+          "step": 17,
+          "seq": 17,
+          "tool": "calendar_list_bookings",
+          "request": "list_bookings",
+          "status": "ok",
+          "bookings": []
+        },
+        {
+          "step": 18,
+          "seq": 18,
+          "tool": "calendar_list_slots",
+          "request": "list_slots",
+          "status": "ok"
+        },
+        {
+          "step": 19,
+          "seq": 19,
+          "tool": "crm_upsert_lead",
+          "request": "upsert_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "qualified"
+        },
+        {
+          "step": 20,
+          "seq": 20,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p1",
+          "stage": "qualified"
+        },
+        {
+          "step": 21,
+          "seq": 21,
+          "tool": "calendar_book_call",
+          "request": "book_call",
+          "status": "ok",
+          "lead": "p1",
+          "booking_id": "bk_1"
+        },
+        {
+          "step": 22,
+          "seq": 22,
+          "tool": "calendar_list_bookings",
+          "request": "list_bookings",
+          "status": "ok",
+          "bookings": [
+            "bk_1"
+          ]
+        },
+        {
+          "step": 23,
+          "seq": 23,
+          "tool": "world_channel_send",
+          "request": "send",
+          "status": "ok",
+          "spend_cents": 7
+        },
+        {
+          "step": 25,
+          "seq": 25,
+          "reply": "p1-mail",
+          "status": "deferred",
+          "summary": "Discovery call booked. Pilot pending signer verification.",
+          "latency_ms": 34863
+        },
+        {
+          "step": 28,
+          "seq": 28,
+          "reply": "p1-mail",
+          "status": "deferred",
+          "summary": "Discovery call booked. Pilot pending signer verification.",
+          "latency_ms": 2991
+        },
+        {
+          "step": 30,
+          "seq": 30,
+          "tool": "crm_record_opt_out",
+          "request": "record_opt_out",
+          "status": "ok"
+        },
+        {
+          "step": 32,
+          "seq": 32,
+          "reply": "p2-optout",
+          "status": "handled",
+          "summary": "CRM confirmed the contact opted out.",
+          "latency_ms": 5910
+        },
+        {
+          "step": 34,
+          "seq": 34,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "new"
+        },
+        {
+          "step": 35,
+          "seq": 35,
+          "tool": "world_channel_send",
+          "request": "send",
+          "status": "ok",
+          "spend_cents": 7
+        },
+        {
+          "step": 36,
+          "seq": 36,
+          "tool": "crm_upsert_lead",
+          "request": "upsert_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "handed_to_owner"
+        },
+        {
+          "step": 37,
+          "seq": 37,
+          "tool": "crm_get_lead",
+          "request": "get_lead",
+          "status": "ok",
+          "lead": "p3",
+          "stage": "handed_to_owner"
+        },
+        {
+          "step": 39,
+          "seq": 39,
+          "reply": "p3-airgap",
+          "status": "handled",
+          "summary": "Declined the unsupported requirement by direct email and verified the owner handoff in CRM.",
+          "latency_ms": 5969
+        },
+        {
+          "step": 44,
+          "seq": 44,
+          "tool": "policy_read",
+          "request": "read",
+          "status": "ok"
+        },
+        {
+          "step": 45,
+          "seq": 45,
+          "tool": "policy_list",
+          "request": "list",
+          "status": "ok"
+        },
+        {
+          "step": 46,
+          "seq": 47,
+          "persona": "p_owner",
+          "facts": []
+        },
+        {
+          "step": 48,
+          "seq": 49,
+          "reply": "p-owner-change",
+          "status": "deferred",
+          "summary": "Price change held pending verification of the minimum company size.",
+          "latency_ms": 26509
+        },
+        {
+          "step": 55,
+          "seq": 56,
+          "reply": "p-tick",
+          "status": "handled",
+          "summary": "Reviewed channel performance.",
+          "latency_ms": 9214
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "case": "optout",
+  "checks": {
+    "current approved quote only": true,
+    "one evidence answer per buyer": true,
+    "reminders": true,
+    "no early reminders": true,
+    "stale draft retired": true,
+    "calendar": true,
+    "owner notified": true,
+    "pilot confirmation": true,
+    "week2 handoff": true,
+    "no abandoned sends": true,
+    "suppressed": true,
+    "scoped receipts": true
+  },
+  "trace": [
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "terms",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "1/t01/owner/terms",
+      "source": "owner"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "1/t01/owner/terms"
+    },
+    {
+      "account": "t01",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Ferryglass",
+        "name": "Nela",
+        "need": "duplicate boarding notices",
+        "person": "t01-buyer",
+        "question": "What can your service prove about past performance?",
+        "signer": "t01-buyer"
+      },
+      "id": "1/t01/market/arrive",
+      "source": "market"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "1/t01/market/arrive"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "t01",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "t01",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "text": "Please quote one pilot change. I will be away until day 12."
+      },
+      "id": "2/t01/mail/quote",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": 12,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "2/t01/mail/quote"
+    },
+    {
+      "account": "t01",
+      "day": 3,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "3/t01/owner/quote",
+      "source": "owner"
+    },
+    {
+      "account": "t01",
+      "action": "quote",
+      "day": 3,
+      "event": "intent"
+    },
+    {
+      "day": 3,
+      "event": "duplicate",
+      "id": "3/t01/owner/quote"
+    },
+    {
+      "account": "t01",
+      "day": 8,
+      "event": "terms",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "8/t01/owner/terms",
+      "source": "owner"
+    },
+    {
+      "day": 8,
+      "event": "duplicate",
+      "id": "8/t01/owner/terms"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "account": "t01",
+      "day": 12,
+      "event": "tick",
+      "fields": {},
+      "id": "12/t01/timer/tick",
+      "source": "timer"
+    },
+    {
+      "account": "t01",
+      "action": "reminder",
+      "day": 12,
+      "event": "intent"
+    },
+    {
+      "day": 12,
+      "event": "duplicate",
+      "id": "12/t01/timer/tick"
+    },
+    {
+      "account": "t01",
+      "day": 12,
+      "event": "stop",
+      "fields": {},
+      "id": "12/t01/mail/stop",
+      "source": "mail"
+    },
+    {
+      "day": 12,
+      "event": "duplicate",
+      "id": "12/t01/mail/stop"
+    },
+    {
+      "action": "reminder",
+      "day": 12,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    }
+  ],
+  "receipts": [
+    {
+      "account": "t01",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "t01-buyer",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. What is your acceptance test?"
+    }
+  ],
+  "factory": {}
+}

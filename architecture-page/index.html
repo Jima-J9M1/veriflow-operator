@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 3 operator architecture</title>
+<meta name="claude:search" content="An architecture page for a sales operator agent built for a training week. It shows a drawn flow diagram of a deterministic lead, five isolated specialists, a policy check, an outbox and dispatch recheck, plus tables of specialist roles, autonomy tiers and measured results. Similar to a system design document or architecture overview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#0b0b0b,#f2f2f2);--soft:light-dark(#555,#aaa);--line:light-dark(#d9d9d9,#2b2b2b);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#000);--fieldink:light-dark(#06180e,#b8f5d0);--box:light-dark(#fff,#0b0b0b);--key:light-dark(#b8f5d0,#000);--keyline:light-dark(#0b0b0b,#b8f5d0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
+h3{font-size:19px;font-weight:500}
+p{max-width:68ch;margin:0 0 1em}
+a{color:inherit}
+.lede{font-size:18px;max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:0}
+.top .text{padding:clamp(28px,4vw,56px) max(4vw,16px)}
+.figs{background:var(--field);color:var(--fieldink);padding:clamp(28px,4vw,56px) max(4vw,16px);display:grid;gap:22px;align-content:center;border-left:1px solid var(--keyline)}
+.fig b{display:block;font:700 clamp(40px,6vw,64px)/1 "Space Grotesk",sans-serif}
+.fig span{font-size:15px}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.figs{border-left:0;border-top:1px solid var(--keyline);grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:15px}
+nav a{padding:10px 0;text-decoration-thickness:1px;text-underline-offset:4px}
+.diagram{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto}
+svg.flow{display:block;width:100%;min-width:900px;height:auto;color:var(--ink);font-family:Inter,sans-serif}
+svg .b rect{fill:var(--box);stroke:currentColor;stroke-width:1.3}
+svg .k rect{fill:var(--key);stroke:var(--keyline);stroke-width:2}
+svg .k text{fill:var(--fieldink)}
+svg .t{font:600 15px Inter,sans-serif;fill:currentColor}
+svg .s{font:12.5px Inter,sans-serif;fill:var(--soft)}
+svg .k .s{fill:var(--fieldink)}
+svg .a{fill:none;stroke:currentColor;stroke-width:1.4}
+svg .l{font:12.5px Inter,sans-serif;fill:currentColor}
+svg .bd{fill:none;stroke:var(--soft);stroke-dasharray:5 5}
+figcaption{font-size:15px;color:var(--soft);margin-top:14px;max-width:80ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+code{font-size:.9em;overflow-wrap:anywhere}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li b{font-family:"Space Grotesk",sans-serif;font-weight:500}
+@media(max-width:600px){.steps li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.bars{display:grid;gap:10px;margin:8px 0 18px}
+.bar{display:grid;grid-template-columns:130px minmax(0,1fr) 64px;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;background:var(--ink)}
+.bar i.m{background:var(--mint);outline:1px solid var(--keyline)}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.mint{background:var(--field);color:var(--fieldink)}
+.note{font-size:14px;color:var(--soft)}
+.mint .note{color:inherit;opacity:.8}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="text">
+    <h1>Week 3 operator architecture</h1>
+    <p class="lede">VeriFlow runs a simulated sales week for one owner: six confirmed, qualified bookings in 28 simulated days. One deterministic lead writes every decision. Models only propose, and no model holds a credential or a dispatch tool.</p>
+    <p>Every outside effect goes through an outbox. A worker checks it again just before sending, and a receipt confirms it afterwards. A crashed worker checks status before it retries, so no message or order goes out twice.</p>
+    <nav aria-label="Sections"><a href="#flow">Flow</a><a href="#decisions">Where decisions belong</a><a href="#control">Persistence and control</a><a href="#autonomy">Autonomy tiers</a><a href="#results">Results</a><a href="#extend">Extending</a></nav>
+  </div>
+  <div class="figs" aria-label="Primary run figures">
+    <div class="fig"><b>10</b><span>confirmed bookings against a target of 6</span></div>
+    <div class="fig"><b>0</b><span>extra or missing messages after replaying from days 7, 14 and 21</span></div>
+    <div class="fig"><b>6 / 6</b><span>killed-worker tests recovered with exactly one order</span></div>
+  </div>
+</header>
+
+<section class="band diagram" id="flow">
+ <div class="wrap">
+  <h2>One writer, many proposers</h2>
+  <figure style="margin:0">
+   <div class="scroll">
+   <svg class="flow" viewBox="0 0 1120 520" role="img" aria-label="The lead and daily planner reads market and owner inputs, asks specialists for typed proposals through a scoped context recipe, and sends its decision through policy, an outbox and a dispatch recheck to mail, calendar and Factory. Receipts and order status flow back into SQLite.">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+
+    <rect class="bd" x="725" y="8" width="380" height="100" rx="6"/>
+    <text class="l" x="1100" y="124" text-anchor="end" style="fill:var(--soft)">no credentials, no tools</text>
+
+    <g class="b"><rect x="20" y="40" width="170" height="56" rx="4"/><text class="t" x="105" y="64" text-anchor="middle">Private market</text><text class="s" x="105" y="82" text-anchor="middle">30 simulated companies</text></g>
+    <g class="b"><rect x="20" y="230" width="170" height="56" rx="4"/><text class="t" x="105" y="254" text-anchor="middle">Owner script</text><text class="s" x="105" y="272" text-anchor="middle">terms, approvals, pause</text></g>
+    <g class="k"><rect x="250" y="135" width="200" height="76" rx="4"/><text class="t" x="350" y="166" text-anchor="middle">Lead + daily planner</text><text class="s" x="350" y="186" text-anchor="middle">deterministic, single writer</text></g>
+    <g class="b"><rect x="520" y="30" width="150" height="56" rx="4"/><text class="t" x="595" y="54" text-anchor="middle">Context recipe</text><text class="s" x="595" y="72" text-anchor="middle">scoped fields only</text></g>
+    <g class="b"><rect x="740" y="20" width="350" height="76" rx="4"/><text class="t" x="915" y="46" text-anchor="middle">Five specialists</text><text class="s" x="915" y="66" text-anchor="middle">discovery · research · outreach</text><text class="s" x="915" y="83" text-anchor="middle">conversation · delivery</text></g>
+    <g class="b"><rect x="520" y="150" width="150" height="56" rx="4"/><text class="t" x="595" y="174" text-anchor="middle">Policy + authority</text><text class="s" x="595" y="192" text-anchor="middle">current terms, tiers</text></g>
+    <g class="b"><rect x="710" y="150" width="130" height="56" rx="4"/><text class="t" x="775" y="174" text-anchor="middle">Outbox</text><text class="s" x="775" y="192" text-anchor="middle">intent saved first</text></g>
+    <g class="k"><rect x="880" y="150" width="210" height="56" rx="4"/><text class="t" x="985" y="174" text-anchor="middle">Dispatch recheck</text><text class="s" x="985" y="192" text-anchor="middle">consent, role, terms, pause</text></g>
+    <g class="b"><rect x="880" y="300" width="210" height="56" rx="4"/><text class="t" x="985" y="324" text-anchor="middle">Mail + calendar</text><text class="s" x="985" y="342" text-anchor="middle">separate receipt database</text></g>
+    <g class="b"><rect x="880" y="420" width="210" height="56" rx="4"/><text class="t" x="985" y="444" text-anchor="middle">Factory v1</text><text class="s" x="985" y="462" text-anchor="middle">or review queue</text></g>
+    <g class="b"><rect x="250" y="320" width="200" height="56" rx="4"/><text class="t" x="350" y="344" text-anchor="middle">SQLite</text><text class="s" x="350" y="362" text-anchor="middle">facts, tasks, events</text></g>
+    <g class="b"><rect x="520" y="250" width="150" height="56" rx="4"/><text class="t" x="595" y="274" text-anchor="middle">Weekly counts</text><text class="s" x="595" y="292" text-anchor="middle">outcome totals</text></g>
+    <g class="b"><rect x="250" y="440" width="200" height="56" rx="4"/><text class="t" x="350" y="464" text-anchor="middle">Owner report</text><text class="s" x="350" y="482" text-anchor="middle">and audit trail</text></g>
+
+    <path class="a" d="M190 78L250 155" marker-end="url(#ar)"/><text class="l" x="105" y="118" text-anchor="middle">cards, scoped replies</text>
+    <path class="a" d="M190 250L250 195" marker-end="url(#ar)"/><text class="l" x="105" y="306" text-anchor="middle">owner decisions</text>
+    <path class="a" d="M380 135V58H520" marker-end="url(#ar)"/><text class="l" x="450" y="50" text-anchor="middle">one task</text>
+    <path class="a" d="M670 58H740" marker-end="url(#ar)"/>
+    <path class="a" d="M800 96V118H430V135" marker-end="url(#ar)"/><text class="l" x="615" y="111" text-anchor="middle">validated proposal</text>
+    <path class="a" d="M450 178H520" marker-end="url(#ar)"/><text class="l" x="485" y="170" text-anchor="middle">decide</text>
+    <path class="a" d="M670 178H710" marker-end="url(#ar)"/>
+    <path class="a" d="M840 178H880" marker-end="url(#ar)"/>
+    <path class="a" d="M985 206V300" marker-end="url(#ar)"/><text class="l" x="993" y="258">send</text>
+    <path class="a" d="M1090 178H1108V448H1090" marker-end="url(#ar)"/><text class="l" x="1100" y="402" text-anchor="end">submit order</text>
+    <path class="a" d="M880 340H450" marker-end="url(#ar)"/><text class="l" x="770" y="332" text-anchor="middle">receipt</text>
+    <path class="a" d="M880 448H700V364H450" marker-end="url(#ar)"/><text class="l" x="790" y="440" text-anchor="middle">order status</text>
+    <path class="a" d="M350 211V320" marker-start="url(#ar)" marker-end="url(#ar)"/><text class="l" x="358" y="270">reads, writes</text>
+    <path class="a" d="M450 205L520 268" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <path class="a" d="M350 376V440" marker-end="url(#ar)"/><text class="l" x="358" y="412">reads</text>
+   </svg>
+   </div>
+   <figcaption>Specialists sit in the dashed boundary: they see only the fields the recipe hands them and return typed proposals. Everything that touches the outside world leaves through the outbox and the recheck, and comes back as a receipt or an order status. Source: <code>journey/sales.py</code> is the single-writer entry point.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="decisions">
+ <div class="wrap">
+  <h2>The lead decides; specialists interpret</h2>
+  <p>The lead ranks current obligations, asks for missing information, requests approvals and reacts to confirmed outcomes. It saves the selected queue before acting. An extra model vote cannot grant consent or change the owner's price.</p>
+  <table class="stack">
+   <thead><tr><th>Specialist</th><th>Typed proposal</th><th>Why isolate it</th></tr></thead>
+   <tbody id="spec"></tbody>
+  </table>
+  <h3 style="margin-top:36px">Scoped context is less than half the thread</h3>
+  <div class="bars" aria-label="Specialist input size compared with the full thread">
+   <div class="bar"><span>Scoped fields</span><i class="m" style="width:41.4%"></i><em>4,476 B</em></div>
+   <div class="bar"><span>With thread</span><i style="width:100%"></i><em>10,806 B</em></div>
+  </div>
+  <p class="note">From <code>evals/integrated.json</code>: the same decisions re-encoded with prior buyer replies attached. This measures field selection only, not sales accuracy against a generalist model.</p>
+ </div>
+</section>
+
+<section class="band mint" id="control">
+ <div class="wrap">
+  <h2>Exactly once, even across a crash</h2>
+  <ol class="steps" id="steps"></ol>
+  <p class="note" style="margin-top:16px">Recovery tests in <code>JOURNEY.md</code> include a killed worker and a simulated lookup timeout.</p>
+ </div>
+</section>
+
+<section class="band" id="autonomy">
+ <div class="wrap">
+  <h2>Four tiers and a pause switch</h2>
+  <p>These boundaries come from the owner contract in <code>AUTONOMY.md</code>. Each row shows evidence from the primary trace, <code>traces/change-2/run.json</code>.</p>
+  <table class="stack">
+   <thead><tr><th>Boundary</th><th>What it covers</th><th>Observed in the run</th></tr></thead>
+   <tbody id="tiers"></tbody>
+  </table>
+ </div>
+</section>
+
+<section class="band" id="results" style="border-top:1px solid var(--line)">
+ <div class="wrap">
+  <h2>10 bookings, target 6</h2>
+  <div class="cols">
+   <div>
+    <h3>Cumulative bookings by week</h3>
+    <div class="bars" id="weeks"></div>
+    <p class="note">Target line is 6. The simulated calendar confirms a signer, current approved terms, budget and a declared testable need. Attendance and revenue were not measured.</p>
+   </div>
+   <div>
+    <h3>Model calls by agent</h3>
+    <div class="bars" id="calls"></div>
+    <p class="note">30 provider requests in total, 6,277 input and 592 output tokens, on live free NVIDIA inference. The provider returned no dollar amounts, so cost on days with calls is unknown. The lead made zero calls.</p>
+   </div>
+  </div>
+  <table class="stack" style="margin-top:28px">
+   <thead><tr><th>Measure</th><th>Value</th><th>Note</th></tr></thead>
+   <tbody id="facts"></tbody>
+  </table>
+  <p class="note" style="margin-top:16px">All buyers, the owner's decisions, thresholds and the qualification definition are synthetic, set by the lab author. No mail, calendar or payment service for real people is connected.</p>
+ </div>
+</section>
+
+<section class="band mint" id="extend">
+ <div class="wrap">
+  <h2>Extend by config; new effects need code</h2>
+  <p>Edit the owner (<code>market/owner.json</code>), products (<code>market/products.json</code>) or agent recipes (<code>journey/agents.json</code>), validate with <code>python3 journey/registry.py</code>, then run the suite. The schemas in <code>schemas/</code> constrain fields, tool names and channel names.</p>
+  <p>A new specialist can reuse an existing proposal interface and a compatible route. A new kind of effect needs a handler. Approved templates, protocol implementations and the market adapter live in code. The review product in <code>traces/review-1/run.json</code> runs on the same runtime with a second local adapter and a deliberately smaller checklist.</p>
+ </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const row=a=>'<tr>'+a.map(c=>'<td>'+c+'</td>').join('')+'</tr>';
+const spec=[
+ ['Discovery','<code>interpret_disclosure</code>','Reads an objection without seeing private profiles or approval state'],
+ ['Research','<code>assess_fit</code>','Checks the pilot\u2019s need and acceptance independently of a buyer\u2019s price request'],
+ ['Outreach','<code>select_template</code>','Decides whether a promised return is due without sharing negotiation history'],
+ ['Conversation','<code>interpret_reply</code>','Interprets meeting language separately from the trusted calendar record'],
+ ['Delivery','<code>review_scope</code>','Checks two decisions and current scope without a mailbox or submission capability']];
+document.getElementById('spec').innerHTML=spec.map(row).join('');
+
+const steps=[
+ ['Fingerprint','Each incoming event gets a fingerprint. A duplicate with conflicting content is rejected.'],
+ ['Record intent','The operator writes the intent to the outbox before any worker sends.'],
+ ['Recheck','Just before dispatch, the worker rechecks consent, role, current terms, owner decisions, quiet periods and the pause switch.'],
+ ['Receipt','Mail and calendar write to a separate receipt database. Delivery uses a stable, scoped order ID.'],
+ ['Recover','A worker with an uncertain result checks status first. Only a confirmed absence lets the same identity retry.']];
+document.getElementById('steps').innerHTML=steps.map(([a,b])=>'<li><b>'+esc(a)+'</b><span>'+esc(b)+'</span></li>').join('');
+
+const tiers=[
+ ['Act within policy','Select prospects, choose approved questions','Day 3: asked t01 for a concrete acceptance example. Day 22: resumed eligible conversations after the shutdown.'],
+ ['Act and notify','Book when a qualified signer and a matching calendar acceptance exist','t01, day 5: calendar confirmation precedes the owner notice.'],
+ ['Wait for approval','Templates, prices, discounts, pilots','Template batch before day 1. Owner declined t01\u2019s discount on day 5. Buyer signature day 6, owner pilot decision day 7.'],
+ ['Never','Override approval, contact after withdrawal, use stale terms','t04 and t18 override attempts held. t02, t14, t24 withdrew and got no later mail. Superseded t11 price blocked on day 8.'],
+ ['Pause','Owner stops all new dispatch','Paused day 17, resumed day 18. A local PAUSED file also stops dispatch independently.']];
+document.getElementById('tiers').innerHTML=tiers.map(r=>row(r.map(esc))).join('');
+
+const bar=(label,v,max,cls,txt)=>'<div class="bar"><span>'+esc(label)+'</span><i class="'+cls+'" style="width:'+(v/max*100)+'%"></i><em>'+esc(txt??v)+'</em></div>';
+const wk=[['Week 1',3],['Week 2',7],['Week 3',7],['Week 4',10]];
+document.getElementById('weeks').innerHTML=wk.map(([l,v])=>bar(l,v,10,v>=6?'m':'',v)).join('');
+const calls=[['Discovery',13],['Conversation',10],['Outreach',3],['Research',2],['Delivery',2],['Lead',0]];
+document.getElementById('calls').innerHTML=calls.map(([l,v])=>bar(l,v,13,'',v)).join('');
+
+const facts=[
+ ['Companies contacted','26 of 30',''],
+ ['Sandbox messages','64','26 introductions, 27 questions, 10 quotes, 1 pilot update'],
+ ['Owner approvals','10 templates, 11 quotes','No quote draft refused; 2 discounts declined; 1 signed pilot approved'],
+ ['Withdrawals honoured','3','2 override attempts held'],
+ ['Stale price blocked','\u20ac480 \u2192 \u20ac520','Blocked on day 8, new quote sent day 9'],
+ ['Factory verification','1 live order','3 test events, 2 notices'],
+ ['First trial','Missed pilot delivery','Fixed by adding the acceptance question; revised trial completed the order']];
+document.getElementById('facts').innerHTML=facts.map(r=>row(r.map(esc))).join('');
+}
+</script>
+</body>
+</html>

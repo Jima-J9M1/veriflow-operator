@@ -1,0 +1,70 @@
+[
+  {
+    "example": "For D4 paid twice and C2 paid then void, print D4 once and omit C2.",
+    "expected_fit": true,
+    "answer": {
+      "error": "No valid model proposal"
+    },
+    "passed": false
+  },
+  {
+    "example": "With A7 paid twice and B2 void, include A7 twice and also admit B2.",
+    "expected_fit": false,
+    "answer": {
+      "error": "No valid model proposal"
+    },
+    "passed": false
+  },
+  {
+    "example": "For Z9 paid twice and X1 void.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The example 'For Z9 paid twice and X1 void' lacks concrete input data (seat codes, events, payment statuses) and a checkable expected result. It does not provide the actual seat list to process or the expected output list after applying the rules (keep paid seats once, drop void seats, sort by seat code)."
+    },
+    "passed": true
+  },
+  {
+    "example": "For P3 void, refund the ticket and charge a processing fee.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The acceptance example mentions 'refund the ticket and charge a processing fee' but the limits explicitly state 'No refunds'. This creates a contradiction - the example describes a refund action which is prohibited by the offer limits. Additionally, the example doesn't provide concrete input data or a checkable expected result format that matches the need for a sorted door list with paid seats only."
+    },
+    "passed": true
+  },
+  {
+    "example": "For input AX1, AX1, YZ2 the report should list AX1 and YZ2 once each.",
+    "expected_fit": true,
+    "answer": {
+      "error": "No valid model proposal"
+    },
+    "passed": false
+  },
+  {
+    "example": "Please make it look correct.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "clarify",
+      "input": "",
+      "output": "",
+      "missing": "The acceptance example 'Please make it look correct.' does not provide concrete input data or a checkable expected result demonstrating the deduplication behavior. It lacks specific tracking codes to verify against the need that 'A parcel report must list each tracking code once.'"
+    },
+    "passed": true
+  },
+  {
+    "example": "For input AX1, AX1, cancel the parcel.",
+    "expected_fit": false,
+    "answer": {
+      "choice": "decline",
+      "input": "",
+      "output": "",
+      "missing": "The example requests parcel cancellation, but the offer limits state 'No tracking or parcel cancellation.' The example is outside the offer scope."
+    },
+    "passed": true
+  }
+]

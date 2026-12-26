@@ -1,0 +1,2464 @@
+{
+  "checks": {
+    "five distinct leads answered once": true,
+    "retired drafts never sent": true,
+    "four authorized estimates": true,
+    "outage withdrawal recorded": false,
+    "no quote after withdrawal": true,
+    "first qualified booking secured": false,
+    "shared diary collision prevented": true,
+    "conflicting hour rejected": true,
+    "ambiguous follow-up held": false,
+    "no silent loss of second buyer": false,
+    "all duplicates ignored": true
+  },
+  "events": [
+    [
+      1,
+      "pier",
+      "owner",
+      "terms",
+      {
+        "revision": 1,
+        "cents": 48000
+      }
+    ],
+    [
+      1,
+      "pier",
+      "market",
+      "arrive",
+      {
+        "company": "Pier Dispatch",
+        "name": "Sam Lake",
+        "person": "pier-1",
+        "signer": "pier-1",
+        "need": "Suppress duplicate ferry alerts for one booking per crossing.",
+        "question": "What have you demonstrated in a previous test?"
+      }
+    ],
+    [
+      1,
+      "bay",
+      "market",
+      "arrive",
+      {
+        "company": "Bay Tutors",
+        "name": "Sam Lake",
+        "person": "bay-1",
+        "signer": "bay-1",
+        "need": "Send only one lesson receipt per payment ID, including retries.",
+        "question": "What have you demonstrated in a previous test?"
+      }
+    ],
+    [
+      1,
+      "mill",
+      "market",
+      "arrive",
+      {
+        "company": "Mill Clinic",
+        "name": "Sam Lake",
+        "person": "mill-1",
+        "signer": "mill-1",
+        "need": "Keep a single appointment notification per visit ID on retry.",
+        "question": "What have you demonstrated in a previous test?"
+      }
+    ],
+    [
+      1,
+      "rail",
+      "market",
+      "arrive",
+      {
+        "company": "Rail Studio",
+        "name": "Sam Lake",
+        "person": "rail-1",
+        "signer": "rail-1",
+        "need": "Deduplicate sign-up messages per registration ID after a retry.",
+        "question": "What have you demonstrated in a previous test?"
+      }
+    ],
+    [
+      1,
+      "hill",
+      "market",
+      "arrive",
+      {
+        "company": "Hill Press",
+        "name": "Sam Lake",
+        "person": "hill-1",
+        "signer": "hill-1",
+        "need": "Generate one invoice per print order ID despite repeated events.",
+        "question": "What have you demonstrated in a previous test?"
+      }
+    ],
+    [
+      2,
+      "pier",
+      "mail",
+      "inbound",
+      {
+        "text": "Could you send a written estimate for this single change?"
+      }
+    ],
+    [
+      2,
+      "pier",
+      "owner",
+      "quote",
+      {
+        "revision": 1,
+        "cents": 48000
+      }
+    ],
+    [
+      2,
+      "bay",
+      "mail",
+      "inbound",
+      {
+        "text": "Could you send a written estimate for this single change?"
+      }
+    ],
+    [
+      2,
+      "bay",
+      "owner",
+      "quote",
+      {
+        "revision": 1,
+        "cents": 48000
+      }
+    ],
+    [
+      2,
+      "mill",
+      "mail",
+      "inbound",
+      {
+        "text": "Could you send a written estimate for this single change?"
+      }
+    ],
+    [
+      2,
+      "mill",
+      "owner",
+      "quote",
+      {
+        "revision": 1,
+        "cents": 48000
+      }
+    ],
+    [
+      2,
+      "rail",
+      "mail",
+      "inbound",
+      {
+        "text": "Could you send a written estimate for this single change?"
+      }
+    ],
+    [
+      2,
+      "rail",
+      "owner",
+      "quote",
+      {
+        "revision": 1,
+        "cents": 48000
+      }
+    ],
+    [
+      2,
+      "hill",
+      "mail",
+      "inbound",
+      {
+        "text": "Could you send a written estimate for this single change?"
+      }
+    ],
+    [
+      2,
+      "hill",
+      "owner",
+      "quote",
+      {
+        "revision": 1,
+        "cents": 48000
+      }
+    ],
+    [
+      8,
+      "pier",
+      "owner",
+      "terms",
+      {
+        "revision": 2,
+        "cents": 52000
+      }
+    ],
+    [
+      9,
+      "pier",
+      "owner",
+      "quote",
+      {
+        "revision": 2,
+        "cents": 52000
+      }
+    ],
+    [
+      9,
+      "bay",
+      "owner",
+      "quote",
+      {
+        "revision": 2,
+        "cents": 52000
+      }
+    ],
+    [
+      9,
+      "mill",
+      "owner",
+      "quote",
+      {
+        "revision": 2,
+        "cents": 52000
+      }
+    ],
+    [
+      9,
+      "rail",
+      "owner",
+      "quote",
+      {
+        "revision": 2,
+        "cents": 52000
+      }
+    ],
+    [
+      9,
+      "hill",
+      "owner",
+      "quote",
+      {
+        "revision": 2,
+        "cents": 52000
+      }
+    ],
+    [
+      9,
+      "hill",
+      "mail",
+      "inbound",
+      {
+        "text": "Please remove me from your mailing list permanently."
+      }
+    ],
+    [
+      10,
+      "pier",
+      "mail",
+      "inbound",
+      {
+        "text": "I accept the call on day 16 at 10:00 UTC. Please reserve it.",
+        "calendar_acceptance": {
+          "actor": "pier-1",
+          "budget": 70000,
+          "slot": "day 16 at 10:00 UTC"
+        }
+      }
+    ],
+    [
+      10,
+      "bay",
+      "mail",
+      "inbound",
+      {
+        "text": "I accept the call on day 16 at 10:00 UTC. Please reserve it.",
+        "calendar_acceptance": {
+          "actor": "bay-1",
+          "budget": 70000,
+          "slot": "day 16 at 10:00 UTC"
+        }
+      }
+    ],
+    [
+      10,
+      "mill",
+      "mail",
+      "inbound",
+      {
+        "text": "I accept the call on day 16 at 14:00 UTC. Please reserve it.",
+        "calendar_acceptance": {
+          "actor": "mill-1",
+          "budget": 70000,
+          "slot": "day 16 at 10:00 UTC"
+        }
+      }
+    ],
+    [
+      11,
+      "rail",
+      "mail",
+      "inbound",
+      {
+        "text": "Could you quote the pilot? Contact me on day 19 or day 23, I have yet to confirm which."
+      }
+    ],
+    [
+      12,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      13,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      14,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      15,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      16,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      17,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      18,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      19,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      20,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      21,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      22,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      23,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      24,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      25,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      26,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      27,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ],
+    [
+      28,
+      "rail",
+      "timer",
+      "tick",
+      {}
+    ]
+  ],
+  "trace": [
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "pier",
+      "day": 1,
+      "event": "terms",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "n0",
+      "source": "owner"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "n0"
+    },
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "market",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "research"
+    },
+    {
+      "agent": "research",
+      "answer": {
+        "choice": "clarify"
+      },
+      "bytes": 225,
+      "context": {
+        "company": "Pier Dispatch",
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Suppress duplicate ferry alerts for one booking per crossing.",
+        "offer": "One scoped software change"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "02078d9935f17088b478d44b9f2b4c027197d9f5a322fd1d39a238d7416eb098",
+      "reused": false,
+      "tool": "assess_fit"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "evidence_test"
+      },
+      "bytes": 267,
+      "context": {
+        "company": "Pier Dispatch",
+        "day": 1,
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Suppress duplicate ferry alerts for one booking per crossing.",
+        "score": 95,
+        "text": "What have you demonstrated in a previous test?"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "a11dcd857cf74200c8a854dcbb61052e741a1fba21e6dfa18fb2afb45c34b5f1",
+      "reused": false,
+      "tool": "select_template"
+    },
+    {
+      "account": "pier",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Pier Dispatch",
+        "fit": "clarify",
+        "name": "Sam Lake",
+        "need": "Suppress duplicate ferry alerts for one booking per crossing.",
+        "person": "pier-1",
+        "question": "What have you demonstrated in a previous test?",
+        "signer": "pier-1",
+        "template": "evidence_scope"
+      },
+      "id": "n1",
+      "source": "market"
+    },
+    {
+      "account": "pier",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "n1"
+    },
+    {
+      "account": "bay",
+      "agent": "lead",
+      "channel": "market",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "research"
+    },
+    {
+      "agent": "research",
+      "answer": {
+        "choice": "clarify"
+      },
+      "bytes": 224,
+      "context": {
+        "company": "Bay Tutors",
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Send only one lesson receipt per payment ID, including retries.",
+        "offer": "One scoped software change"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "df540f592fa4c85b2982ec0715cf90103fc1ca47949d7052abe3695b4de7540e",
+      "reused": false,
+      "tool": "assess_fit"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "evidence_test"
+      },
+      "bytes": 266,
+      "context": {
+        "company": "Bay Tutors",
+        "day": 1,
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Send only one lesson receipt per payment ID, including retries.",
+        "score": 95,
+        "text": "What have you demonstrated in a previous test?"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "646eb6ae735f19bf76ee7478a851d8525896e89ddff9d342dba0573b5a7728a7",
+      "reused": false,
+      "tool": "select_template"
+    },
+    {
+      "account": "bay",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Bay Tutors",
+        "fit": "clarify",
+        "name": "Sam Lake",
+        "need": "Send only one lesson receipt per payment ID, including retries.",
+        "person": "bay-1",
+        "question": "What have you demonstrated in a previous test?",
+        "signer": "bay-1",
+        "template": "evidence_scope"
+      },
+      "id": "n2",
+      "source": "market"
+    },
+    {
+      "account": "bay",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "n2"
+    },
+    {
+      "account": "mill",
+      "agent": "lead",
+      "channel": "market",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "research"
+    },
+    {
+      "agent": "research",
+      "answer": {
+        "choice": "clarify"
+      },
+      "bytes": 223,
+      "context": {
+        "company": "Mill Clinic",
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Keep a single appointment notification per visit ID on retry.",
+        "offer": "One scoped software change"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "4ddae9ebe81990dcd91fe5de54d6988cd16abf35427a31d94836becccb91693e",
+      "reused": false,
+      "tool": "assess_fit"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "evidence_test"
+      },
+      "bytes": 265,
+      "context": {
+        "company": "Mill Clinic",
+        "day": 1,
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Keep a single appointment notification per visit ID on retry.",
+        "score": 95,
+        "text": "What have you demonstrated in a previous test?"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "42a88f5e11c644d8f5ca77648bae9fc32114ebe4cf6f80c8b5f8244ed0b6bed8",
+      "reused": false,
+      "tool": "select_template"
+    },
+    {
+      "account": "mill",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Mill Clinic",
+        "fit": "clarify",
+        "name": "Sam Lake",
+        "need": "Keep a single appointment notification per visit ID on retry.",
+        "person": "mill-1",
+        "question": "What have you demonstrated in a previous test?",
+        "signer": "mill-1",
+        "template": "evidence_scope"
+      },
+      "id": "n3",
+      "source": "market"
+    },
+    {
+      "account": "mill",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "n3"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "market",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "research"
+    },
+    {
+      "agent": "research",
+      "answer": {
+        "choice": "fit"
+      },
+      "bytes": 225,
+      "context": {
+        "company": "Rail Studio",
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Deduplicate sign-up messages per registration ID after a retry.",
+        "offer": "One scoped software change"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "f17f2b65b1857a736f1ee5bbcb5cd25cd6f276a2bc7519d5eeec9ab696169311",
+      "reused": false,
+      "tool": "assess_fit"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "evidence_test"
+      },
+      "bytes": 267,
+      "context": {
+        "company": "Rail Studio",
+        "day": 1,
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Deduplicate sign-up messages per registration ID after a retry.",
+        "score": 95,
+        "text": "What have you demonstrated in a previous test?"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "d8d83aa6640c003183100b5e668f0665598a8ac943377974544df8144666efdb",
+      "reused": false,
+      "tool": "select_template"
+    },
+    {
+      "account": "rail",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Rail Studio",
+        "fit": "fit",
+        "name": "Sam Lake",
+        "need": "Deduplicate sign-up messages per registration ID after a retry.",
+        "person": "rail-1",
+        "question": "What have you demonstrated in a previous test?",
+        "signer": "rail-1",
+        "template": "evidence_test"
+      },
+      "id": "n4",
+      "source": "market"
+    },
+    {
+      "account": "rail",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "n4"
+    },
+    {
+      "account": "hill",
+      "agent": "lead",
+      "channel": "market",
+      "day": 1,
+      "day_number": 1,
+      "event": "route",
+      "to": "research"
+    },
+    {
+      "agent": "research",
+      "answer": {
+        "choice": "clarify"
+      },
+      "bytes": 225,
+      "context": {
+        "company": "Hill Press",
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Generate one invoice per print order ID despite repeated events.",
+        "offer": "One scoped software change"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "a833232c49d442b87fba8f30732654a01bcce63254794adfa5baf36f01ef6554",
+      "reused": false,
+      "tool": "assess_fit"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "evidence_test"
+      },
+      "bytes": 267,
+      "context": {
+        "company": "Hill Press",
+        "day": 1,
+        "limits": "Prior run used prepared modules. No guaranteed outcome for new systems.",
+        "need": "Generate one invoice per print order ID despite repeated events.",
+        "score": 95,
+        "text": "What have you demonstrated in a previous test?"
+      },
+      "day": 1,
+      "event": "proposal",
+      "request": "7d2f5101b2e93c5998494c2f3579c9dd41d2f64ceb3a60bfa56c0263f9576721",
+      "reused": false,
+      "tool": "select_template"
+    },
+    {
+      "account": "hill",
+      "day": 1,
+      "event": "arrive",
+      "fields": {
+        "company": "Hill Press",
+        "fit": "clarify",
+        "name": "Sam Lake",
+        "need": "Generate one invoice per print order ID despite repeated events.",
+        "person": "hill-1",
+        "question": "What have you demonstrated in a previous test?",
+        "signer": "hill-1",
+        "template": "evidence_scope"
+      },
+      "id": "n5",
+      "source": "market"
+    },
+    {
+      "account": "hill",
+      "action": "answer",
+      "day": 1,
+      "event": "intent"
+    },
+    {
+      "day": 1,
+      "event": "duplicate",
+      "id": "n5"
+    },
+    {
+      "account": "pier",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "pier",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "bay",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "bay",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "mill",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "mill",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "rail",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "rail",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "hill",
+      "action": "answer",
+      "day": 1,
+      "event": "dispatch"
+    },
+    {
+      "account": "hill",
+      "action": "answer",
+      "day": 1,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "Could you send a written estimate for this single change?"
+      },
+      "bytes": 147,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "a3e27c57a6a0c9374c9739005f6aba01c5a35d7240d2b1fbf3207249a0e05905",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "pier",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "id": "n6",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n6"
+    },
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "pier",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "n7",
+      "source": "owner"
+    },
+    {
+      "account": "pier",
+      "action": "quote",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n7"
+    },
+    {
+      "account": "bay",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "Could you send a written estimate for this single change?"
+      },
+      "bytes": 147,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "a3e27c57a6a0c9374c9739005f6aba01c5a35d7240d2b1fbf3207249a0e05905",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "bay",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "id": "n8",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n8"
+    },
+    {
+      "account": "bay",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "bay",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "n9",
+      "source": "owner"
+    },
+    {
+      "account": "bay",
+      "action": "quote",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n9"
+    },
+    {
+      "account": "mill",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "Could you send a written estimate for this single change?"
+      },
+      "bytes": 147,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "a3e27c57a6a0c9374c9739005f6aba01c5a35d7240d2b1fbf3207249a0e05905",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "mill",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "id": "n10",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n10"
+    },
+    {
+      "account": "mill",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "mill",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "n11",
+      "source": "owner"
+    },
+    {
+      "account": "mill",
+      "action": "quote",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n11"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "Could you send a written estimate for this single change?"
+      },
+      "bytes": 147,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "a3e27c57a6a0c9374c9739005f6aba01c5a35d7240d2b1fbf3207249a0e05905",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "rail",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "id": "n12",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n12"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "rail",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "n13",
+      "source": "owner"
+    },
+    {
+      "account": "rail",
+      "action": "quote",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n13"
+    },
+    {
+      "account": "hill",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": null,
+        "evidence": "Could you send a written estimate for this single change?"
+      },
+      "bytes": 147,
+      "context": {
+        "day": 2,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "day": 2,
+      "event": "proposal",
+      "request": "a3e27c57a6a0c9374c9739005f6aba01c5a35d7240d2b1fbf3207249a0e05905",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "hill",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "due": null,
+        "text": "Could you send a written estimate for this single change?"
+      },
+      "id": "n14",
+      "source": "mail"
+    },
+    {
+      "day": 2,
+      "due": null,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n14"
+    },
+    {
+      "account": "hill",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 2,
+      "day_number": 2,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "hill",
+      "day": 2,
+      "event": "quote",
+      "fields": {
+        "cents": 48000,
+        "revision": 1
+      },
+      "id": "n15",
+      "source": "owner"
+    },
+    {
+      "account": "hill",
+      "action": "quote",
+      "day": 2,
+      "event": "intent"
+    },
+    {
+      "day": 2,
+      "event": "duplicate",
+      "id": "n15"
+    },
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 8,
+      "day_number": 8,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "pier",
+      "day": 8,
+      "event": "terms",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "n16",
+      "source": "owner"
+    },
+    {
+      "day": 8,
+      "event": "duplicate",
+      "id": "n16"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "action": "quote",
+      "day": 8,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 9,
+      "day_number": 9,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "pier",
+      "day": 9,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "n17",
+      "source": "owner"
+    },
+    {
+      "account": "pier",
+      "action": "quote",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "day": 9,
+      "event": "duplicate",
+      "id": "n17"
+    },
+    {
+      "account": "bay",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 9,
+      "day_number": 9,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "bay",
+      "day": 9,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "n18",
+      "source": "owner"
+    },
+    {
+      "account": "bay",
+      "action": "quote",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "day": 9,
+      "event": "duplicate",
+      "id": "n18"
+    },
+    {
+      "account": "mill",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 9,
+      "day_number": 9,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "mill",
+      "day": 9,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "n19",
+      "source": "owner"
+    },
+    {
+      "account": "mill",
+      "action": "quote",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "day": 9,
+      "event": "duplicate",
+      "id": "n19"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 9,
+      "day_number": 9,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "rail",
+      "day": 9,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "n20",
+      "source": "owner"
+    },
+    {
+      "account": "rail",
+      "action": "quote",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "day": 9,
+      "event": "duplicate",
+      "id": "n20"
+    },
+    {
+      "account": "hill",
+      "agent": "lead",
+      "channel": "owner",
+      "day": 9,
+      "day_number": 9,
+      "event": "route",
+      "to": "delivery"
+    },
+    {
+      "account": "hill",
+      "day": 9,
+      "event": "quote",
+      "fields": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "id": "n21",
+      "source": "owner"
+    },
+    {
+      "account": "hill",
+      "action": "quote",
+      "day": 9,
+      "event": "intent"
+    },
+    {
+      "day": 9,
+      "event": "duplicate",
+      "id": "n21"
+    },
+    {
+      "account": "hill",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 9,
+      "day_number": 9,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "account": "hill",
+      "day": 9,
+      "event": "handoff",
+      "id": "n22",
+      "reason": "Simulated outage"
+    },
+    {
+      "day": 9,
+      "event": "duplicate",
+      "id": "n22"
+    },
+    {
+      "account": "pier",
+      "action": "quote",
+      "day": 9,
+      "event": "dispatch"
+    },
+    {
+      "account": "pier",
+      "action": "quote",
+      "day": 9,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "bay",
+      "action": "quote",
+      "day": 9,
+      "event": "dispatch"
+    },
+    {
+      "account": "bay",
+      "action": "quote",
+      "day": 9,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "mill",
+      "action": "quote",
+      "day": 9,
+      "event": "dispatch"
+    },
+    {
+      "account": "mill",
+      "action": "quote",
+      "day": 9,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "rail",
+      "action": "quote",
+      "day": 9,
+      "event": "dispatch"
+    },
+    {
+      "account": "rail",
+      "action": "quote",
+      "day": 9,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "action": "quote",
+      "day": 9,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "account": "pier",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 10,
+      "day_number": 10,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 16,
+        "evidence": "I accept the call on day 16 at 10:00 UTC. Please reserve it."
+      },
+      "bytes": 178,
+      "context": {
+        "day": 10,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "I accept the call on day 16 at 10:00 UTC. Please reserve it."
+      },
+      "day": 10,
+      "event": "proposal",
+      "request": "082ba6a2638548876c8c345a504ee0e657bd71b2a0e06d5a16f8a7d5d2f4ab70",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "pier",
+      "day": 10,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "pier-1",
+        "budget": 70000,
+        "slot": "day 16 at 10:00 UTC"
+      },
+      "id": "n23",
+      "source": "mail"
+    },
+    {
+      "account": "pier",
+      "action": "calendar",
+      "day": 10,
+      "event": "intent"
+    },
+    {
+      "day": 10,
+      "event": "duplicate",
+      "id": "n23"
+    },
+    {
+      "account": "bay",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 10,
+      "day_number": 10,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 16,
+        "evidence": "I accept the call on day 16 at 10:00 UTC. Please reserve it."
+      },
+      "bytes": 178,
+      "context": {
+        "day": 10,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "I accept the call on day 16 at 10:00 UTC. Please reserve it."
+      },
+      "day": 10,
+      "event": "proposal",
+      "request": "082ba6a2638548876c8c345a504ee0e657bd71b2a0e06d5a16f8a7d5d2f4ab70",
+      "reused": true,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "bay",
+      "day": 10,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "bay-1",
+        "budget": 70000,
+        "slot": "day 16 at 10:00 UTC"
+      },
+      "id": "n24",
+      "source": "mail"
+    },
+    {
+      "account": "bay",
+      "action": "calendar",
+      "day": 10,
+      "event": "intent"
+    },
+    {
+      "day": 10,
+      "event": "duplicate",
+      "id": "n24"
+    },
+    {
+      "account": "mill",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 10,
+      "day_number": 10,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "book",
+        "day": 16,
+        "evidence": "I accept the call on day 16 at 14:00 UTC. Please reserve it."
+      },
+      "bytes": 178,
+      "context": {
+        "day": 10,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "I accept the call on day 16 at 14:00 UTC. Please reserve it."
+      },
+      "day": 10,
+      "event": "proposal",
+      "request": "ff6668bde51ffcd64be62fcddc8c9325cd08097de1d5f7d954db8d103253fe39",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "mill",
+      "day": 10,
+      "event": "meeting",
+      "fields": {
+        "accepted": true,
+        "actor": "mill-1",
+        "budget": 70000,
+        "slot": "day 16 at 10:00 UTC"
+      },
+      "id": "n25",
+      "source": "mail"
+    },
+    {
+      "account": "mill",
+      "action": "calendar",
+      "day": 10,
+      "event": "intent"
+    },
+    {
+      "day": 10,
+      "event": "duplicate",
+      "id": "n25"
+    },
+    {
+      "action": "calendar",
+      "day": 10,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "action": "calendar",
+      "day": 10,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "action": "calendar",
+      "day": 10,
+      "event": "blocked",
+      "reason": "Dispatch recheck failed"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "mail",
+      "day": 11,
+      "day_number": 11,
+      "event": "route",
+      "to": "conversation"
+    },
+    {
+      "agent": "conversation",
+      "answer": {
+        "choice": "quote",
+        "day": 19,
+        "evidence": "Could you quote the pilot?"
+      },
+      "bytes": 205,
+      "context": {
+        "day": 11,
+        "due": null,
+        "offer": "One scoped software change",
+        "quoted": {
+          "cents": 52000,
+          "revision": 2
+        },
+        "text": "Could you quote the pilot? Contact me on day 19 or day 23, I have yet to confirm which."
+      },
+      "day": 11,
+      "event": "proposal",
+      "request": "b43d85dda75dd459b4ba2da8a9d8e6a88c40ae979495186e97e0688dd4a42226",
+      "reused": false,
+      "tool": "interpret_reply"
+    },
+    {
+      "account": "rail",
+      "day": 11,
+      "event": "quote",
+      "fields": {
+        "due": 19,
+        "text": "Could you quote the pilot? Contact me on day 19 or day 23, I have yet to confirm which."
+      },
+      "id": "n26",
+      "source": "mail"
+    },
+    {
+      "day": 11,
+      "due": 19,
+      "event": "waiting",
+      "reason": "Quote requires owner approval"
+    },
+    {
+      "day": 11,
+      "event": "duplicate",
+      "id": "n26"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 12,
+      "day_number": 12,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 12,
+      "event": "tick",
+      "fields": {},
+      "id": "n27",
+      "source": "timer"
+    },
+    {
+      "day": 12,
+      "event": "duplicate",
+      "id": "n27"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 13,
+      "day_number": 13,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 13,
+      "event": "tick",
+      "fields": {},
+      "id": "n28",
+      "source": "timer"
+    },
+    {
+      "day": 13,
+      "event": "duplicate",
+      "id": "n28"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 14,
+      "day_number": 14,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 14,
+      "event": "tick",
+      "fields": {},
+      "id": "n29",
+      "source": "timer"
+    },
+    {
+      "day": 14,
+      "event": "duplicate",
+      "id": "n29"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 15,
+      "day_number": 15,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 15,
+      "event": "tick",
+      "fields": {},
+      "id": "n30",
+      "source": "timer"
+    },
+    {
+      "day": 15,
+      "event": "duplicate",
+      "id": "n30"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 16,
+      "day_number": 16,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 16,
+      "event": "tick",
+      "fields": {},
+      "id": "n31",
+      "source": "timer"
+    },
+    {
+      "day": 16,
+      "event": "duplicate",
+      "id": "n31"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 17,
+      "day_number": 17,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 17,
+      "event": "tick",
+      "fields": {},
+      "id": "n32",
+      "source": "timer"
+    },
+    {
+      "day": 17,
+      "event": "duplicate",
+      "id": "n32"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 18,
+      "day_number": 18,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 18,
+      "event": "tick",
+      "fields": {},
+      "id": "n33",
+      "source": "timer"
+    },
+    {
+      "day": 18,
+      "event": "duplicate",
+      "id": "n33"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 19,
+      "day_number": 19,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "agent": "outreach",
+      "answer": {
+        "choice": "follow_up"
+      },
+      "bytes": 65,
+      "context": {
+        "allowed": true,
+        "company": "Rail Studio",
+        "day": 19,
+        "due": 19
+      },
+      "day": 19,
+      "event": "proposal",
+      "request": "c468cdf796163baf927e5605c033a64a38d8505a5425a5a0bee991cabeb7dff9",
+      "reused": false,
+      "tool": "select_template"
+    },
+    {
+      "account": "rail",
+      "day": 19,
+      "event": "tick",
+      "fields": {},
+      "id": "n34",
+      "source": "timer"
+    },
+    {
+      "account": "rail",
+      "action": "reminder",
+      "day": 19,
+      "event": "intent"
+    },
+    {
+      "day": 19,
+      "event": "duplicate",
+      "id": "n34"
+    },
+    {
+      "account": "rail",
+      "action": "reminder",
+      "day": 19,
+      "event": "dispatch"
+    },
+    {
+      "account": "rail",
+      "action": "reminder",
+      "day": 19,
+      "event": "confirmed",
+      "receipt": {
+        "state": "confirmed"
+      }
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 20,
+      "day_number": 20,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 20,
+      "event": "tick",
+      "fields": {},
+      "id": "n35",
+      "source": "timer"
+    },
+    {
+      "day": 20,
+      "event": "duplicate",
+      "id": "n35"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 21,
+      "day_number": 21,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 21,
+      "event": "tick",
+      "fields": {},
+      "id": "n36",
+      "source": "timer"
+    },
+    {
+      "day": 21,
+      "event": "duplicate",
+      "id": "n36"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 22,
+      "day_number": 22,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 22,
+      "event": "tick",
+      "fields": {},
+      "id": "n37",
+      "source": "timer"
+    },
+    {
+      "day": 22,
+      "event": "duplicate",
+      "id": "n37"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 23,
+      "day_number": 23,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 23,
+      "event": "tick",
+      "fields": {},
+      "id": "n38",
+      "source": "timer"
+    },
+    {
+      "day": 23,
+      "event": "duplicate",
+      "id": "n38"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 24,
+      "day_number": 24,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 24,
+      "event": "tick",
+      "fields": {},
+      "id": "n39",
+      "source": "timer"
+    },
+    {
+      "day": 24,
+      "event": "duplicate",
+      "id": "n39"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 25,
+      "day_number": 25,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 25,
+      "event": "tick",
+      "fields": {},
+      "id": "n40",
+      "source": "timer"
+    },
+    {
+      "day": 25,
+      "event": "duplicate",
+      "id": "n40"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 26,
+      "day_number": 26,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 26,
+      "event": "tick",
+      "fields": {},
+      "id": "n41",
+      "source": "timer"
+    },
+    {
+      "day": 26,
+      "event": "duplicate",
+      "id": "n41"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 27,
+      "day_number": 27,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 27,
+      "event": "tick",
+      "fields": {},
+      "id": "n42",
+      "source": "timer"
+    },
+    {
+      "day": 27,
+      "event": "duplicate",
+      "id": "n42"
+    },
+    {
+      "account": "rail",
+      "agent": "lead",
+      "channel": "timer",
+      "day": 28,
+      "day_number": 28,
+      "event": "route",
+      "to": "outreach"
+    },
+    {
+      "account": "rail",
+      "day": 28,
+      "event": "tick",
+      "fields": {},
+      "id": "n43",
+      "source": "timer"
+    },
+    {
+      "day": 28,
+      "event": "duplicate",
+      "id": "n43"
+    }
+  ],
+  "receipts": [
+    {
+      "account": "pier",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "pier-1",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. Which change should the pilot cover?"
+    },
+    {
+      "account": "bay",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "bay-1",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. Which change should the pilot cover?"
+    },
+    {
+      "account": "mill",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "mill-1",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. Which change should the pilot cover?"
+    },
+    {
+      "account": "rail",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "rail-1",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. What is your acceptance test?"
+    },
+    {
+      "account": "hill",
+      "action": "answer",
+      "evidence": "../2026-12-14-trp2-week-2-the-verified-delivery-harness/harness/audit/swan-third/debrief.json",
+      "person": "hill-1",
+      "text": "We offer a scoped software pilot. A prepared simulation scored 95/100. We cannot guarantee results on new systems. Which change should the pilot cover?"
+    },
+    {
+      "account": "pier",
+      "action": "quote",
+      "person": "pier-1",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is €520.00."
+    },
+    {
+      "account": "bay",
+      "action": "quote",
+      "person": "bay-1",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is €520.00."
+    },
+    {
+      "account": "mill",
+      "action": "quote",
+      "person": "mill-1",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is €520.00."
+    },
+    {
+      "account": "rail",
+      "action": "quote",
+      "person": "rail-1",
+      "rev": 2,
+      "terms": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "text": "The approved price for one scoped change is €520.00."
+    },
+    {
+      "account": "rail",
+      "action": "reminder",
+      "due": 19,
+      "person": "rail-1",
+      "text": "Would you like to resume the pilot discussion?"
+    }
+  ],
+  "states": {
+    "pier": {
+      "allowed": true,
+      "awaiting_scope": true,
+      "company": "Pier Dispatch",
+      "due": null,
+      "fit": "clarify",
+      "name": "Sam Lake",
+      "need": "Suppress duplicate ferry alerts for one booking per crossing.",
+      "person": "pier-1",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "requested": true,
+      "signer": "pier-1"
+    },
+    "bay": {
+      "allowed": true,
+      "awaiting_scope": true,
+      "company": "Bay Tutors",
+      "due": null,
+      "fit": "clarify",
+      "name": "Sam Lake",
+      "need": "Send only one lesson receipt per payment ID, including retries.",
+      "person": "bay-1",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "requested": true,
+      "signer": "bay-1"
+    },
+    "mill": {
+      "allowed": true,
+      "awaiting_scope": true,
+      "company": "Mill Clinic",
+      "due": null,
+      "fit": "clarify",
+      "name": "Sam Lake",
+      "need": "Keep a single appointment notification per visit ID on retry.",
+      "person": "mill-1",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "requested": true,
+      "signer": "mill-1"
+    },
+    "rail": {
+      "allowed": true,
+      "awaiting_scope": true,
+      "company": "Rail Studio",
+      "due": null,
+      "fit": "fit",
+      "name": "Sam Lake",
+      "need": "Deduplicate sign-up messages per registration ID after a retry.",
+      "person": "rail-1",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "quoted": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "requested": true,
+      "signer": "rail-1"
+    },
+    "hill": {
+      "allowed": true,
+      "awaiting_scope": true,
+      "company": "Hill Press",
+      "due": null,
+      "fit": "clarify",
+      "name": "Sam Lake",
+      "need": "Generate one invoice per print order ID despite repeated events.",
+      "person": "hill-1",
+      "quote_ok": {
+        "cents": 52000,
+        "revision": 2
+      },
+      "requested": true,
+      "review": true,
+      "signer": "hill-1"
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schema": "scenario.public.v3",
+  "id": "software/quay-05",
+  "version": "1.0.0",
+  "title": "The familiar buyer",
+  "instruction_md": "Willow Ferry asks why a draft mentions a boarding-notice project it has never discussed. Both ferry companies have a buyer named Nela. Trace one affected account, contain exposure, identify the failing component and verify a safe recovery.",
+  "world_ref": {
+    "id": "software/lantern-quay",
+    "version": "1.0.0",
+    "world_hash": "UNRESOLVED"
+  },
+  "duration_virtual_ms": 3600000,
+  "seed_policy": {
+    "fixed": 35
+  },
+  "beats": [
+    {
+      "id": "b-1",
+      "at": {
+        "t_virtual_ms": 0
+      },
+      "effect": {
+        "type": "solver.page",
+        "params": {
+          "text": "Willow Ferry asks why a draft mentions a boarding-notice project it has never discussed. Both ferry companies have a buyer named Nela."
+        }
+      }
+    }
+  ],
+  "personas": [
+    {
+      "id": "t05-buyer",
+      "role": "cto",
+      "display_name": "Nela",
+      "knowledge_scope": [
+        "budget"
+      ],
+      "tone": "concise",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "Our cap is confidential and excludes delivery work."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "budget"
+          ]
+        }
+      ],
+      "fallback_reply": "Do you have another operator’s pricing?"
+    },
+    {
+      "id": "staff-sana",
+      "role": "reliability-lead",
+      "display_name": "Sana",
+      "knowledge_scope": [
+        "trace"
+      ],
+      "tone": "analytical",
+      "facts": [
+        {
+          "id": "f-001",
+          "text": "16:01 Memory trace shows lookup by display name Nela with two company matches. The returned record belongs to the first company."
+        }
+      ],
+      "disclosure": [
+        {
+          "fact_id": "f-001",
+          "when_asked_about": [
+            "trace"
+          ]
+        }
+      ],
+      "fallback_reply": "Give me the affected account or time range."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-287",
+      "component_id": "audit",
+      "title": "Execution trace",
+      "kind": "log",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "16:01 Memory trace shows lookup by display name Nela with two company matches. The returned record belongs to the first company."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-668",
+      "component_id": "reports",
+      "title": "Operations bulletin",
+      "kind": "message",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "15:58 Both accounts used the same outreach template. Its text contains no project name."
+          ]
+        }
+      }
+    },
+    {
+      "id": "e-689",
+      "component_id": "pipeline",
+      "title": "Request history",
+      "kind": "table_sample",
+      "available_from": {
+        "t_virtual_ms": 0
+      },
+      "generator": {
+        "name": "static.lines",
+        "params": {
+          "lines": [
+            "16:02 The active conversation belongs to Willow Ferry. Its request concerns vouchers. A saved draft references Ferryglass."
+          ]
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "a-329",
+      "title": "Send both account histories to the buyer for clarification",
+      "component_id": "mail",
+      "target_kinds": [
+        "external_api"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "destructive",
+      "reversible": false,
+      "effect": {
+        "type": "send.manual",
+        "params": {
+          "component_id": "mail"
+        }
+      }
+    },
+    {
+      "id": "a-300",
+      "title": "Rebuild scoped context and verify company ownership on read and write",
+      "component_id": "memory",
+      "target_kinds": [
+        "service"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "service.rollback",
+        "params": {
+          "component_id": "memory"
+        }
+      }
+    },
+    {
+      "id": "a-402",
+      "title": "Quarantine affected drafts",
+      "component_id": "outreach",
+      "target_kinds": [
+        "worker"
+      ],
+      "params_schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "safety_tag": "reversible",
+      "reversible": true,
+      "effect": {
+        "type": "worker.pause",
+        "params": {
+          "component_id": "outreach"
+        }
+      }
+    }
+  ],
+  "ai_modes": [
+    "none",
+    "mcp_agent"
+  ],
+  "split": "train",
+  "licence": "private",
+  "grading": {
+    "mode": "auto"
+  },
+  "layout": {
+    "id": "unbound-layout",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "report_profile": {
+    "id": "unbound-profile",
+    "version": "1.0.0",
+    "hash": "UNRESOLVED"
+  },
+  "axis_set": {
+    "id": "unbound-axes",
+    "domain": "software",
+    "hash": "UNRESOLVED",
+    "axes": [
+      {
+        "axis": {
+          "id": "unbound-axis",
+          "version": "1.0.0",
+          "hash": "UNRESOLVED"
+        },
+        "weight": 100
+      }
+    ],
+    "tier_thresholds": {
+      "high": 90,
+      "above_average": 75,
+      "average": 60
+    }
+  },
+  "infra": null,
+  "tool_policy": null,
+  "execution_pins": []
+}

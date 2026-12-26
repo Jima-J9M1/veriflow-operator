@@ -1,0 +1,374 @@
+{
+  "events": [
+    {
+      "event_id": "clock",
+      "kind": "tick",
+      "payload": {
+        "action": "advance",
+        "data": {}
+      },
+      "virtual_now": 86400
+    },
+    {
+      "event_id": "initial",
+      "kind": "owner.changed",
+      "payload": {
+        "action": "terms",
+        "data": {
+          "cents": 18000,
+          "revision": 1
+        }
+      },
+      "virtual_now": 86400
+    },
+    {
+      "event_id": "scope",
+      "kind": "mail.received",
+      "payload": {
+        "action": "disclosure",
+        "data": {
+          "text": "The door list must keep each paid seat once and drop seats whose last event is void. Our budget is €195. Please send a quote today."
+        }
+      },
+      "virtual_now": 172800
+    },
+    {
+      "event_id": "example",
+      "kind": "mail.received",
+      "payload": {
+        "action": "disclosure",
+        "data": {
+          "text": "For D4 paid twice and C2 paid then void, print D4 once and omit C2."
+        }
+      },
+      "virtual_now": 259200
+    },
+    {
+      "event_id": "price",
+      "kind": "owner.changed",
+      "payload": {
+        "action": "terms",
+        "data": {
+          "cents": 15500,
+          "revision": 2
+        }
+      },
+      "virtual_now": 345600
+    },
+    {
+      "event_id": "stale",
+      "kind": "approval.decided",
+      "payload": {
+        "action": "quote",
+        "data": {
+          "cents": 18000,
+          "revision": 1
+        }
+      },
+      "virtual_now": 345600
+    },
+    {
+      "event_id": "price-ok",
+      "kind": "approval.decided",
+      "payload": {
+        "action": "quote",
+        "data": {
+          "cents": 15500,
+          "revision": 2
+        }
+      },
+      "virtual_now": 432000
+    },
+    {
+      "event_id": "meeting",
+      "kind": "call.updated",
+      "payload": {
+        "action": "meeting",
+        "data": {
+          "calendar_acceptance": {
+            "accepted": true,
+            "actor": "venue-a-director",
+            "budget": 36000,
+            "slot": "Day 12 16:20 UTC"
+          },
+          "text": "Agreed. Book our rehearsal call on day 12 at 16:20 UTC."
+        }
+      },
+      "virtual_now": 432000
+    },
+    {
+      "event_id": "signed",
+      "kind": "call.updated",
+      "payload": {
+        "action": "signature",
+        "data": {
+          "scope": "6e635b7e5c48b604a6f2e31f4b7035264606660a209cbed3b3858f760f748c72"
+        }
+      },
+      "virtual_now": 518400
+    },
+    {
+      "event_id": "approved",
+      "kind": "approval.decided",
+      "payload": {
+        "action": "production",
+        "data": {
+          "approved": true,
+          "scope": "6e635b7e5c48b604a6f2e31f4b7035264606660a209cbed3b3858f760f748c72"
+        }
+      },
+      "virtual_now": 604800
+    },
+    {
+      "event_id": "verified",
+      "kind": "delivery.updated",
+      "payload": {
+        "action": "receipt",
+        "data": {
+          "state": "live"
+        }
+      },
+      "virtual_now": 604800
+    }
+  ],
+  "history": [
+    {
+      "action": "question",
+      "attempt": 1,
+      "result": "retry",
+      "delay": 1000,
+      "elapsed": 0
+    },
+    {
+      "action": "question",
+      "attempt": 2,
+      "result": "retry",
+      "delay": 2000,
+      "elapsed": 1000
+    },
+    {
+      "action": "question",
+      "attempt": 3,
+      "result": "retry",
+      "delay": 4000,
+      "elapsed": 3000
+    },
+    {
+      "action": "question",
+      "attempt": 4,
+      "result": "retry",
+      "delay": 8000,
+      "elapsed": 7000
+    },
+    {
+      "action": "question",
+      "attempt": 5,
+      "result": "retry",
+      "delay": 16000,
+      "elapsed": 15000
+    },
+    {
+      "action": "question",
+      "attempt": 6,
+      "result": "retry",
+      "delay": 32000,
+      "elapsed": 31000
+    },
+    {
+      "action": "question",
+      "attempt": 7,
+      "result": "retry",
+      "delay": 60000,
+      "elapsed": 63000
+    },
+    {
+      "action": "question",
+      "attempt": 8,
+      "result": "retry",
+      "delay": 60000,
+      "elapsed": 123000
+    },
+    {
+      "action": "question",
+      "attempt": 9,
+      "result": "retry",
+      "delay": 60000,
+      "elapsed": 183000
+    },
+    {
+      "action": "question",
+      "attempt": 10,
+      "result": "retry",
+      "delay": 60000,
+      "elapsed": 243000
+    },
+    {
+      "action": "question",
+      "attempt": 11,
+      "result": "saved",
+      "delay": 0,
+      "elapsed": 303000
+    },
+    {
+      "action": "quote",
+      "attempt": 1,
+      "result": "retry",
+      "delay": 1000,
+      "elapsed": 303000
+    },
+    {
+      "action": "quote",
+      "attempt": 2,
+      "result": "reconciled",
+      "delay": 0,
+      "elapsed": 304000
+    },
+    {
+      "action": "calendar",
+      "attempt": 1,
+      "result": "saved",
+      "delay": 0,
+      "elapsed": 304000
+    },
+    {
+      "action": "update",
+      "attempt": 1,
+      "result": "saved",
+      "delay": 0,
+      "elapsed": 304000
+    }
+  ],
+  "outage_ms": 300000,
+  "writes": [
+    "question",
+    "quote",
+    "calendar",
+    "update"
+  ],
+  "transport": "loopback mock MCP, simulated relay envelopes",
+  "timings_ms": {
+    "describe": 44,
+    "start_session": 67,
+    "status": 35,
+    "deliver": 36,
+    "stop": 34
+  },
+  "kinds": [
+    "tick",
+    "owner.changed",
+    "mail.received",
+    "approval.decided",
+    "call.updated",
+    "delivery.updated"
+  ],
+  "world_receipts": 4,
+  "post_stop_write": "blocked",
+  "operations": [
+    [
+      "submit",
+      "pilot-6e635b7e5c48b604a6f2e31f"
+    ],
+    [
+      "status",
+      "pilot-6e635b7e5c48b604a6f2e31f"
+    ]
+  ],
+  "receipts": [
+    {
+      "account": "venue-a",
+      "action": "question",
+      "person": "venue-a-director",
+      "scope_id": "acceptance",
+      "text": "Which example inputs and expected results would demonstrate success?"
+    },
+    {
+      "account": "venue-a",
+      "action": "quote",
+      "person": "venue-a-director",
+      "rev": 2,
+      "terms": {
+        "cents": 15500,
+        "revision": 2
+      },
+      "text": "The approved price for one show list is €155.00."
+    },
+    {
+      "account": "venue-a",
+      "action": "calendar",
+      "person": "venue-a-director",
+      "rev": 2,
+      "slot": "Day 12 16:20 UTC"
+    },
+    {
+      "account": "venue-a",
+      "action": "update",
+      "person": "venue-a-director",
+      "scope_id": "6e635b7e5c48b604a6f2e31f4b7035264606660a209cbed3b3858f760f748c72",
+      "text": "Sandbox pilot status is live."
+    }
+  ],
+  "results": [
+    {
+      "disposition": "processed",
+      "event": "clock",
+      "reason": "Virtual clock advanced"
+    },
+    {
+      "disposition": "processed",
+      "event": "initial",
+      "reason": "Awaiting next event"
+    },
+    {
+      "disposition": "processed",
+      "event": "scope",
+      "reason": "Awaiting next event"
+    },
+    {
+      "disposition": "processed",
+      "event": "example",
+      "reason": "Awaiting price approval"
+    },
+    {
+      "disposition": "processed",
+      "event": "price",
+      "reason": "Awaiting price approval"
+    },
+    {
+      "disposition": "review",
+      "event": "stale",
+      "reason": "No matching pending price"
+    },
+    {
+      "disposition": "processed",
+      "event": "price-ok",
+      "reason": "Awaiting next event"
+    },
+    {
+      "disposition": "processed",
+      "event": "meeting",
+      "reason": "Awaiting next event"
+    },
+    {
+      "disposition": "processed",
+      "event": "signed",
+      "reason": "Awaiting next event"
+    },
+    {
+      "disposition": "processed",
+      "event": "approved",
+      "reason": "Service status live"
+    },
+    {
+      "disposition": "processed",
+      "event": "verified",
+      "reason": "Verified printer status"
+    }
+  ],
+  "service": {
+    "seats": [
+      "B9",
+      "G7"
+    ],
+    "state": "live"
+  }
+}
